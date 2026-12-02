@@ -1179,6 +1179,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [Indigo](rules/indigo/) | 2-4 | 30 min | Reiner Knizia | ⚠️ |
 | [Indonesia](rules/indonesia/) | 2-5 | 180-240 min | Jeroen Doumen, Joris Wiersinga | ✅ |
 | [Ingenious](rules/ingenious/) | 1-4 | 45 min | Reiner Knizia | ✅ |
+| [Inis](rules/inis/) | 2-4 | 60 min | Christian Martinez | ✅ |
 | [Inkognito](rules/inkognito/) | 3-5 | 45-90 min | Leo Colovini, Alex Randolph | ✅ |
 | [Inner Circle](rules/inner-circle/) | 2-4 | 30 min | Virginia Charves, Wayne J. Yee | ⚠️ |
 | [Innovation](rules/innovation/) | 2-4 | 30-60 min | Carl Chudyk | ❗ |

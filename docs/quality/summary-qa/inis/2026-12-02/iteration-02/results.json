@@ -1,0 +1,623 @@
+{
+  "benchmark_version": "v1",
+  "readers": {
+    "a": {
+      "totals": {
+        "correct": 18,
+        "partial": 2,
+        "incorrect": 0
+      },
+      "grades": [
+        {
+          "id": "Q01",
+          "question": "How do you build the starting map in a normal four-player game? Where do its matching Advantage cards and the other Advantage cards go?",
+          "expected_answer": "Draw four random territory tiles and place them faceup and interlocked, each adjacent to at least two others. Lay their matching Advantage cards faceup by the play area. Put the other Advantage cards in a facedown pile.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "5",
+            "extraction_lines": "469–475"
+          },
+          "observed_answer": "Draw one territory per player from the shuffled stack, so four tiles for four players. Interlock them faceup so each tile borders at least two others. Put the matching Advantage cards faceup by the play area and the remaining Advantage cards in a facedown pile.",
+          "reader_support": "supported",
+          "summary_evidence": "Setup 2: “Draw one per player”; for three or four players, “each tile borders at least two others”; matching cards faceup and the rest facedown.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q02",
+          "question": "How do you select the first Brenn and Capital, which buildings go on the Capital, and how are the starting clans placed in a three-player game?",
+          "expected_answer": "Randomly select the Brenn. The Brenn chooses an initial territory and puts the Capital Citadel and one Sanctuary on it, then tosses the Flock of Crows to set direction. Starting with the Brenn, each player places one clan per turn in any territory until each has two; their placements may share a territory.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "5",
+            "extraction_lines": "477–487"
+          },
+          "observed_answer": "Randomly assign the Brenn; the Brenn chooses a starting territory as the Capital and puts the Capital Citadel and one Sanctuary there. In a three-player game, the Brenn tosses the Flock of Crows to set clockwise or counterclockwise initial placement order. Starting with the Brenn, players take turns placing one of their clans on any territory until everyone has placed two; both of a player's clans may be together.",
+          "reader_support": "supported",
+          "summary_evidence": "Setup 3–4.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q03",
+          "question": "List the Assembly steps in a four-player game. When can the Brenn change if someone takes the lead in the Capital during a Season?",
+          "expected_answer": "Assign Brenn, check for victory, take Advantage cards, toss the Flock of Crows, deal Action cards, draft Action cards. The Brenn changes only in the first Assembly step, before the victory check.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "6",
+            "extraction_lines": "527–557"
+          },
+          "observed_answer": "Assembly steps are: (1) assign the Brenn, (2) check victory, (3) distribute Advantage cards, (4) toss the Flock of Crows, (5) deal Action cards, and (6) draft. The Brenn can change only at step 1 of an Assembly, so a lead change during a Season does not change the Brenn then.",
+          "reader_support": "supported",
+          "summary_evidence": "Turn Structure—Assembly, steps 1–6; step 1 says the title can change only at this step.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q04",
+          "question": "Red is Brenn but has no clans in the Capital, where Blue and Green tie for most. Who is chieftain there, who is Brenn at the start of Assembly, and who takes the Capital's Advantage card?",
+          "expected_answer": "The tie leaves the Capital without a chieftain. Red remains Brenn, even absent from the Capital. Nobody takes the Capital's Advantage card; it is faceup by the play area.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "6",
+            "extraction_lines": "534–545, 578–590"
+          },
+          "observed_answer": "Blue and Green tie for most, so neither is chieftain. Since nobody is chieftain in the Capital, Red retains the Brenn marker at the start of Assembly despite having no clan there. There is no Capital chieftain to take its Advantage card, so it stays faceup by the play area.",
+          "reader_support": "supported",
+          "summary_evidence": "Overview: a tie for most leaves a territory without a chieftain. Assembly steps 1 and 3: incumbent Brenn retains the marker if nobody is chieftain; if there is no chieftain, leave the card faceup.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q05",
+          "question": "How many Action cards are in play at three and four players? Describe the deal and each hold/pass step. Can you pass a card you held during an earlier step?",
+          "expected_answer": "Thirteen at three players (the four marked 4 are boxed) and 17 at four. Shuffle, set one random card aside facedown and deal four per player. Hold/pass 1/3, 2/2 and 3/1 in Crows order, choosing from the whole recombined set each time, including previously held cards. The last received card completes the four-card hand.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "5–6",
+            "extraction_lines": "457–459, 547–577"
+          },
+          "observed_answer": "At three players, 13 cards are eligible; at four, 17 are eligible. The Brenn sets one eligible card aside facedown and deals four cards to each player in either game. Draft in the Flock's direction: simultaneously keep one and pass three; recombine, keep two and pass two; recombine, keep three and pass one; the final incoming card completes each four-card hand. Yes, a previously held card may be passed on a later pick.",
+          "reader_support": "supported",
+          "summary_evidence": "Assembly steps 5–6 and the players/cards table; draft says “On each pick you can pass a previously held card.”",
+          "grade": "partial",
+          "reason": "The deal omits shuffling and the random selection of the facedown set-aside. The pass counts, direction, and option to pass a previously held card are correct."
+        },
+        {
+          "id": "Q06",
+          "question": "In a two-player Assembly, explain the Crows exception and the full Action draft, including whether cards from the first batch can be exchanged during the second.",
+          "expected_answer": "The Crows are only used for the Gates of Tír Na Nóg territory effect. Shuffle the 13 unmarked Action cards, set one aside facedown and deal three each. Simultaneously hold/pass 1/2 and then 2/1 from the recombined three; set the completed first pack aside facedown, then deal and draft another independent pack the same way. First-pack cards cannot be passed in the second. Each player ends with six.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "11",
+            "extraction_lines": "933–943; 457–459"
+          },
+          "observed_answer": "In a two-player game, the Crows token is used only for the Gates of Tír Na Nóg territory effect. The Brenn sets one of the 13 eligible Action cards aside facedown and deals three to each player. In each of two independent drafts, players simultaneously keep one and pass two, then recombine and keep two and pass one; the incoming card completes that three-card pack. Put the first completed pack facedown in front of each player, then deal the remaining three cards each for the second draft. The second draft is independent, so cards from the first batch are not exchanged during it. Combine the two packs for six cards each.",
+          "reader_support": "supported",
+          "summary_evidence": "Assembly steps 4–6: two-player Crows exception, card table and two-player draft instructions.",
+          "grade": "partial",
+          "reason": "The set-aside is facedown but the answer omits shuffling and random selection. The two independent drafts and final hand are correct."
+        },
+        {
+          "id": "Q07",
+          "question": "After the Brenn has opened a three-player Season, Blue passes, Green takes a Pretender token, and Red passes. Does the Season end? Can Blue play on their next turn, and what ends the Season?",
+          "expected_answer": "The Season continues because taking a Pretender token interrupts the run of passes. Blue can act again. The Season ends only after all three players pass consecutively.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7",
+            "extraction_lines": "599–605, 620–627, 649–653"
+          },
+          "observed_answer": "No, the Season does not end after Red passes: Green's token-taking turn broke the consecutive-pass sequence. When Blue's turn comes around again, Blue may play or otherwise act again. The Season ends only after everyone passes consecutively; playing a Season card or taking a Pretender token breaks that sequence.",
+          "reader_support": "supported",
+          "summary_evidence": "Season: “A pass applies to that turn only”; the Season ends when everyone passes consecutively; playing a Season card or taking a token breaks the sequence.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q08",
+          "question": "When may you take a Pretender token, and what happens to it if you later lose the qualifying condition before Assembly? Can a player without a token win at the check?",
+          "expected_answer": "Use a Season turn to take one if you currently meet at least one victory condition and have no token. Keep it through the Season even if you cease to qualify. Only token holders are checked for victory; the requirements are evaluated again then.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7, 10",
+            "extraction_lines": "623–627, 861–863, 900–912"
+          },
+          "observed_answer": "On your Season turn, you may take a Pretender token if you currently meet at least one victory condition and have no such token. You keep it through the Season even if you later stop qualifying. At the check, only players with Pretender tokens are considered, so a player without one cannot win at that check.",
+          "reader_support": "supported",
+          "summary_evidence": "Season token rule and Scoring / Victory Conditions: “Consider only players with Pretender tokens.”",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q09",
+          "question": "For a normally played card of each type, where does it go and who can inspect a discard pile? What happens at Season end to unplayed Action cards and Epic Tale cards?",
+          "expected_answer": "Action cards go to a facedown discard pile visible only when a card effect allows inspection. Advantage cards go facedown by the play area. Epic Tale cards go into a faceup discard pile anyone can inspect. Unplayed Action cards are discarded at Season end and included in the next shuffle; unplayed Epic Tales stay in hand.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "4, 7",
+            "extraction_lines": "311–324, 340–354, 606–619, 649–653"
+          },
+          "observed_answer": "After normal play, an Action card goes to the facedown Action discard pile; it may be inspected only when a card effect permits, such as Druid. An Advantage card goes facedown by the play area. The summary does not state who may inspect the Advantage discard pile, so that inspection rule is unsupported here. An Epic Tale goes to the faceup Epic Tale discard pile, which any player may inspect. At Season end, unplayed Action cards are discarded for the next shuffle, while unplayed Epic Tales stay in their owners' hands.",
+          "reader_support": "partial",
+          "summary_evidence": "Actions table: Action and Advantage destinations; Epic Tale is faceup and inspectable by any player. Season end: unplayed Action cards discarded for next shuffle; Epic Tales kept in hand. No inspector is specified for the Advantage discard.",
+          "grade": "correct",
+          "reason": "Correct destinations and inspection rules for both actual discard piles. The separately placed Advantage cards have no explicit inspection rule in the source; no additional ruling is required."
+        },
+        {
+          "id": "Q10",
+          "question": "You obtained an Advantage card in Assembly but lose that territory's chieftainship in Season. Can you use it that Season? If it remains unplayed when the Season ends and you still lack chieftainship, what happens?",
+          "expected_answer": "It stays in your hand and you can play it at its normal timing during that Season. If still unplayed and you are no longer chieftain at round end, return it faceup by the play area.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "4, 7",
+            "extraction_lines": "325–339, 649–653"
+          },
+          "observed_answer": "Yes. An Advantage card already in your hand remains playable for the current Season even if you lose the corresponding chieftainship. If it is still unplayed at Season end and you still lack that chieftainship, return it faceup by the play area.",
+          "reader_support": "supported",
+          "summary_evidence": "Actions table: unplayed Advantage stays in hand and remains playable for the current Season after losing chieftainship. Season end: return unused Advantage whose holder lost the corresponding chieftainship faceup.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q11",
+          "question": "A player starts their Season turn with no clans on the map. What happens with and without a Deed, where can the clans go, and do they still get a turn?",
+          "expected_answer": "They must discard one Deed if they have one. Either way, place two clans total from their reserve in any territory or split them between territories. Then take the normal turn.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7",
+            "extraction_lines": "628–634, 654–657"
+          },
+          "observed_answer": "At the beginning of the Season turn, discard one Deed if you have one. Whether or not you could pay, place a total of two of your clans in any territory or split them between two territories. Then take your normal turn.",
+          "reader_support": "supported",
+          "summary_evidence": "Special Rules—Starting a turn with no clans.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q12",
+          "question": "When can an opponent use Geis against an Action card, and what is its effect? A different Triskel says 'After you play a Season card' and that Season play causes a clash. When can it be used?",
+          "expected_answer": "Use Geis only after the opponent has fully declared the Action card's effect and choices. Ignore the effect and discard the canceled Action card. An after-Season Triskel must wait until the card is fully resolved, including any clashes.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7",
+            "extraction_lines": "663–688"
+          },
+          "observed_answer": "Geis can be used after an opponent fully declares an Action card action and its choices; it cancels that card's effect, and the canceled card is discarded. A Triskel that says it follows your Season card must wait until that card finishes resolving, including any clashes it triggered.",
+          "reader_support": "supported",
+          "summary_evidence": "Actions: Geis timing and effect; a Triskel that follows your Season card waits until the card finishes resolving, including triggered clashes.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q13",
+          "question": "Compare placing a fresh clan with moving one into an occupied enemy territory. Can an effect start a clash with no move? If one effect starts several clashes, who sets the order and when are they resolved?",
+          "expected_answer": "Merely placing a clan does not cause a clash. Moving into a territory with an opposing clan normally does and the mover is the instigator. Card effects can initiate clashes without movement and designate the instigator. Resolve clashes immediately before the round proceeds; the instigator chooses which clash to resolve next after each one.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8",
+            "extraction_lines": "691–704"
+          },
+          "observed_answer": "Placing a clan does not start a clash. Moving one or more clans into a territory with an opposing clan immediately starts a clash, with the moving player as instigator. An effect can start a clash without movement and can specify a different instigator. If one effect starts several clashes, the instigator chooses which resolves first and chooses the next after each resolution; resolve clashes before continuing the round.",
+          "reader_support": "supported",
+          "summary_evidence": "Special Rules—Starting a clash.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q14",
+          "question": "A clash begins where the Festival marker and three Citadels, including the Capital, stand. When does the Festival cost apply, who can shelter, and can a defender shelter more than once?",
+          "expected_answer": "The instigator immediately loses one clan before shelter. Starting with the next player after the instigator in turn order, eligible non-instigators may shelter one clan per opportunity in a free Citadel, including the Capital. Multiple circuits are allowed; each Citadel holds only one clan. Proceed once all Citadels are occupied or nobody wants to shelter.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8",
+            "extraction_lines": "705–715, 739–755, 759–764"
+          },
+          "observed_answer": "The instigator immediately loses one clan in the territory if the Festival marker is there, before shelter begins. Starting with the player after the instigator in turn order, each other player with clans there may put one clan in a free Citadel; continue around the table until every Citadel is filled or nobody else wants shelter. Each Citadel protects one clan, including the Capital Citadel. A defender can shelter more than one clan over repeated turns around the table, if free Citadels remain.",
+          "reader_support": "supported",
+          "summary_evidence": "Special Rules—Starting a clash and Citadels: Festival loss precedes shelter; players other than the instigator shelter one clan per turn, continuing around until filled or nobody wants shelter.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q15",
+          "question": "In clash resolution, can a player with only sheltered clans participate in the peace decision? Who acts first, can an exposed player pass, and when do sheltered clans come out?",
+          "expected_answer": "Only owners of exposed clans may agree to peace; they must all agree to end the clash that way. Start with the instigator then follow turn order among players with exposed clans. If the clash continues a player with exposed clans must perform a maneuver. Sheltered clans leave their Citadels when the clash ends.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8–9",
+            "extraction_lines": "705–738, 849–858"
+          },
+          "observed_answer": "A player with only sheltered clans has no say in ending the clash. The instigator acts first, then play follows turn order, with only players who have exposed clans acting. Before each maneuver those players can unanimously agree to end the clash; an exposed player cannot pass if it continues. When the clash ends, all sheltered clans leave their Citadels and remain in the territory.",
+          "reader_support": "supported",
+          "summary_evidence": "Special Rules—Clash resolution and Citadels.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q16",
+          "question": "Who may be targeted by an Attack, who chooses the consequence, and what happens if that player has only Advantage and Epic Tale cards?",
+          "expected_answer": "Target an opposing player with at least one exposed clan in the territory. That player chooses either to discard an Action card from hand without effect or to return one of their exposed clans to their reserve. Without an Action card, they must remove a clan; other card types cannot pay.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "9",
+            "extraction_lines": "777–796"
+          },
+          "observed_answer": "An Attack may target an opponent with at least one exposed clan in the territory. That opponent chooses to discard one Action card from hand without resolving it, or return one of their exposed clans there to their reserve. If they have only Advantage and Epic Tale cards, they have no Action card to discard and must remove a clan.",
+          "reader_support": "supported",
+          "summary_evidence": "Clash resolution—Attack.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q17",
+          "question": "Can you split a Withdraw across multiple territories, including the instigator's origin? What destinations qualify, and can withdrawal itself start a clash?",
+          "expected_answer": "Move one or more exposed clans to adjacent territories where you are chieftain, splitting them however you choose. The instigator's origin qualifies if it meets the same requirements. No qualifying destination means you cannot Withdraw. Withdrawal triggers no clash.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "9",
+            "extraction_lines": "789–793, 824–844"
+          },
+          "observed_answer": "Yes. Withdraw moves one or more exposed clans to adjacent territories where you are chieftain, and you may split them among legal destinations. The instigator's origin can qualify. A territory with a pending clash can qualify for the instigator if they now have the most clans there outright and are its chieftain. If you are chieftain of no adjacent territory, you cannot Withdraw. Withdrawal does not start another clash.",
+          "reader_support": "supported",
+          "summary_evidence": "Clash resolution—Withdraw.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q18",
+          "question": "After resolving a maneuver and its Triskels, what happens if there are no exposed clans? What if a single player still has exposed clans and Withdraws with only some?",
+          "expected_answer": "With zero exposed clans the clash ends. A sole remaining exposed player can end it by agreement on their own, or perform a legal maneuver. If they leave some exposed clans behind by withdrawing partially, their maneuver turn comes around to them again.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8–9",
+            "extraction_lines": "728–732, 849–858"
+          },
+          "observed_answer": "After a maneuver and its responding Triskels, the clash ends if no exposed clans remain. If only one player has exposed clans, that player may end the clash alone or take a legal maneuver. If they Withdraw with only some of their clans, their turn comes around again.",
+          "reader_support": "supported",
+          "summary_evidence": "Clash resolution: end after maneuver and responses if no exposed clans remain; lone exposed player may decide alone; partial withdrawal brings their turn around again.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q19",
+          "question": "Name all three victory conditions. With presence in four territories containing five Sanctuaries total, fewer than four opposing clans under your chieftainship, and two Deeds, can you meet both presence-based conditions at the same check? Explain.",
+          "expected_answer": "Be present in six territories, be present in territories containing at least six Sanctuaries total, or be chieftain over at least six opposing clans total across your territories. Each Deed adds one toward exactly one condition and cannot count for both. You would need three Deeds for both presence-based conditions, so with two you can achieve only one.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "10",
+            "extraction_lines": "861–897"
+          },
+          "observed_answer": "The conditions are: presence in at least six distinct territories; presence in territories containing at least six Sanctuaries total; or chieftainship in territories containing at least six opposing clans total. With four territories, the first condition is short by two; with five Sanctuaries, the second is short by one. Deeds add one toward a single requirement, so meeting both presence-based conditions requires three separate Deeds. Two Deeds are insufficient to meet both at the same check. Fewer than four opposing clans also does not meet the six-clan condition.",
+          "reader_support": "supported",
+          "summary_evidence": "Scoring / Victory Conditions: three requirements; each Deed adds one toward a single requirement, and the shortfalls to six are added for conditions to complete.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q20",
+          "question": "At the Assembly check, two Pretenders tie for the most conditions. One is present in eight territories rather than six. When does the Brenn win, and what happens if the Brenn is neither of the tied players?",
+          "expected_answer": "Exceeding a threshold grants no tiebreak. The Brenn wins only if among the Pretenders tied for the highest positive number of conditions. Otherwise nobody wins; return all Pretender tokens and continue with the remaining Assembly steps.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "10",
+            "extraction_lines": "878–882, 900–929"
+          },
+          "observed_answer": "The Brenn wins a tie for the most conditions only if the Brenn is among the tied leaders. Presence in eight territories still counts as meeting one condition; exceeding a threshold adds no extra weight. If the Brenn is not among the tied leaders, there is no winner; return all Pretender tokens to the supply and continue the Assembly.",
+          "reader_support": "supported",
+          "summary_evidence": "Scoring / Victory Conditions: eligible player meeting most conditions wins; Brenn wins a highest-positive-count tie only when among tied players; exceeding a threshold gives no extra weight; otherwise return tokens and continue.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        }
+      ]
+    },
+    "b": {
+      "totals": {
+        "correct": 18,
+        "partial": 2,
+        "incorrect": 0
+      },
+      "grades": [
+        {
+          "id": "Q01",
+          "question": "How do you build the starting map in a normal four-player game? Where do its matching Advantage cards and the other Advantage cards go?",
+          "expected_answer": "Draw four random territory tiles and place them faceup and interlocked, each adjacent to at least two others. Lay their matching Advantage cards faceup by the play area. Put the other Advantage cards in a facedown pile.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "5",
+            "extraction_lines": "469–475"
+          },
+          "observed_answer": "Draw four territory tiles and interlock them faceup so each tile borders at least two others. Put the matching Advantage cards faceup by the play area; put the other Advantage cards in a facedown pile.",
+          "reader_support": "supported",
+          "summary_evidence": "Setup, step 2: 'In a three- or four-player setup, interlock the tiles faceup so that each tile borders at least two others' and place matching cards faceup, the rest facedown.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q02",
+          "question": "How do you select the first Brenn and Capital, which buildings go on the Capital, and how are the starting clans placed in a three-player game?",
+          "expected_answer": "Randomly select the Brenn. The Brenn chooses an initial territory and puts the Capital Citadel and one Sanctuary on it, then tosses the Flock of Crows to set direction. Starting with the Brenn, each player places one clan per turn in any territory until each has two; their placements may share a territory.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "5",
+            "extraction_lines": "477–487"
+          },
+          "observed_answer": "Randomly assign the Brenn marker. The Brenn chooses a starting territory as the Capital and places the Capital Citadel and one Sanctuary there. In a three-player game, the Brenn tosses the Flock of Crows to set clockwise or counterclockwise order. Starting with the Brenn, players take turns placing one of their own clans on any territory in that order until each has placed two; both of a player's clans may be together.",
+          "reader_support": "supported",
+          "summary_evidence": "Setup, steps 3–4: 'Randomly assign the Brenn marker'; the Brenn chooses the Capital and places the Capital Citadel and one Sanctuary; with three or four players the Crows sets direction, and players place one clan per turn until everyone has placed two.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q03",
+          "question": "List the Assembly steps in a four-player game. When can the Brenn change if someone takes the lead in the Capital during a Season?",
+          "expected_answer": "Assign Brenn, check for victory, take Advantage cards, toss the Flock of Crows, deal Action cards, draft Action cards. The Brenn changes only in the first Assembly step, before the victory check.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "6",
+            "extraction_lines": "527–557"
+          },
+          "observed_answer": "Assembly order: (1) assign the Brenn, (2) check victory, (3) distribute Advantage cards, (4) toss the Flock of Crows, (5) deal Action cards, and (6) draft. The Brenn can change only at step 1 of Assembly; gaining the lead in the Capital during a Season does not change the title then.",
+          "reader_support": "supported",
+          "summary_evidence": "Assembly lists six steps in this order; step 1 says 'The title can change only at this step.'",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q04",
+          "question": "Red is Brenn but has no clans in the Capital, where Blue and Green tie for most. Who is chieftain there, who is Brenn at the start of Assembly, and who takes the Capital's Advantage card?",
+          "expected_answer": "The tie leaves the Capital without a chieftain. Red remains Brenn, even absent from the Capital. Nobody takes the Capital's Advantage card; it is faceup by the play area.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "6",
+            "extraction_lines": "534–545, 578–590"
+          },
+          "observed_answer": "Blue and Green tie for most, so neither is chieftain; a tie leaves the territory without a chieftain. Since nobody is chieftain in the Capital, Red retains the Brenn marker at the start of Assembly despite having no clan there. No matching Advantage card is taken; it stays faceup by the play area.",
+          "reader_support": "supported",
+          "summary_evidence": "Overview: 'A tie for most ... leaves it without a chieftain.' Assembly step 1 says the current Brenn retains the marker if nobody is chieftain there; step 3 leaves the card faceup when there is no chieftain.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q05",
+          "question": "How many Action cards are in play at three and four players? Describe the deal and each hold/pass step. Can you pass a card you held during an earlier step?",
+          "expected_answer": "Thirteen at three players (the four marked 4 are boxed) and 17 at four. Shuffle, set one random card aside facedown and deal four per player. Hold/pass 1/3, 2/2 and 3/1 in Crows order, choosing from the whole recombined set each time, including previously held cards. The last received card completes the four-card hand.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "5–6",
+            "extraction_lines": "457–459, 547–577"
+          },
+          "observed_answer": "At three players, 13 eligible Action cards are dealt as a first pack of four per player; at four players, 17 eligible cards are dealt as a first pack of four per player. The Brenn shuffles eligible cards, sets one aside facedown, then deals the packs. In each draft, players simultaneously keep one and pass three, recombine held and incoming cards, keep two and pass two, recombine, keep three and pass one; the last incoming card completes each four-card hand. You may pass a card held at an earlier step.",
+          "reader_support": "supported",
+          "summary_evidence": "Assembly steps 5–6 and table: 3 players have 13 eligible cards and 4 per first pack; 4 players have 17 and 4 per pack. Draft says 'On each pick you can pass a previously held card.'",
+          "grade": "partial",
+          "reason": "The answer gives the pack sizes and keep/pass counts, but omits which direction to pass in. After the shuffle, the facedown set-aside is correctly distinguished from the dealt cards."
+        },
+        {
+          "id": "Q06",
+          "question": "In a two-player Assembly, explain the Crows exception and the full Action draft, including whether cards from the first batch can be exchanged during the second.",
+          "expected_answer": "The Crows are only used for the Gates of Tír Na Nóg territory effect. Shuffle the 13 unmarked Action cards, set one aside facedown and deal three each. Simultaneously hold/pass 1/2 and then 2/1 from the recombined three; set the completed first pack aside facedown, then deal and draft another independent pack the same way. First-pack cards cannot be passed in the second. Each player ends with six.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "11",
+            "extraction_lines": "933–943; 457–459"
+          },
+          "observed_answer": "In a two-player game, the Crows token is used only for the Gates of Tír Na Nóg territory effect. For Action drafting, 13 cards are eligible; the Brenn randomly sets one aside and deals three cards to each player. In each of two drafts, both players simultaneously keep one and pass two, recombine to three, keep two and pass one, then complete the pack with the incoming card. Put the completed first pack facedown in front of you before dealing the remaining three each for the second draft. Draft the second pack independently: cards from the first batch are not exchanged during it. Each player combines the two packs for six Action cards.",
+          "reader_support": "supported",
+          "summary_evidence": "Assembly step 4: in two players the Crows is used only for the Gates of Tír Na Nóg effect. Step 6: two drafts of three cards, the first pack is put facedown before the second deal, which is 'Draft[ed] ... independently of the first'; combine for six each.",
+          "grade": "partial",
+          "reason": "The answer omits shuffling and specifies that the first drafted pack is facedown without specifying the separate set-aside card is facedown."
+        },
+        {
+          "id": "Q07",
+          "question": "After the Brenn has opened a three-player Season, Blue passes, Green takes a Pretender token, and Red passes. Does the Season end? Can Blue play on their next turn, and what ends the Season?",
+          "expected_answer": "The Season continues because taking a Pretender token interrupts the run of passes. Blue can act again. The Season ends only after all three players pass consecutively.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7",
+            "extraction_lines": "599–605, 620–627, 649–653"
+          },
+          "observed_answer": "No. Green's taking a Pretender token breaks the consecutive-pass sequence, so Red's pass does not end the Season. When the turn comes back, Blue can act again, including playing a Season card or taking an eligible token. The Season ends when everyone passes consecutively; playing a Season card or taking a Pretender token breaks that sequence.",
+          "reader_support": "supported",
+          "summary_evidence": "Season: 'A pass applies to that turn only. If the turn comes back to you, you can act again.' 'The Season ends when everyone passes consecutively'; playing a card or taking a token breaks the sequence.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q08",
+          "question": "When may you take a Pretender token, and what happens to it if you later lose the qualifying condition before Assembly? Can a player without a token win at the check?",
+          "expected_answer": "Use a Season turn to take one if you currently meet at least one victory condition and have no token. Keep it through the Season even if you cease to qualify. Only token holders are checked for victory; the requirements are evaluated again then.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7, 10",
+            "extraction_lines": "623–627, 861–863, 900–912"
+          },
+          "observed_answer": "You may take a Pretender token on your Season turn only if you currently meet at least one victory condition and have no such token. You keep it for the Season even if you later cease to qualify. At the Assembly check, only players with Pretender tokens are considered, so a player without one cannot win at that check.",
+          "reader_support": "supported",
+          "summary_evidence": "Season: a player may take a token if they currently meet at least one victory condition and have no token, and keep it even if they later cease to qualify. Scoring: 'Consider only players with Pretender tokens.'",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q09",
+          "question": "For a normally played card of each type, where does it go and who can inspect a discard pile? What happens at Season end to unplayed Action cards and Epic Tale cards?",
+          "expected_answer": "Action cards go to a facedown discard pile visible only when a card effect allows inspection. Advantage cards go facedown by the play area. Epic Tale cards go into a faceup discard pile anyone can inspect. Unplayed Action cards are discarded at Season end and included in the next shuffle; unplayed Epic Tales stay in hand.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "4, 7",
+            "extraction_lines": "311–324, 340–354, 606–619, 649–653"
+          },
+          "observed_answer": "A normally played Action card goes to the facedown Action discard pile; it can be inspected only when a card effect permits. A normally played Advantage card goes facedown by the play area; the summary does not say who may inspect that pile. A normally played Epic Tale goes to the faceup Epic Tale discard pile, which any player may inspect. At Season end, discard all unplayed Action cards for the next shuffle and keep unplayed Epic Tales in hand.",
+          "reader_support": "partial",
+          "summary_evidence": "Actions table: Action discards are facedown and inspectable only when an effect permits; Advantage discards are facedown by the play area (inspection access unspecified); Epic Tale discards are faceup and any player may inspect. Season says discard unplayed Actions and keep unplayed Epic Tales.",
+          "grade": "correct",
+          "reason": "Correct destinations and inspection rules for both actual discard piles. The separately placed Advantage cards have no explicit inspection rule in the source; no additional ruling is required."
+        },
+        {
+          "id": "Q10",
+          "question": "You obtained an Advantage card in Assembly but lose that territory's chieftainship in Season. Can you use it that Season? If it remains unplayed when the Season ends and you still lack chieftainship, what happens?",
+          "expected_answer": "It stays in your hand and you can play it at its normal timing during that Season. If still unplayed and you are no longer chieftain at round end, return it faceup by the play area.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "4, 7",
+            "extraction_lines": "325–339, 649–653"
+          },
+          "observed_answer": "Yes. An Advantage card already in your hand remains playable during that Season even after you lose the corresponding chieftainship. If it is still unplayed at Season end and you have lost that chieftainship, return it faceup by the play area.",
+          "reader_support": "supported",
+          "summary_evidence": "Actions table: an unplayed Advantage card 'remains playable for the current Season even if you lose the corresponding chieftainship.' Season end: return any unused Advantage card whose holder lost the corresponding chieftainship faceup by the play area.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q11",
+          "question": "A player starts their Season turn with no clans on the map. What happens with and without a Deed, where can the clans go, and do they still get a turn?",
+          "expected_answer": "They must discard one Deed if they have one. Either way, place two clans total from their reserve in any territory or split them between territories. Then take the normal turn.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7",
+            "extraction_lines": "628–634, 654–657"
+          },
+          "observed_answer": "At the beginning of that Season turn, discard one Deed if you have one. Whether or not you could pay, place two of your clans in total in any one territory or split them between two territories. Then take your normal turn.",
+          "reader_support": "supported",
+          "summary_evidence": "Starting a turn with no clans: discard one Deed if any; 'Whether or not you could pay,' place a total of two clans in any territory or split between two, then take the normal turn.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q12",
+          "question": "When can an opponent use Geis against an Action card, and what is its effect? A different Triskel says 'After you play a Season card' and that Season play causes a clash. When can it be used?",
+          "expected_answer": "Use Geis only after the opponent has fully declared the Action card's effect and choices. Ignore the effect and discard the canceled Action card. An after-Season Triskel must wait until the card is fully resolved, including any clashes.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "7",
+            "extraction_lines": "663–688"
+          },
+          "observed_answer": "Geis can be used after the opponent fully declares the Action card action and its choices. It cancels that Action card's effect, and the canceled card is discarded. A Triskel that follows your Season card must wait until that card finishes resolving, including any clashes it triggered.",
+          "reader_support": "supported",
+          "summary_evidence": "Actions: Geis cancels an opponent's Action card effect 'after that opponent fully declares the action and its choices'; a following Triskel waits until the Season card finishes resolving, including triggered clashes.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q13",
+          "question": "Compare placing a fresh clan with moving one into an occupied enemy territory. Can an effect start a clash with no move? If one effect starts several clashes, who sets the order and when are they resolved?",
+          "expected_answer": "Merely placing a clan does not cause a clash. Moving into a territory with an opposing clan normally does and the mover is the instigator. Card effects can initiate clashes without movement and designate the instigator. Resolve clashes immediately before the round proceeds; the instigator chooses which clash to resolve next after each one.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8",
+            "extraction_lines": "691–704"
+          },
+          "observed_answer": "Placing a fresh clan does not start a clash. Moving one or more clans into a territory with an opposing clan normally starts a clash immediately, with the moving player as instigator. An effect can start a clash without movement. If one effect starts several clashes, the instigator chooses the first and chooses each next one after the previous clash resolves; resolve clashes before continuing the round.",
+          "reader_support": "supported",
+          "summary_evidence": "Starting a clash: movement into a territory with an opposing clan immediately starts one; placing a clan does not; cards can start one without movement. For multiple clashes, the instigator chooses the first and each next after resolution; resolve before continuing the round.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q14",
+          "question": "A clash begins where the Festival marker and three Citadels, including the Capital, stand. When does the Festival cost apply, who can shelter, and can a defender shelter more than once?",
+          "expected_answer": "The instigator immediately loses one clan before shelter. Starting with the next player after the instigator in turn order, eligible non-instigators may shelter one clan per opportunity in a free Citadel, including the Capital. Multiple circuits are allowed; each Citadel holds only one clan. Proceed once all Citadels are occupied or nobody wants to shelter.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8",
+            "extraction_lines": "705–715, 739–755, 759–764"
+          },
+          "observed_answer": "The instigator immediately loses one clan in the territory if the Festival marker is there, before shelter begins. Starting with the player after the instigator in turn order, each other player with clans there may put one clan in a free Citadel; continue around the table until all Citadels are filled or nobody else wants shelter. Each Citadel protects one clan, including the Capital Citadel, so a defender may shelter additional clans on later turns around the table while free Citadels remain.",
+          "reader_support": "supported",
+          "summary_evidence": "Clashes: Festival loss occurs 'before shelter begins.' Citadels: players other than the instigator shelter one clan in a free Citadel in turn order, continuing around until filled or nobody wants; each Citadel protects one clan.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q15",
+          "question": "In clash resolution, can a player with only sheltered clans participate in the peace decision? Who acts first, can an exposed player pass, and when do sheltered clans come out?",
+          "expected_answer": "Only owners of exposed clans may agree to peace; they must all agree to end the clash that way. Start with the instigator then follow turn order among players with exposed clans. If the clash continues a player with exposed clans must perform a maneuver. Sheltered clans leave their Citadels when the clash ends.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8–9",
+            "extraction_lines": "705–738, 849–858"
+          },
+          "observed_answer": "A player with only sheltered clans has no say in the peace decision. The instigator is first, then players act in turn order, but only players with exposed clans act. If the clash continues, an acting player with exposed clans must choose a legal maneuver and cannot pass. At the end of the clash, all sheltered clans leave their Citadels and stay in the territory.",
+          "reader_support": "supported",
+          "summary_evidence": "Clash resolution: players with no exposed clans have no say; start with the instigator and follow turn order; an acting player cannot pass. At the end, sheltered clans leave Citadels and stay.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q16",
+          "question": "Who may be targeted by an Attack, who chooses the consequence, and what happens if that player has only Advantage and Epic Tale cards?",
+          "expected_answer": "Target an opposing player with at least one exposed clan in the territory. That player chooses either to discard an Action card from hand without effect or to return one of their exposed clans to their reserve. Without an Action card, they must remove a clan; other card types cannot pay.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "9",
+            "extraction_lines": "777–796"
+          },
+          "observed_answer": "The attacker chooses an opponent with at least one exposed clan in the territory. The targeted opponent chooses either to discard one Action card from hand without resolving it or to return one of their exposed clans there to their reserve. If they have only Advantage and Epic Tale cards, they have no Action card to discard and must remove a clan.",
+          "reader_support": "supported",
+          "summary_evidence": "Attack: choose an opponent with an exposed clan; that opponent chooses the Action discard or exposed-clan removal. 'With no Action card, the opponent must remove a clan.'",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q17",
+          "question": "Can you split a Withdraw across multiple territories, including the instigator's origin? What destinations qualify, and can withdrawal itself start a clash?",
+          "expected_answer": "Move one or more exposed clans to adjacent territories where you are chieftain, splitting them however you choose. The instigator's origin qualifies if it meets the same requirements. No qualifying destination means you cannot Withdraw. Withdrawal triggers no clash.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "9",
+            "extraction_lines": "789–793, 824–844"
+          },
+          "observed_answer": "Yes. You may split one or more withdrawing exposed clans among multiple adjacent territories where you are chieftain; the territory the instigator came from can qualify. If you are chieftain of no adjacent territory, you cannot Withdraw. Withdrawal does not start another clash.",
+          "reader_support": "supported",
+          "summary_evidence": "Withdraw: move one or more exposed clans to adjacent territories where you are chieftain, splitting them among legal destinations; the instigator's origin can qualify; withdrawal starts no clash.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q18",
+          "question": "After resolving a maneuver and its Triskels, what happens if there are no exposed clans? What if a single player still has exposed clans and Withdraws with only some?",
+          "expected_answer": "With zero exposed clans the clash ends. A sole remaining exposed player can end it by agreement on their own, or perform a legal maneuver. If they leave some exposed clans behind by withdrawing partially, their maneuver turn comes around to them again.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "8–9",
+            "extraction_lines": "728–732, 849–858"
+          },
+          "observed_answer": "After a maneuver and its responding Triskels, if no exposed clans remain, the clash ends. If only one player has exposed clans, that player may decide alone to end the clash or take a legal maneuver. If they Withdraw with only some of their clans, their turn comes around again.",
+          "reader_support": "supported",
+          "summary_evidence": "Clash resolution: after maneuver and Triskels, end if no exposed clans remain. A lone exposed player may end the clash alone or maneuver; after a partial Withdrawal, that player's turn comes around again.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q19",
+          "question": "Name all three victory conditions. With presence in four territories containing five Sanctuaries total, fewer than four opposing clans under your chieftainship, and two Deeds, can you meet both presence-based conditions at the same check? Explain.",
+          "expected_answer": "Be present in six territories, be present in territories containing at least six Sanctuaries total, or be chieftain over at least six opposing clans total across your territories. Each Deed adds one toward exactly one condition and cannot count for both. You would need three Deeds for both presence-based conditions, so with two you can achieve only one.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "10",
+            "extraction_lines": "861–897"
+          },
+          "observed_answer": "The conditions are: presence in at least six distinct territories; presence in territories containing at least six Sanctuaries total, counting all Sanctuaries there; and chieftainship in territories containing at least six opposing clans total. Here the player is short by two for the territory condition and one for the Sanctuary condition, requiring three Deeds to meet both at the same check. With two Deeds, they cannot meet both presence-based conditions; they could use the two to complete the territory condition. The stated opposing-clan count is also below six.",
+          "reader_support": "supported",
+          "summary_evidence": "Scoring lists the three thresholds and says each Deed adds one toward a single requirement; to complete multiple conditions, add each shortfall to six and use that many separate Deeds.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        },
+        {
+          "id": "Q20",
+          "question": "At the Assembly check, two Pretenders tie for the most conditions. One is present in eight territories rather than six. When does the Brenn win, and what happens if the Brenn is neither of the tied players?",
+          "expected_answer": "Exceeding a threshold grants no tiebreak. The Brenn wins only if among the Pretenders tied for the highest positive number of conditions. Otherwise nobody wins; return all Pretender tokens and continue with the remaining Assembly steps.",
+          "source": {
+            "path": "extracted/inis-rules.txt",
+            "printed_rulebook_pages": "10",
+            "extraction_lines": "878–882, 900–929"
+          },
+          "observed_answer": "The Brenn wins a tie for the highest positive number of conditions only when the Brenn is one of the tied leaders. Being present in eight territories gives no extra weight beyond meeting that condition; the check counts conditions met. If the Brenn is neither tied player, the tie produces no winner, all Pretender tokens return to the supply, and the Assembly continues.",
+          "reader_support": "supported",
+          "summary_evidence": "Scoring: the eligible player meeting the most conditions wins; on a tied highest positive count, the Brenn wins if among the tied players. A tie without the Brenn among leaders produces no winner and returns all tokens. Thresholds give no extra weight.",
+          "grade": "correct",
+          "reason": "The response gives every requested material part, supported by the cited summary passage."
+        }
+      ]
+    }
+  }
+}
