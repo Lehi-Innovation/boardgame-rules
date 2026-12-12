@@ -2,6 +2,8 @@
 
 This run covers [Mayfair version 1.0](../../../extracted/no-thanks-rules.txt), including Hidden Tiger and Amigo. Q IDs refer to the [questions](questions.md) and [key](key.md). U IDs are open questions excluded from scoring.
 
+Both readers passed **52/52** on the revised summary. The [completed evaluation](../../quality/summary-qa/no-thanks/2026-12-12/README.md) includes the baseline, repairs, retest and independent source audit.
+
 ## Rulebook coverage
 
 | Topic | Cases |

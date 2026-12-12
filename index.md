@@ -1491,7 +1491,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [Next Station: London](rules/next-station-london/) | 1-4 | 25 min | Matthew Dunstan | ✅ |
 | [Nexus Ops](rules/nexus-ops/) | 2-4 | 90 min | Charlie Catino, Steven Kimball | ❗ |
 | [Njet!](rules/njet/) | 2-5 | 30 min | Stefan Dorra | ✅ |
-| [No Thanks!](rules/no-thanks/) | 3-7 | 20 min | Thorsten Gimmler | ⚠️ |
+| [No Thanks!](rules/no-thanks/) | 3-7 | 20 min | Thorsten Gimmler | ✅ |
 | [Notre Dame](rules/notre-dame/) | 2-5 | 45-75 min | Stefan Feld | ❗ |
 | [Nova Luna](rules/nova-luna/) | 1-4 | 30 min | Uwe Rosenberg | ✅ |
 | [Nuclear War](rules/nuclear-war/) | 2-6 | 60 min | Douglas Malewicki | ✅ |
