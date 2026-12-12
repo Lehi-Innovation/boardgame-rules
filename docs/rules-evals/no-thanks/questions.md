@@ -1,0 +1,56 @@
+# No Thanks! questions
+
+Use the standard rules unless the question names a variant.
+
+- **Q01** Six of us are playing. How many Pass tokens does each of us get, what happens to any extras, and can I see how many my neighbor has?
+- **Q02** When setting up the deck, how many cards do we set aside, may we look at them, and how many are left face down after we flip the first card?
+- **Q03** I'm out of tokens. There are three on the active card. Can I use one of those to pass? What happens to the card and tokens?
+- **Q04** I take the 18 and there are still cards in the deck. Who flips the next card and who gets first choice on it? Can I take two in a row?
+- **Q05** I have tokens and want to pass. What do I pay, where does it go, and who decides next?
+- **Q06** Can I keep the cards I've taken face down so other players can't see my runs?
+- **Q07** I just flipped the last card in the deck. Do we score immediately? If not, when exactly does the round end?
+- **Q08** I have 8, 9, 11, 12 and 24. I take the 10 and finish with four Pass tokens. What's my score for the round?
+- **Q09** We agreed to play two rounds. Sam scored 27 and 31, Jo scored 44 and 12, and Lee scored 26 and 31. Who wins and why?
+- **Q10** In the Hidden Tiger variant, when can I play my secret card? Does it count against me if I never play it?
+- **Q11** I bought a used copy. Which cards and how many Pass tokens should be in the box?
+- **Q12** Can we play with two or eight people? What player count, age and playing time does this edition list?
+- **Q13** Can we play a single round? When do we choose the length of a game and how many rounds are recommended?
+- **Q14** How do we choose the cards to leave out and lay out the draw deck and first active card?
+- **Q15** How many tokens does each player get at three, four or five players? What happens to the rest?
+- **Q16** We're playing with seven people. How many tokens should each of us take?
+- **Q17** Who takes the first turn?
+- **Q18** The first card is a 3 with nothing on it. I have tokens. Can I take it for free, or do I have to pass?
+- **Q19** There are already five tokens on the 32. Can I pay extra to skip next time? What card and pile does the next player face if I pass?
+- **Q20** Everyone passed and the same card came back to me. Can I pass again? How many times can it go around?
+- **Q21** I have just one token. Can I spend it to pass, and what risk do I run next time?
+- **Q22** I have seven tokens and take a card with six more. Can I keep them all? If I finish with those tokens and 38 card points, what do I score?
+- **Q23** I ran out of tokens and had to take a card with three on it. Can I use one of those to pass on the replacement right away?
+- **Q24** I'd like the 16 but want more tokens on it first. If I pass, do I have any claim to it when it goes around?
+- **Q25** Where do I put the cards I take? Must I overlap cards in a run?
+- **Q26** I have 13 and 15. No one else has taken 14. Is it guaranteed to appear? What if I need several missing numbers?
+- **Q27** There are no more cards in the draw pile. May I still pass on the last face-up card if I have a token?
+- **Q28** The last card is an 18 with four tokens on it. I have no cards or tokens when I take it. What's my score? Who acts next?
+- **Q29** My only cards are 24 and 25. Is that enough for a run, and what are they worth together?
+- **Q30** I have 14, 15 and 16. How would my card points change if I added 13? What if I added 17 instead?
+- **Q31** I have 11, 12, 14 and 15. My neighbor has 13. How many card points do I have?
+- **Q32** I have 3, 4, 34 and 35. Does the run wrap around? What are my card points?
+- **Q33** My only card is a 5 and I have eight tokens left. What score should I record?
+- **Q34** Can I finish without taking any cards? What if I finish that way with two tokens left?
+- **Q35** After a round, what do we carry into the next one? Do I keep my leftover tokens, and are the same nine cards still out?
+- **Q36** In Hidden Tiger with seven players, how do we deal our secret cards, who can see them, and how many cards stay aside and in the draw deck before the first flip?
+- **Q37** In Hidden Tiger, if I play my secret card before dealing with the active card, where does it go and who makes the next decision?
+- **Q38** In Hidden Tiger, can I wait to see the replacement card after a take and then play my secret card before deciding on the replacement?
+- **Q39** In Hidden Tiger, I have no tokens. Can I play my secret card to get out of taking the active card?
+- **Q40** In Hidden Tiger, I have 13 and 15 and my secret card is 14. What are my card points if I play it versus keeping it hidden?
+- **Q41** In Hidden Tiger, I pass on the last card and my neighbor takes it. Can I still play my secret card before scoring? What if I take the last card myself?
+- **Q42** Can six people use the Amigo variant? Which player counts work, and how many tokens does everyone get?
+- **Q43** In Amigo, which numbers do we deliberately remove? What alternative is there for longer runs of high cards?
+- **Q44** In Amigo, after removing the three agreed numbers, how do we choose the other cards to leave out? Which gaps are known, and how big is the deck before the first flip?
+- **Q45** In Amigo with 10, 20 and 30 removed, I have 18, 19, 21 and 22. Does the known gap at 20 change how I score those cards?
+- **Q46** Can running out of tokens force me to take several cards in a row without a chance to pass?
+- **Q47** I've taken two cards in succession. Can I take a third? When does the player on my left get a turn?
+- **Q48** Does taking the final card make me the starting player next round if someone else got the most recent gift?
+- **Q49** Five of us have all spent every starting token passing the very first card around. Who has to take it, and how many tokens do they collect?
+- **Q50** In a six-player game I have 19 card points and no tokens at the end. Do my spent passes or the spare token in the box change my score?
+- **Q51** In Hidden Tiger I played my secret 34 and never got a neighboring card. Can I put it back into hiding at scoring? What does it cost me?
+- **Q52** In Hidden Tiger we've all played our secret cards but there are still cards in the draw deck. When do we score?

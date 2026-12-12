@@ -19,7 +19,7 @@ SETTINGS:
 - Question/source reviewers: gpt-6.1-sol, high reasoning effort.
 - Scope: each game's complete base/core rules. Record excluded optional modes
   and expansions; do not silently omit difficult core sections.
-- Initial question target: 20, then expand until meaningful coverage saturates.
+- Use the Rules Eval discovery loop for every bank. There is no question quota.
 - Do not commit or push unless I separately request it.
 
 LOCAL REFERENCES
@@ -72,20 +72,35 @@ explicitly in its initial prompt, then include all the following requirements.
    own authority. If an essential ruling cannot be sourced, record the precise
    gap and what would resolve it; do not quietly skip it or declare success.
 
-2. Prepare an initial bank of 20 meaningful questions with predetermined answers
-   and source references before dispatching readers. Reuse an existing larger
-   bank as the baseline if one already exists; do not shrink it. If the source
-   genuinely supports fewer distinct questions, document that with independent
-   coverage review rather than padding the set to reach a number.
+2. Start from the existing questions and key, or an empty set for a new game.
+   Write expected answers with precise source references before readers see
+   any questions. Retain every valid case across versions.
 
-3. Run two fresh blind reader subagents using gpt-6-luna/high. Use
-   fork_turns="none" and explicitly select the model and reasoning effort.
+3. Expand the bank. Map procedural source passages to questions.
+   Accept a new question only for a new rule, a rule-defined outcome branch, or
+   an interaction where timing, priority or an exception changes the ruling.
+   Reject cosmetic rewording, changed numbers within an already covered branch,
+   and mechanical recombinations without a distinct timing or exception issue.
+   Preserve earlier IDs, wording and answers in each expanded bank version.
+
+4. Keep a coverage map and acceptance/rejection ledger. For each round, a fresh
+   questioner works from the source and a separate reviewer checks each candidate
+   against the bank. Follow docs/rules-evals/README.md until three consecutive
+   complete rounds add no new cases. Any addition, including a new unresolved
+   question, resets the count. Map every core procedural passage. Then have a fresh
+   source/coverage reviewer challenge the bank and key, without seeing the summary
+   or reader outputs. If it finds a real gap, add it and repeat the stopping check.
+   Heat's 47 questions illustrate one game. Choose coverage by rule and interaction.
+
+5. Freeze the complete bank and key. Run two fresh blind reader subagents
+   using gpt-6-luna/high. Use fork_turns="none" and explicitly select the
+   model and reasoning effort.
    Give each only a frozen summary snapshot and question file, using the guide's
    reader prompt. Exclude sources, keys, earlier responses, grades, reviewer
    findings, parent history, browsing and prior game knowledge. Verify actual
    models from runtime metadata; never silently substitute another model.
 
-4. Compare every requested part of every answer against the fixed source-backed
+6. Compare every requested part of every answer against the fixed source-backed
    key. Record correct, partial and incorrect separately, with per-question
    evidence and reasons. Judge the answer, not its confidence/support label.
    Each answer must resolve all its requested parts; do not borrow missing facts
@@ -93,31 +108,15 @@ explicitly in its initial prompt, then include all the following requirements.
    retain material omissions, unsupported guesses, wrong rulings and contradictory
    caveats as findings. Seek fresh independent adjudication if a case is borderline.
 
-5. Repair summary gaps and ambiguities using general source-supported rules,
+7. Repair summary gaps and ambiguities using general source-supported rules,
    not an appended answer key. Freeze the next version and rerun the entire bank
    with two new readers. Keep questions and expected answers fixed throughout
    each repair series. Preserve all failed iterations and raw outputs. Explicitly
    version a genuine source/key correction rather than changing the target silently.
-   Continue until both readers answer the initial bank completely and correctly.
+   Continue until both readers answer the entire bank completely and correctly.
 
-6. Expand beyond the initial bank. Map procedural source passages to questions.
-   Accept a new question only for a new rule, a rule-defined outcome branch, or
-   an interaction where timing, priority or an exception changes the ruling.
-   Reject cosmetic rewording, changed numbers within an already covered branch,
-   and mechanical recombinations without a distinct timing or exception issue.
-   Preserve earlier IDs, wording and answers in each expanded bank version.
-
-7. Keep a coverage map and acceptance/rejection ledger. Continue targeted passes
-   until two consecutive passes produce no meaningfully new source-supported
-   questions after all core procedural passages have coverage. Then have a fresh
-   source/coverage reviewer challenge the bank and key, without seeing the summary
-   or reader outputs. If it finds a real gap, add it and repeat the stopping check.
-   Twenty is a seed and Heat's 47 is an example; neither is a universal cap or quota.
-
-8. Freeze the complete expanded bank and its key before testing. Run all N
-   questions, including the originals, with two fresh Luna readers. Repair and
-   rerun until both independently score N/N with zero partial, unresolved or
-   incorrect answers and no unsupported guesses replacing summary coverage.
+8. Confirm both readers independently score N/N with zero partial, unresolved
+   or incorrect answers and no unsupported guesses replacing summary coverage.
    Do not relax grading, remove hard questions or reuse informed readers to pass.
 
 9. Obtain an independent final source audit from a fresh reviewer that has not

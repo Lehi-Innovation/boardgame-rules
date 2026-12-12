@@ -1,6 +1,6 @@
 # Rules summary question answering workflow
 
-Use this workflow to test whether an assistant can answer table questions from a game's summary alone, then repair gaps against the authoritative rules. Start with 20 questions and expand coverage when needed. Freeze each question-bank version before testing it with two independent readers. Continue repairs until both readers answer every question completely and correctly from the exact final summary.
+Use this workflow to test whether an assistant can answer table questions from a game's summary alone, then repair gaps against the authoritative rules. Use [Rules Eval](../../rules-evals/README.md) to build the question bank before testing. Freeze each question-bank version before testing it with two independent readers. Continue repairs until both readers answer every question completely and correctly from the exact final summary.
 
 This complements the repository's [semantic audit](../../../CLAUDE.md#semantic-audit): source auditing checks the summary's rules, while this test checks whether readers can recover and apply them. A passing question set does not replace an independent source audit.
 
@@ -10,6 +10,8 @@ For multiple games, use the [local coordinator prompt](multi-game-prompt.md) to 
 
 | Role | Inputs | Responsibility |
 |---|---|---|
+| Questioner | Rulebook and round focus only | Independently propose a fresh batch of table questions |
+| Coverage reviewer | Rulebook, proposed questions, current bank, key and coverage map | Check every candidate, document matches and identify missing rules |
 | Evaluator | Authoritative rules, questions, fixed answer key, summary and reader outputs | Prepare the key, grade every requested part and retain evidence |
 | Reader A | Frozen summary and questions only | Independently answer the complete question bank |
 | Reader B | The same frozen summary and questions only | Independently answer the complete question bank |
@@ -20,8 +22,8 @@ The evaluator may also perform repairs and compare answers with the fixed key, a
 
 ## Prepare the source and answer key
 
-1. Select a game with both `rules/<slug>.md` and authoritative source material, usually `extracted/<slug>-rules.txt`. Read the complete relevant source. Identify the edition and scope, such as the core game without expansions. If the extraction is incomplete or a diagram is essential, inspect the source PDF before writing the key.
-2. Write an initial 20 questions covering routine play and consequential edge cases. Include timing, legal actions, card or component destinations, resource costs, exceptions, scoring and end conditions. Use concrete scenarios where they expose ambiguity. Keep every question within the chosen source's scope.
+1. Select a game with both `rules/<letter>/<slug>.md` and authoritative source material, usually `extracted/<slug>-rules.txt`. Read the complete relevant source. Identify the edition and scope, such as the core game without expansions. If the extraction is incomplete or a diagram is essential, inspect the source PDF before writing the key.
+2. Use the discovery loop below to cover routine play and consequential edge cases. Include timing, legal actions, card or component destinations, resource costs, exceptions, scoring and end conditions. Use concrete scenarios where they expose ambiguity. Keep every question within the chosen source's scope.
 3. Write the expected answers before dispatching readers. Include every material fact requested by each question and exact source references. Label extraction line numbers as such; they are not PDF page numbers. Prefer source-first question design; record whether the evaluator also saw the summary when selecting questions.
 4. Fix the grading standard before seeing reader answers. Save questions separately from the key, and fingerprint both plus the source with SHA-256. Do not disclose the key to readers.
 
@@ -33,7 +35,9 @@ Map the source's procedural passages to the existing questions. Add a question w
 
 Record each accepted question's source references and what it adds beyond earlier questions. Review setup, action limits, phase order, component destinations, boundary conditions, resource exhaustion, scoring and end conditions in separate passes. Keep a rejection ledger as well: record later candidates and why they repeat existing coverage or need a different authoritative source.
 
-A practical stopping rule is two consecutive targeted passes with zero qualifying additions after all core procedural passages have coverage, followed by a separate source review that actively challenges the claimed saturation. If that review finds a real gap, add it and repeat the stopping check. Preserve the review and the coverage map. This establishes working saturation under the stated source and novelty criteria, not proof that every conceivable scenario has been enumerated.
+Follow the [Rules Eval discovery loop](../../rules-evals/README.md#2-discover-questions-until-three-consecutive-rounds-find-nothing-new) even for an existing bank. Each round uses a fresh questioner and a separate reviewer who checks every proposal against the current list. Save newly unresolved questions outside the scored set. Reset the count for every distinct addition, including an unresolved one. Require **three consecutive fully reviewed rounds with no additions** and a complete coverage map.
+
+Then have an independent reviewer challenge the bank and key against the source without seeing the summary or reader outputs. Preserve the review. Any gap reopens discovery and resets the count. This establishes working coverage for the stated scope.
 
 Freeze the expanded question bank and its source-backed key before readers see them. Run the complete expanded bank, including earlier questions, so new summary repairs cannot silently break previous answers. The Heat expansion grew from 20 to 47 questions; its [coverage ledger](heat-pedal-to-the-metal/2026-11-04/coverage-expansion-01/coverage-ledger.json) records two passes adding questions and two subsequent passes adding none.
 
@@ -159,8 +163,8 @@ Before claiming success, check all of the following against the saved files:
 Run the repository checks appropriate to the changes. For a rules edit, use:
 
 ```bash
-.venv/bin/python -m scripts.validate rules/<slug>.md
-.venv/bin/python -m scripts.stamp_verification rules/<slug>.md
+.venv/bin/python -m scripts.validate rules/<letter>/<slug>.md
+.venv/bin/python -m scripts.stamp_verification rules/<letter>/<slug>.md
 .venv/bin/python -m scripts.generate_index
 .venv/bin/python -m scripts.generate_manifest
 .venv/bin/python -m scripts.catalog

@@ -203,24 +203,23 @@ omitted subsystems, invented mechanics) resist automated fixing.
 
 ### Rules Summary Question Answering
 
-Use [docs/quality/summary-qa/README.md](docs/quality/summary-qa/README.md) to
-evaluate whether readers can answer table questions from a summary alone.
-Start with 20 questions and a source-backed answer key before dispatching two
-fresh-context reader subagents. Readers see only a frozen summary and questions;
-they must not see the source, key, earlier answers, grades, or parent chat.
-Set the requested model explicitly and retain actual model provenance.
+Use `$rules-eval <game>` in Codex or `/rules-eval <game>` in Claude Code.
+Add `--check-only` for a read-only evaluation. Follow the
+[Rules Eval discovery loop](docs/rules-evals/README.md) and the
+[summary QA guide](docs/quality/summary-qa/README.md).
 
-Grade every requested part against the unchanged key. Repair partial or incorrect
-answers using the authoritative source, then repeat with two new readers until
-both answer the complete frozen question bank correctly. Expand coverage in a
-new benchmark version when requested, preserving earlier questions and answers.
-Count a question as new only for a distinct rule, outcome branch, or consequential
-interaction; stop after two targeted passes add none and a separate source
-review finds no further meaningful gaps. Keep a coverage and rejection ledger.
-A separate source auditor must cover the final summary; the
-repairer cannot supply that independent sign-off. Preserve snapshots, hashes,
-raw responses, grades, findings, and all failed iterations. A fixed-question
-pass measures regression coverage and does not replace semantic verification.
+In each round, a fresh questioner works from the rulebook. A different agent
+checks every candidate against the current list. Keep the coverage map and
+decision ledger. Continue until three consecutive rounds add no new questions
+and an independent source review finds no gaps. Any new case resets the count.
+
+Freeze the complete questions and key. Set the requested model when specified.
+Give two fresh readers only the summary snapshot and questions, without
+inherited history. Grade every part,
+repair from the source and retest the whole set with two new readers until
+both pass. Preserve versions, hashes, model provenance, responses, grades,
+findings and failed iterations. Have a separate source auditor check the final
+summary. A fixed-question pass does not replace semantic verification.
 
 The guide includes reusable prompts, completion checks, and the Heat pilot's
 gpt-6.1-sol and gpt-6-luna results.
