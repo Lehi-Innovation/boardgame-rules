@@ -7,7 +7,7 @@ play_time: "30 min"
 designer: "Stefan Dorra"
 source_pdf: "for-sale-rules.pdf"
 extracted_date: "2026-03-19"
-summarized_date: "2026-03-19"
+summarized_date: "2026-12-11"
 verification: "unverified"
 verification_date: "2026-06-12"
 ---
@@ -17,93 +17,66 @@ verification_date: "2026-06-12"
 > 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/for-sale-rules.txt) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20For%20Sale&game=for-sale)
 <!-- verification:end -->
 
-
 ## Overview
 
-For Sale is a fast-playing auction and hand-management card game played in two phases. In Phase 1, players bid coins to buy property cards (houses). In Phase 2, players simultaneously play their acquired properties to win cheque cards. The player with the most money at the end wins.
+Buy one House per auction, then sell one per round for a Cheque. A high House helps you claim a large Cheque, but every coin you save at auction also counts toward your final total.
 
 ## Components
 
-- 30 House cards (numbered 1-30)
-- 30 Cheque cards: 14 numbered 2-15 (two copies of each) plus 2 of value 0 marked "Refuse"
+- 30 Houses, each with a different number from 1 to 30
+- 30 Cheques, two each of 2 through 15 and two worth 0
+- Money for bidding. Count each coin as one unit and read Cheques in thousands, so a 12,000 Cheque is worth 12 coins.
 
 ## Setup
 
-1. Separate House cards from Cheque cards. Shuffle each into separate decks.
-2. For 4 players: remove the top 2 House cards without looking at them.
-3. Distribute starting coins based on player count:
-   - 3 players: 28 coins each
-   - 4 players: 21 coins each
-   - 5 players: 16 coins each
-   - 6 players: 14 coins each
-4. Keep coins hidden. Randomly determine the first player.
+Shuffle the Houses and Cheques separately. With **4 players**, set aside the top **2 Houses and 2 Cheques** unseen. That leaves 28 cards in each deck for seven full rounds per phase. The [IELLO rules, page 3](https://iellogames.com/wp-content/uploads/2020/07/For-Sale_Rulebook_EN_V2.pdf#page=3) clarify this setup.
+
+| Players | Coins each | Rounds per phase |
+|---|---|---|
+| 3 | 28 | 10 |
+| 4 | 21 | 7 |
+| 5 | 16 | 6 |
+| 6 | 14 | 5 |
+
+Keep unspent money hidden. Choose the first player at random.
 
 ## Turn Structure
 
-### Phase 1: Buying Houses
-
-This phase consists of multiple bidding rounds, ending when all House cards are distributed.
-
-**Each Round:**
-1. Draw as many House cards as there are players and place them face-up in the center.
-2. Players bid in clockwise order starting with the first player.
-
-**On Your Turn (clockwise):**
-- **Bid**: Place coins in front of you, visible to all. The first bidder may bid any amount. Subsequent bids must be higher than the current highest. If the turn returns to you, you may increase your bid or pass.
-- **Pass**: Take the lowest-value House card still available. Recover half your bid (rounded up); the rest is removed from the game. You are out for the rest of this round.
-
-**Round End**: When only one player remains, they pay ALL their bid coins (removed from game) and take the last available House card.
-
-The player who took the highest-valued card becomes the first player for the next round.
-
-### Phase 2: Selling Houses
-
-Multiple rounds continue until all Cheque cards are distributed.
-
-**Each Round:**
-1. Draw as many Cheque cards as there are players and place them face-up.
-2. All players simultaneously select 1 House card from their hand and play it face-down.
-3. Reveal all played House cards. The player with the highest-valued House takes the highest Cheque; second-highest House takes the second-highest Cheque, and so on.
-4. Played House cards are discarded.
+1. **Buy.** Reveal one House per player. Go clockwise, skipping anyone who has passed. As soon as one player remains, settle the auction. That player opens the next auction. Finish the entire House deck before selling.
+2. **Sell.** Reveal one Cheque per player. Everyone plays a House simultaneously. Award one Cheque to each player, then repeat until all Houses have been sold.
 
 ## Actions
 
-The only decisions are bidding amounts (Phase 1) and which House card to play (Phase 2).
+### Buy a House
+
+- **Bid or raise.** Put your bid in view. The first bidder chooses the opening amount. Each later bid must beat the highest total. If you already have 2 coins out and want to bid 5, add 3.
+- **Pass.** Take the lowest remaining House into your hand and leave this auction. Recover half your bid, **rounding the refund up** under the coin rules. Return the rest to the box. Passing before bidding costs nothing. If you cannot raise, you must pass.
+- **Last player.** Take the highest House and pay your entire bid immediately. You have no further opportunity to pass.
+
+### Sell a House
+
+Choose one House from your hand face down. Reveal together. Match Houses to Cheques from highest to lowest. For example, if the Houses are 27, 19 and 4 and the Cheques are 11, 11 and 0, the two higher Houses each earn 11. The 4 earns nothing. Keep won Cheques face down and discard the sold Houses.
 
 ## Scoring / Victory Conditions
 
-After all Cheque cards are distributed:
-- Sum the values of all your Cheque cards.
-- Add any remaining coins (each coin = 1 point).
-- The player with the highest total wins.
+Add your Cheques and unspent coins. The highest total wins. If tied, the tied player with more unspent coins wins. If that also ties, share the win.
 
 ## Special Rules & Edge Cases
 
-- **4-Player Adjustment**: Remove 2 House cards at the start; this means not all properties are available.
-- **Passing Recovery**: When passing, you recover half your bid rounded UP. If you bid 5, you get 3 back.
-- **Last Bidder Pays All**: The final remaining bidder in a round loses all their bid coins.
-- **Ties in Phase 2**: If two players play the same valued House card (not possible with standard 1-30 cards), the earlier player in turn order takes the higher Cheque.
-- **0-Value Cheques**: The "Refuse" cheque cards are worth 0 and are always the worst possible outcome.
-- **Coins Are Points**: Unspent coins count toward your final score. Overbidding in Phase 1 is costly.
+**Check your edition before bidding.** On a bid of 5, the [coin rules](https://lehi-innovation.github.io/boardgame-rules/extracted/for-sale-rules.txt) refund 3 when you pass. The [IELLO English bill edition, page 5](https://iellogames.com/wp-content/uploads/2020/07/For-Sale_Rulebook_EN_V2.pdf#page=5) rounds the refund down to 2. The last bidder pays all 5 in either edition.
+
+### Optional variant with one fewer House
+
+Use the [IELLO variant setup](https://iellogames.com/wp-content/uploads/2020/07/For-Sale_Rulebook_EN_V2.pdf#page=11) in place of the standard removals. Set aside 10 cards from each deck at 3 players, 2 from each at 5, and none at 4 or 6. The linked coin text says 3 at 5 players, which leaves 27 Houses for auctions of 4. IELLO's 28 Houses make seven complete auctions.
+
+- Reveal one fewer House than players. The first player to pass takes back their entire bid and gets no House. Resolve later passes normally.
+- Reveal one Cheque per player who still has Houses. Players with empty hands drop out. If only one player has Houses left, they take all remaining Cheques.
 
 ## Player Reference
 
-### Starting Coins
-| Players | Coins Each |
-|---------|-----------|
-| 3 | 28 |
-| 4 | 21 |
-| 5 | 16 |
-| 6 | 14 |
-
-### Phase 1 Quick Reference
-- Draw cards = number of players
-- Bid or Pass (clockwise)
-- Pass: take lowest card, recover half bid (round up)
-- Last player: pay all, take remaining card
-
-### Phase 2 Quick Reference
-- Draw cheques = number of players
-- All play 1 House card simultaneously (face-down)
-- Highest House = highest Cheque
-- Final score = Cheque values + remaining coins
+| Standard game | What to do |
+|---|---|
+| Pass | Take the lowest House and recover half your bid, rounded up in the coin rules |
+| Last bidder | Pay the full bid, take the highest House and open the next auction |
+| Sell | Reveal together and match highest to highest |
+| Final total | Cheques plus coins, then coins alone to break a tie |

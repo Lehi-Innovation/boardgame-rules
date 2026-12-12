@@ -6,7 +6,7 @@ player_count: "2-4"
 play_time: "30-45 min"
 designer: "Peer Sylvester"
 source_pdf: "https://www.ospreypublishing.com/media/3yxddtqg/tkid2_rulebook.pdf"
-summarized_date: "2026-11-19"
+summarized_date: "2026-12-11"
 rulebook_version: "Osprey Games, Second Edition (2020)"
 verification: "unverified"
 ---
@@ -42,11 +42,12 @@ Players influence Scottish, Welsh, and English factions competing over eight reg
 
 ## Turn Structure
 
-On your turn choose **one**:
-- **Take an action:** Play one card from your hand, resolve it, then **always summon exactly one follower from any region to your court**. The summoned follower need not come from the region affected by the action, but cannot come directly from supply. Discard the used action card face up. Cards cannot be reused; you have at most eight actions total.
-- **Pass:** Do nothing now, but you may play a card on a subsequent turn.
+Choose one option on your turn.
 
-**When every player passes consecutively**, immediately resolve the next power struggle, then resume normal turns with the next player. Passing is not a permanent withdrawal.
+- **Act.** Play a card, resolve it, then discard it face up. Immediately take one follower from any region into your court, even if your action affected a different region. You cannot take a follower from the supply. Each card is single-use.
+- **Pass.** Skip this turn without taking a follower. You may act again when play returns to you.
+
+Once everyone passes in succession, resolve one power struggle. An action breaks the sequence of passes. Unless the game ends, the player clockwise from the last passer takes the next turn.
 
 ### Resolve a power struggle
 
@@ -60,7 +61,9 @@ On your turn choose **one**:
 
 **Partial actions:** Carry out as much of a played card's effect as possible. If none is possible, the card can still be played, and you still summon a follower to court.
 
-## Basic Action Cards
+## Actions
+
+### Basic action cards
 
 - **Scottish / Welsh / English Support:** Add two followers of the indicated faction from supply into **one** eligible region bordering a region controlled by that faction. Until that faction's home region has either a control or instability disc, you may instead use a region bordering its home (**Moray** / **Gwynedd** / **Essex**, respectively). Place as many of the two as supply permits.
 - **Negotiate:** Swap any two face-up region cards that do not already bear negotiation discs, and put your negotiation disc on one of those cards. If fewer than two eligible cards remain, no swap occurs.
@@ -69,6 +72,23 @@ On your turn choose **one**:
 - **Assemble** (two copies per player): Add one follower of **each** faction from supply into any eligible region(s), together or separately. Skip any color unavailable in supply.
 
 For Manoeuvre and Outmanoeuvre, the required legal swap must be performed if possible, even if strategically unhelpful. All movement restrictions still apply.
+
+### Advanced game — Cunning cards
+
+Each player substitutes three unique, secret cunning cards for their three basic Support cards, retaining the other five action cards.
+
+- **Spy:** Copy the face-up top action card of another player's discard pile.
+- **Ambush:** Add two Scottish followers from supply to one region, then return one follower from that region to supply; may remove one just added.
+- **March:** Move two followers from one region into a single neighboring region. Move one if two are impossible.
+- **Plot:** Cannot be played as an action. Reveal when deciding the winner: counts as one follower of any faction you choose. In a coronation, if still tied in followers among the two strongest factions, Plot beats the normal final card-exhaustion tiebreak.
+- **Aid:** Choose the faction with the most followers in supply (choose freely among tied factions); place two of its followers into one region.
+- **Influence:** Swap one English follower from one region with two non-English followers from another; fall back to one-for-one if necessary.
+- **Dispute:** Swap one Welsh follower from one region with one non-Welsh follower from another.
+- **Edict:** Swap two Scottish followers from one region with two non-Scottish followers in an adjacent region. If impossible, try 1-for-2 or 2-for-1, then 1-for-1.
+- **Resist:** Add two non-Scottish followers to a single region bordering a Scottish-controlled region; prior to Moray resolving, may use a region bordering Moray.
+- **Muster:** In a region bordering Scottish-controlled territory (or Moray before it resolves), remove one Scottish follower to supply, then add two followers from supply into that same region. If no Scottish follower is available in an eligible region, add two without removal.
+- **Quell:** Welsh equivalent of Muster using Gwynedd.
+- **Suppress.** Choose a region bordering English-controlled territory or, while Essex is unresolved, a region bordering Essex. Return one English follower and then one other follower from that region to the supply. Add one follower of any faction from the supply to the same region. If no eligible region has an English follower, remove just one other follower before adding one. If all eligible regions are empty, just add one. With no eligible region, the card has no effect.
 
 ## Scoring / Victory Conditions
 
@@ -91,28 +111,20 @@ Players opposite each other are teammates. **No tactical discussion or showing c
 - **Invasion:** Combine teammates' court followers and count complete trios; tied teams break by last team to play an action card.
 - **Coronation:** Keep the courts separate; compare each player's followers as normal, and that player's teammate also wins. The final card-exhaustion tiebreak is decided at team level.
 
-## Advanced Game: Cunning Cards
+## Special Rules & Edge Cases
 
-Each player substitutes three unique, secret cunning cards for their three basic Support cards, retaining the other five action cards.
+- **An action with no effect still counts.** If only one region card can be swapped, you may play Negotiate. Leave the card order unchanged, discard Negotiate and summon a follower. This also breaks a sequence of passes.
+- **Discard piles.** Leave only your most recent action visible. You may inspect your own earlier cards. Other players can see only your top card.
+- **Swaps.** Both Manoeuvre and Outmanoeuvre allow same-faction exchanges. Passing does not count as an intervening action for the restriction on undoing another player's swap.
+- **Negotiation discs** lock the position of a region card. Its region can still gain or lose followers until the power struggle resolves.
+- **The eighth struggle can trigger an invasion.** If it places the third instability disc, score complete trios even though all regions have now resolved.
 
-- **Spy:** Copy the face-up top action card of another player's discard pile.
-- **Ambush:** Add two Scottish followers from supply to one region, then return one follower from that region to supply; may remove one just added.
-- **March:** Move two followers from one region into a single neighboring region. Move one if two are impossible.
-- **Plot:** Cannot be played as an action. Reveal when deciding the winner: counts as one follower of any faction you choose. In a coronation, if still tied in followers among the two strongest factions, Plot beats the normal final card-exhaustion tiebreak.
-- **Aid:** Choose the faction with the most followers in supply (choose freely among tied factions); place two of its followers into one region.
-- **Influence:** Swap one English follower from one region with two non-English followers from another; fall back to one-for-one if necessary.
-- **Dispute:** Swap one Welsh follower from one region with one non-Welsh follower from another.
-- **Edict:** Swap two Scottish followers from one region with two non-Scottish followers in an adjacent region. If impossible, try 1-for-2 or 2-for-1, then 1-for-1.
-- **Resist:** Add two non-Scottish followers to a single region bordering a Scottish-controlled region; prior to Moray resolving, may use a region bordering Moray.
-- **Muster:** In a region bordering Scottish-controlled territory (or Moray before it resolves), remove one Scottish follower to supply, then add two followers from supply into that same region. If no Scottish follower is available in an eligible region, add two without removal.
-- **Quell:** Welsh equivalent of Muster using Gwynedd.
-- **Suppress:** English home/controlled-border action: remove an English follower and another follower from one eligible region, then add a follower from supply there. Follow the partial-action fallback in the official rulebook if a required follower is absent.
+## Player Reference
 
-## Important Clarifications
-
-- **Recruitment is mandatory after *every* played action**, including a card that produces no board change. A follower must come from a region, not the supply.
-- **You may pass repeatedly** and still play cards later.
-- **Court followers are never returned** during power struggles.
-- **Negotiation discs mark region cards**, blocking further swaps of those cards; they do not mark regions on the board.
-- **Faction ranking** for coronation uses controlled *regions*, not total followers on the board.
-- Consult the [official rulebook](https://www.ospreypublishing.com/media/3yxddtqg/tkid2_rulebook.pdf) for exact card wording and unusual partial-action interactions; the PDF is the source of authority.
+| When | What to check |
+|---|---|
+| After playing a card | Resolve as fully as possible, discard it and summon one follower from a region |
+| After everyone passes in succession | Resolve the lowest-numbered face-up region card |
+| During a struggle | A sole leader gains control. A tie for first or an empty region causes instability. Clear the region and flip its card. |
+| Third instability disc | Invasion. Count complete trios, pooling teammates' courts. Latest action breaks a tie. |
+| Eight struggles with fewer than three unstable regions | Coronation. Keep courts separate. Compare support for the strongest faction, then the runner-up, then who finished playing cards first. Check Plot in the advanced game. |

@@ -7,7 +7,7 @@ play_time: "20 min"
 designer: "Günter Cornett, Alvydas Jakeliunas"
 source_pdf: "hey-thats-my-fish-rules.pdf"
 extracted_date: "2026-03-16"
-summarized_date: "2026-03-16"
+summarized_date: "2026-12-11"
 rulebook_version: "Plan B Games 2023"
 verification: "unverified"
 verification_date: "2026-06-12"
@@ -23,87 +23,58 @@ verification_date: "2026-06-12"
 
 ## Overview
 
-2–4 players move penguin figures across a shrinking hex board of ice floe tiles, collecting fish. The board breaks apart as tiles are removed each turn. The player who collects the most fish when all penguins are stranded wins.
+Move your penguins across the ice and collect the floes they leave behind. Each move opens a gap that can cut off a route. The player with the most fish wins.
 
 ## Components
 
-| Component | Quantity |
-|---|---|
-| Ocean boards | 4 |
-| Ice floe tiles (total) | 60 |
-| — One-fish tiles | 30 |
-| — Two-fish tiles | 20 |
-| — Three-fish tiles | 10 |
-| Penguin figures (4 colors, 4 each) | 16 |
-
-Tiles are double-sided: fish side up = ice floe present; empty water side up = removed.
+- 4 ocean boards
+- 60 ice floes, with fish on the front and water on the back. There are 30 with one fish, 20 with two and 10 with three.
+- 16 penguins in 4 colors, 4 per color
 
 ## Setup
 
-1. Assemble the 4 ocean boards (fish icons all facing the same direction).
-2. Shuffle all 60 ice floe tiles face-down, then place them all face-up randomly on the boards.
-3. Each player chooses a color and takes their penguins:
-   - **2 players:** 4 penguins each
-   - **3 players:** 3 penguins each
-   - **4 players:** 2 penguins each
-4. Starting with the youngest player and going clockwise, each player places **one penguin** on an unoccupied **1-fish tile**. Repeat until all penguins are placed.
+1. Join the four ocean boards with the fish icons facing the same way. Shuffle the floes face down, then fill every space at random, fish side up.
+2. If everyone agrees, swap floes before placing penguins to spread the two- and three-fish tiles more evenly.
+3. Choose a color each. Take **4 penguins each with 2 players**, **3 each with 3 players** or **2 each with 4 players**.
+4. Starting with the youngest player, go clockwise placing one penguin at a time on an empty **one-fish** floe. Repeat until everyone has placed all their penguins.
 
 ## Turn Structure
 
-Each turn has exactly two steps: **Move** then **Collect**. See Actions below.
+The youngest player also takes the first move. Play clockwise. At the start of your turn, check **all** your penguins.
+
+- If any can move, you must move one and collect the floe it left.
+- If none can move, collect the floes under all your penguins and remove your figures. Skip your turns for the rest of the game.
 
 ## Actions
 
-### 1. Move one penguin
+### Move one penguin
 
-Move any one of your penguins in a **straight line** in any of the six hex directions. Rules:
-- The penguin may move **as far as you want** in one direction.
-- It **cannot change direction** mid-move.
-- It cannot move onto or **through** a tile occupied by **any** penguin (including your own).
-- It cannot move onto or through **empty water** (gaps where tiles have been removed).
+Choose one of the six straight lines out of its space. Move at least one floe along that line. You may stop on any empty floe before the first gap, penguin or board edge. You cannot turn, jump over water or pass through a penguin of any color. After setup, you may land on floes showing **any** number of fish.
 
-### 2. Collect one ice floe tile
+### Collect the starting floe
 
-Take the tile the penguin **started its move from** and add it face-up to your collection. That space is now open water.
+Lift the tile you moved **from** and place it face up in your pile. Leave the destination and all crossed tiles on the board. The space you emptied is now open water.
 
-Then play passes clockwise.
-
-## Turn Structure (Summary)
-
-1. Move one penguin (straight line, any distance)
-2. Collect the tile the penguin left
-
-## Stuck Penguins
-
-If a player **cannot move any** of their penguins on their turn, they are eliminated from further turns. All their penguins are removed from the board and the tiles those penguins were **standing on** are added to that player's collection.
-
-## End of Game
-
-The game ends when all penguins have been removed from the board (all players are stuck). Any uncollected tiles are returned to the box.
+For example, a penguin leaves a one-fish floe, crosses a two-fish floe and lands on a three-fish floe. You collect **one fish** now. The three-fish floe stays under the penguin until it moves again or you remove your penguins.
 
 ## Scoring / Victory Conditions
 
-- Count the **total fish** on your collected tiles.
-- Most fish wins.
-- **Tiebreaker:** The tied player with the most collected **tile count** wins.
-- If still tied, all tied players share the victory.
+When the last penguins have been removed, return any unclaimed floes to the box. Count every fish on your collected tiles, including the ones you took on your final turn.
+
+1. Most fish wins.
+2. If tied, compare the number of tiles collected by the tied players. More tiles wins.
+3. If still tied, those players share the win.
 
 ## Special Rules & Edge Cases
 
-- **Penguin placement:** Penguins may only be placed on **1-fish tiles** during setup (not 2- or 3-fish tiles).
-- **Your own penguins block you:** A penguin cannot move through or onto a tile occupied by one of your own penguins.
-- **Collecting the starting tile only:** You collect the tile the penguin *moved from*, not the tile it moved *to*.
-- **Tile switching at setup:** If all players agree, they may rearrange tiles during setup to more evenly distribute 2- and 3-fish tiles.
-- **Last tile:** A penguin standing on an isolated tile (no legal moves) is removed and its tile added to that player's collection.
+- **One penguin is stranded.** Leave it and its floe in place while another of yours can move. It still blocks movement. You collect all occupied floes together only when none of your penguins can move on your turn.
+- **Only you can still move.** Keep taking turns, one move at a time. On your first turn without a legal move, collect your occupied floes. Any other tiles left on the board go unclaimed.
 
 ## Player Reference
 
-| Players | Penguins per player |
+| Check | Ruling |
 |---|---|
-| 2 | 4 |
-| 3 | 3 |
-| 4 | 2 |
-
-**On your turn:** Move a penguin in a straight line → collect the tile it moved from.
-
-**Win condition:** Most fish. Tiebreaker: most tiles collected.
+| Where can I start? | An empty one-fish floe |
+| Where can I move? | Any empty floe in a straight, uninterrupted line |
+| What do I collect? | The starting floe after a move, or all your occupied floes if you cannot move at all |
+| What breaks a tie on fish? | Most collected tiles, then shared victory |

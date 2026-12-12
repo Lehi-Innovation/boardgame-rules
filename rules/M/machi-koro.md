@@ -7,7 +7,7 @@ play_time: "30 min"
 designer: "Masao Suganuma"
 source_pdf: "machi-koro-rules.pdf"
 extracted_date: "2026-03-21"
-summarized_date: "2026-03-21"
+summarized_date: "2026-12-11"
 verification: "unverified"
 verification_date: "2026-06-12"
 ---
@@ -17,94 +17,70 @@ verification_date: "2026-06-12"
 > 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/machi-koro-rules.txt) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20Machi%20Koro&game=machi-koro)
 <!-- verification:end -->
 
-
 ## Overview
 
-Machi Koro is a fast-paced city-building card game where each player is the mayor of a small town, rolling dice to earn income from establishments and using that income to build new establishments and landmarks. The first player to complete all four of their landmark cards wins.
+Race to complete all four Landmarks in your city. Every roll can earn you money, even on another player's turn. Only the player who rolled can build.
 
 ## Components
 
-- 108 cards total:
-  - 8 starting Establishment cards (4 Wheat Fields, 4 Bakeries)
-  - 16 starting Landmark cards (4 sets of 4 Landmarks each)
-  - 72 supply Establishment cards
-  - 12 Major Establishment cards
-- 78 coins (42 x 1-coin, 24 x 5-coin, 12 x 10-coin)
+- 24 starting cards, with a Wheat Field, a Bakery and four Landmarks per player
+- 84 supply cards, including 72 regular and 12 Major Establishments
+- 78 coins, comprising 42 ones, 24 fives and 12 tens
 - 2 dice
 
 ## Setup
 
-1. Each player places their 2 starting establishments face-up: 1 Wheat Field and 1 Bakery.
-2. Each player places their 4 Landmark cards face-down (Under Construction): Train Station, Shopping Mall, Amusement Park, Radio Tower.
-3. Create a marketplace by arranging all Supply cards in stacks by type, ordered by activation number (lowest to highest).
-4. Give each player 3 coins. Form a bank with remaining coins.
-5. Determine starting player.
+1. Give each player 3 coins, a face-up Wheat Field and a face-up Bakery.
+2. Place each player's four Landmarks under construction, face down. Return unused starting cards to the box.
+3. Sort all supply Establishments into face-up stacks by name. Arrange the stacks by activation number, lowest to highest.
+4. Put the remaining coins in the bank. Choose a starting player and play clockwise.
 
 ## Turn Structure
 
-Each turn consists of three phases in order:
-
-1. **Roll Dice**
-2. **Earn Income**
-3. **Construction**
+1. **Roll.** Roll one die. With a completed Train Station, choose one or two dice each turn. With two dice, use their sum.
+2. **Earn income.** Everyone checks for cards matching the roll. Resolve red first, blue and green next, then purple.
+3. **Build.** You may pay for one Establishment or one Landmark. Finish your turn even if the roll earned you nothing.
 
 ## Actions
 
-### 1. Roll Dice
+### Resolve the roll
 
-- Roll 1 die. Once the Train Station landmark is completed, the player may choose to roll 1 or 2 dice.
-- When rolling 2 dice, always sum both dice.
+| Order | Matching cards | Who collects? |
+|---|---|---|
+| 1 | Red restaurants | Opponents collect from the roller |
+| 2 | Blue primary industries | Every owner collects from the bank, including the roller |
+| 2 | Green secondary industries | Only the roller collects from the bank |
+| 3 | Purple Major Establishments | Only the roller resolves their printed effects |
 
-### 2. Earn Income
+Apply each matching copy. If you owe several players, pay them **counterclockwise**, starting with the player on your right. Pay as much as you can. Any shortfall is forgiven immediately. The bank does not cover it.
 
-All establishments with activation numbers matching the dice roll trigger their effects. Activation order:
+### Construct one card
 
-| Priority | Type | Color | When Activates |
-|----------|------|-------|----------------|
-| 1st | Restaurants | Red | On any player's turn; take coins from the roller |
-| 2nd | Primary Industry | Blue | On anyone's turn; get coins from bank |
-| 2nd | Secondary Industry | Green | On your turn only; get coins from bank |
-| 3rd | Major Establishments | Purple | On your turn only; special effects |
+Pay the bank the cost in the lower left corner. Take an Establishment from its supply stack and place it face up, or flip one of your Landmarks to its completed side. You may skip construction. You can own several copies of a regular Establishment, but only **one of each distinct purple card**.
 
-- If a player owns multiple copies of an establishment, the effect is multiplied by the number of copies.
-- **Payments between players:** If a player cannot pay the full amount owed, they pay what they can; the remainder is forgiven. A player's coin total cannot go below zero.
-- When multiple players are owed payment simultaneously, pay in reverse turn order (counter-clockwise from the roller).
+### Landmark effects
 
-### 3. Construction
+| Landmark | Cost | Effect once complete |
+|---|---|---|
+| Train Station | 4 | Choose one die or two when you roll |
+| Shopping Mall | 10 | Each of your bread- or cup-icon cards earns 1 extra coin when it activates |
+| Amusement Park | 16 | Rolling doubles gives you another turn after this one |
+| Radio Tower | 22 | Once on your turn, you may reroll your dice before resolving income |
 
-The player may build ONE of the following:
-- **Purchase a Supply Establishment** from the marketplace by paying its construction cost. Add it face-up to your play area.
-- **Complete a Landmark** by paying its completion cost. Flip it face-up to activate its permanent effect.
-
-Restrictions:
-- Players may own only 1 copy of each Major Establishment (purple).
-- Players may own multiple copies of all other establishment types.
-- Landmarks may be completed in any order.
+The [illustrated rulebook, page 7](https://cdn.1j1ju.com/medias/89/cb/e8-machi-koro-rulebook.pdf#page=7) shows the costs and symbols on the four Landmarks.
 
 ## Scoring / Victory Conditions
 
-The first player to complete all 4 of their Landmarks wins immediately.
+Complete your Landmarks in any order. **You win as soon as you finish your fourth Landmark.** There is no final round or comparison of coin totals.
 
 ## Special Rules & Edge Cases
 
-### Landmark Effects
-
-| Landmark | Cost | Effect |
-|----------|------|--------|
-| Train Station | 4 coins | May roll 1 or 2 dice |
-| Shopping Mall | 10 coins | Bakery/Cafe type cards earn +1 coin each |
-| Amusement Park | 16 coins | If you roll doubles, take another turn |
-| Radio Tower | 22 coins | Once per turn, you may re-roll your dice |
-
-- **Amusement Park:** Only triggers on doubles when rolling 2 dice (requires Train Station first).
-- **Radio Tower:** The re-roll replaces the original roll entirely.
-- Restaurant (red) cards activate before the roller collects any income, potentially leaving the roller with 0 coins before their own establishments activate.
+- **Several opponents want payment.** You roll 3 with 3 coins. The player on your right owns two Cafés and the next player counterclockwise owns three. Pay the first player 2 and the second 1. The remaining 2 are forgiven. Your Bakery then earns its income, which you keep.
+- **Shopping Mall and duplicates.** Two Bakeries that would each earn 1 now earn 2 each, for 4 total. Apply the bonus separately to every eligible card.
+- **Doubles.** You can build the Amusement Park before the Train Station, but you need to roll two dice to get doubles.
 
 ## Player Reference
 
-| Card Type | Color | Activation |
-|-----------|-------|------------|
-| Primary Industry | Blue | Anyone's roll; income from bank |
-| Secondary Industry | Green | Your roll only; income from bank |
-| Restaurants | Red | Others' rolls; take from the roller |
-| Major Establishments | Purple | Your roll only; special effects |
+- **Start** with 3 coins, Wheat Field, Bakery and four unfinished Landmarks.
+- **Pay red first** in reverse turn order. Then resolve blue and green, followed by purple.
+- **Build at most one card.** Your fourth completed Landmark ends the game immediately.

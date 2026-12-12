@@ -7,7 +7,7 @@ play_time: "20 min"
 designer: "Thorsten Gimmler"
 source_pdf: "no-thanks-rules.pdf"
 extracted_date: "2026-03-21"
-summarized_date: "2026-03-21"
+summarized_date: "2026-12-11"
 verification: "unverified"
 verification_date: "2026-06-12"
 ---
@@ -22,73 +22,61 @@ verification_date: "2026-06-12"
 
 ## Overview
 
-No Thanks! is a simple card game where players try to accumulate the fewest points. On each turn, a player must either take the face-up card (gaining its face value in points) or place a Pass token on it to decline. Pass tokens subtract from your final score, but once you run out you must take the card. Cards collected in sequential runs only score the lowest card in the run, making consecutive cards extremely valuable.
+Aim for the **lowest score**. Spend a token to send a card to your left, or take the card and all the tokens on it. Only the lowest number in each consecutive run scores, so taking a card that fills a gap can actually lower your score.
 
 ## Components
 
-- 33 Cards (numbered 3 through 35)
-- 55 Pass Tokens
+- 33 cards, one each from 3 through 35
+- 55 Pass tokens
+- A way to record totals if playing several rounds
 
 ## Setup
 
-1. Decide the number of rounds to play (recommended: 4 rounds). Keep cumulative scores across rounds.
-2. Shuffle the 33 cards. Count out 9 cards and set them aside face down without looking at them.
-3. Place the remaining 24 cards face down as a draw deck in the center of the table.
-4. Flip the top card face up next to the draw deck. This is the active card.
-5. Distribute Pass tokens to each player based on player count:
-   - **3-5 players:** 11 tokens each
-   - **6 players:** 9 tokens each
-   - **7 players:** 7 tokens each
-6. Return unused tokens to the box. Keep your tokens hidden.
-7. The player who most recently received a gift goes first.
+Agree on a number of rounds before play. The rules recommend four, but a single round also works. At the start of each round, shuffle all 33 cards and set aside 9 unseen. Make a face-down deck with the other 24 and turn its top card face up as the active card.
 
-## Turn Structure
-
-On your turn, you must do one of the following:
-
-1. **Pass:** Place 1 Pass token from your supply onto the active card. Play passes to the player on your left. You may not pass if you have no Pass tokens remaining.
-2. **Take:** Take the active card and all Pass tokens on it. Add the card to your face-up play area and the tokens to your hidden supply. Then flip a new card from the draw deck to become the active card and take another turn (same decision again).
-
-## Actions
-
-- **Placing Pass tokens:** You spend one token to avoid taking a card. Tokens placed on a card accumulate and are collected by whoever eventually takes the card.
-- **Taking a card:** You gain the card (points) but also gain all Pass tokens currently on the card.
-- **Building runs:** Arrange cards in your play area to clearly show sequential runs by overlapping them. All cards in your play area are public information.
-
-## Scoring / Victory Conditions
-
-At the end of a round (when the last active card is taken and the draw deck is empty):
-
-1. **Card points:** Each card is worth its face value. However, cards forming a sequential run (e.g., 13-14-15) score only the lowest card's value. Example: cards 8, 13, 14, 15, 17 score 8 + 13 + 17 = 38 points.
-2. **Token deduction:** Subtract 1 point for each Pass token remaining in your hand.
-3. **Final score:** Card points minus token deduction.
-
-After the predetermined number of rounds, total all round scores. **The player with the lowest total score wins.**
-
-## Special Rules & Edge Cases
-
-- **9 removed cards:** The 9 cards removed at setup are unknown to all players. This means gaps in sequences may be impossible to fill.
-- **Forced take:** If you have zero Pass tokens, you must take the active card.
-- **Continuous turns:** When you take a card, you immediately face the next active card and must decide again -- you may take multiple cards in succession.
-- **Single-round variant:** The game can be played as a single scoring round instead of multiple rounds.
-
-### Hidden Tiger Variant (by Larry Chong)
-From the 9 set-aside cards, deal 1 face down to each player. You may look at this card. On any of your turns, you may play this card into your play area, then continue your turn. If you do not play it, it does not count against you.
-
-### Amigo Variant (3-5 players)
-Give each player 10 Pass tokens. Remove cards numbered 10, 20, and 30 (or 10, 19, 28 for higher-end runs) from play. Shuffle and remove 6 more random cards. Knowing three gaps in advance increases the tactical element.
-
-## Player Reference
-
-| Player Count | Pass Tokens per Player |
+| Players | Pass tokens each |
 |---|---|
-| 3-5 | 11 |
+| 3–5 | 11 |
 | 6 | 9 |
 | 7 | 7 |
 
-| Scoring | Rule |
-|---|---|
-| Individual card | Face value |
-| Sequential run | Lowest card value only |
-| Remaining tokens | -1 point each |
-| **Winner** | **Lowest total score** |
+Return spare tokens to the box. Keep your supply hidden in your hand. Whoever most recently received a gift goes first.
+
+## Turn Structure
+
+The active card stays in the middle until someone takes it. **Passing changes the player. Taking changes the card.** A card can go around the table several times, gathering another token on every pass.
+
+## Actions
+
+| Choice | What happens | Who decides next? |
+|---|---|---|
+| Pass | Put 1 token on the active card. Leave all earlier tokens there. | The player to your left, on the same card |
+| Take | Put the card face up in your collection and add all its tokens to your hidden supply. Reveal the next card if available. | You, on the new card |
+
+You must take if you have no tokens. You can use the tokens you just collected to pass on the next card. Keep all collected cards visible and group consecutive numbers together, even if you took them in a different order.
+
+## Scoring / Victory Conditions
+
+Finish the round when someone **takes the last active card**. Add the value of each isolated card and the lowest number of each run. Subtract 1 for every token you still hold.
+
+**Why a gap matters.** Suppose you have 6, 12, 13, 15 and 16. You have 5 tokens. On your turn, the last active card is 14 with 3 tokens on it.
+
+| Situation | Cards that count | Tokens held | Round score if play ends here |
+|---|---|---|---|
+| You pass and the next player takes 14 | 6 + 12 + 15 = 33 | 4 | 29 |
+| You take 14 | 6 + 12 = 18 | 8 | 10 |
+
+Taking 14 joins 12 through 16 into one run. The 15 stops scoring and you also collect the 3 tokens. Record each round's score and add the rounds together. **Lowest total wins.**
+
+## Special Rules & Edge Cases
+
+- **Last card.** Even with an empty draw deck, players can still pass on the face-up card. Whoever takes it keeps its tokens for scoring.
+- **Missing numbers.** Any gap you hope to fill could be among the 9 cards set aside.
+- **Hidden Tiger variant (Larry Chong).** Deal each player one of the 9 set-aside cards face down. You may look at yours and add it to your collection at any point on your turn, then continue your turn. An unplayed card has no effect on your score.
+- **Amigo variant (3–5 players).** Start with 10 tokens each. Set aside 10, 20 and 30, or use 10, 19 and 28 instead. Shuffle the rest and set aside 6 more unseen, for 9 removals in all.
+
+## Player Reference
+
+- **Pass** → pay 1 token and play moves left.
+- **Take** → collect the card and tokens, then decide again.
+- **Score** → count each card only if you lack the number immediately below it. Subtract your remaining tokens. Lowest wins.

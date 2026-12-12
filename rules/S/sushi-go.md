@@ -7,7 +7,7 @@ play_time: "15 min"
 designer: "Phil Walker-Harding"
 source_pdf: "sushi-go-recovery.pdf"
 extracted_date: "2026-11-06"
-summarized_date: "2026-03-22"
+summarized_date: "2026-12-11"
 source_url: "https://cdn.1j1ju.com/medias/e5/92/74-sushi-go-rulebook.pdf"
 source_type: "rulebook_pdf"
 source_language: "English"
@@ -25,97 +25,82 @@ verification_date: "2026-11-04"
 
 ## Overview
 
-Sushi Go! is a quick pick-and-pass card game played over 3 rounds. Each round, players simultaneously choose cards from their hands, reveal them, then pass the remaining cards to the left. Players aim to collect the best combination of sushi dishes for maximum points. After 3 rounds of card drafting and scoring, the player with the most points wins.
+Draft one card at a time over **three rounds**. Most dishes score at the end of each round. Keep your Puddings for a single dessert score after round three. Highest total wins.
 
 ## Components
 
-### Cards (108 total)
-
-| Card | Quantity |
+| Sushi cards (108 total) | Copies |
 |---|---|
-| Tempura | 14 |
-| Sashimi | 14 |
-| Dumpling | 14 |
-| Maki Rolls (various) | 26 |
-| Nigiri (Salmon) | 10 |
-| Nigiri (Squid) | 5 |
-| Nigiri (Egg) | 5 |
+| Tempura, Sashimi, Dumpling | 14 of each |
+| Sushi rolls (Maki) | 6 with one icon, 12 with two, 8 with three |
+| Nigiri | 5 Egg, 10 Salmon, 5 Squid |
 | Pudding | 10 |
 | Wasabi | 6 |
 | Chopsticks | 4 |
 
+The linked edition also has 5 train and 5 tray score cards. Each player slides and rotates a tray over a train so the highest visible number shows their running score.
+
 ## Setup
 
-1. Shuffle all 108 cards together.
-2. Deal cards based on player count:
-   - 2 players: 10 cards each
-   - 3 players: 9 cards each
-   - 4 players: 8 cards each
-   - 5 players: 7 cards each
-3. Players hold their hands secretly.
-4. Designate a scorekeeper.
+Shuffle the 108 sushi cards once and form a face-down draw pile. At the start of **each** round, deal everyone a fresh hand from that pile. Keep hands secret.
+
+| Players | Cards per player each round |
+|---|---|
+| 2 | 10 |
+| 3 | 9 |
+| 4 | 8 |
+| 5 | 7 |
 
 ## Turn Structure
 
-Each round proceeds as follows:
-
-1. All players simultaneously choose 1 card from their hand and place it face-down.
-2. All players reveal their chosen cards simultaneously.
-3. Players pass their remaining hand face-down to the player on their left.
-4. Pick up the new hand and repeat.
-5. Continue until all cards have been played (the final card is placed automatically).
-6. Score the round.
-7. Discard all cards except Pudding (keep face-up in front of you).
-8. Shuffle and re-deal for the next round.
+1. Everyone chooses one card and places it face down. If you want to use Chopsticks already in front of you, announce them before the reveal.
+2. Reveal together. Keep your chosen cards face up in front of you.
+3. Pass the remaining hand face down to your **left**. Repeat with the hand you receive. When you receive just one card, play it face up automatically.
+4. Score the round and record your running total. Keep Puddings face up and discard all other played cards face up beside the draw pile. Deal the next round from the **undealt cards**. After round three, ignore any leftovers and score Puddings.
 
 ## Actions
 
-**Standard Turn:** Choose 1 card from your hand to keep.
+**Wasabi.** If you already have an empty Wasabi, you must put your next Nigiri on it. Each Wasabi holds one Nigiri and triples its value. You cannot save the Wasabi for Squid if you take Egg first.
 
-**Wasabi Combo:** If you play a Nigiri card and already have an uncovered Wasabi card in front of you, place the Nigiri on top of the Wasabi. This triples the Nigiri's point value.
-
-**Chopsticks:** If you have a Chopsticks card in front of you, on a future turn you may take 2 cards instead of 1. Choose your first card as usual, then before everyone reveals, call out "Sushi Go!" and take a second card. Place the Chopsticks card back into the hand you are passing.
+**Chopsticks.** On a later turn, choose your first card as usual. Before anyone reveals, call “Sushi Go!” and choose a second card from the same hand face down. Reveal both with everyone else, then put the used Chopsticks back into the hand you pass. You can hold several Chopsticks but use only one per turn.
 
 ## Scoring / Victory Conditions
 
-Score at the end of each round (except Pudding, scored only at game end):
+### Score each round
 
-| Card | Scoring Rule |
+| Dish | Points |
 |---|---|
-| Maki Rolls | Most maki icons = 6 pts; second most = 3 pts. Ties split (round down) |
-| Tempura | Set of 2 = 5 pts. Single = 0 pts |
-| Sashimi | Set of 3 = 10 pts. Fewer than 3 = 0 pts |
-| Dumpling | 1=1, 2=3, 3=6, 4=10, 5+=15 pts |
-| Nigiri (Egg) | 1 pt (3 pts with Wasabi) |
-| Nigiri (Salmon) | 2 pts (6 pts with Wasabi) |
-| Nigiri (Squid) | 3 pts (9 pts with Wasabi) |
-| Wasabi | 0 pts alone (triples next Nigiri) |
-| Chopsticks | 0 pts |
-| Pudding | End of game: most = 6 pts; fewest = -6 pts |
+| Tempura | 5 per pair |
+| Sashimi | 10 per set of three |
+| Dumplings | 1, 3, 6, 10 or 15 for 1, 2, 3, 4 or 5+ cards |
+| Egg / Salmon / Squid Nigiri | 1 / 2 / 3 plain, or 3 / 6 / 9 on Wasabi |
+| Unused Wasabi or Chopsticks | 0 |
 
-**Pudding Scoring (game end only):**
-- Player(s) with the most Pudding cards: 6 points (split if tied).
-- Player(s) with the fewest Pudding cards: -6 points (split if tied).
-- In a 2-player game, there is no penalty for fewest Pudding.
+Count every complete set. For example, five Tempura earn 10 points and the leftover card earns nothing.
 
-**Winner:** Highest total score after 3 rounds. Tiebreaker: most Pudding cards.
+**Sushi rolls.** Count icons across your cards. Only players with at least one roll card qualify. Most icons earns 6 points. If one player wins outright, second place earns 3. Split a tied award equally and drop any remainder. **A tie for first cancels second place.**
+
+### Score Puddings after round three
+
+Most Puddings earns 6 points. Fewest, including zero, loses 6. Split each award or penalty among tied players, dropping any remainder.
+
+- If everyone has the same count, nobody gains or loses points.
+- With two players, award only the bonus for most. There is no penalty.
+
+The highest total wins. Among tied players, whoever collected the most Puddings wins.
 
 ## Special Rules & Edge Cases
 
-- Each Wasabi card can hold only 1 Nigiri card. If you have multiple Wasabi without Nigiri, only the first available one is used when you play a Nigiri.
-- You may have multiple Chopsticks in play, but can only use 1 per turn.
-- When splitting tie points for Maki or Pudding, round down and ignore remainders.
-- Pudding cards are the only cards retained between rounds; all others are discarded.
-- If the draw pile runs out during re-dealing, reshuffle all discarded cards (except retained Pudding).
+- **Tied for first in rolls.** With 5, 5 and 2 icons, the scores are 3, 3 and 0.
+- **Tied for second.** With 5, 2, 2 and 0 icons, the scores are 6, 1, 1 and 0. If only one player has any rolls, only that player scores.
+- **Tied for fewest Puddings.** Counts of 4, 2, 0 and 0 give +6, 0, −3 and −3.
+- **Pass Both Ways variant.** Pass left in rounds one and three and right in round two.
 
 ## Player Reference
 
-| Round | Deal | Pass Direction |
-|---|---|---|
-| 1 | Per player count | Left |
-| 2 | Per player count | Left |
-| 3 | Per player count | Left |
-
-**Dumpling Scoring:** 1/3/6/10/15 for 1/2/3/4/5+ dumplings
-
-**Key Combos:** Wasabi + Squid Nigiri = 9 pts | Sashimi x3 = 10 pts | 5+ Dumplings = 15 pts
+| When | Remember |
+|---|---|
+| Before revealing | Call for Chopsticks to take a second card |
+| Before passing | Return spent Chopsticks to the outgoing hand |
+| End of each round | Score dishes and roll icons, keep Puddings |
+| End of game | Score Puddings once, then use Pudding count to break a tie |
