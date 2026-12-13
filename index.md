@@ -951,7 +951,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [Fog of Love](rules/fog-of-love/) | 2 | 60-120 min | Jacob Jaskov | ❗ |
 | [Food Chain Magnate](rules/food-chain-magnate/) | 2-5 | 120-240 min | Jeroen Doumen, Joris Wiersinga | ✅ |
 | [For a Crown](rules/for-a-crown/) | 2-5 | 30 min | Maxime Rambourg | ✅ |
-| [For Sale](rules/for-sale/) | 3-6 | 30 min | Stefan Dorra | ⚠️ |
+| [For Sale](rules/for-sale/) | 3-6 | 30 min | Stefan Dorra | ✅ |
 | [Forbidden Bridge](rules/forbidden-bridge/) | 2-4 | 30 min | Uncredited | ⚠️ |
 | [Forbidden Desert](rules/forbidden-desert/) | 2-5 | 45 min | Matt Leacock | ✅ |
 | [Forbidden Island](rules/forbidden-island/) | 2-4 | 30 min | Matt Leacock | ✅ |
@@ -1111,7 +1111,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [Heroscape Master Set: Swarm of the Marro](rules/heroscape-master-set-swarm-of-the-marro/) | 2+ | 60-120 min | Craig Van Ness, Rob Daviau, Stephen Baker | ⚠️ |
 | [Hexagonal Chess](rules/hexagonal-chess/) | 2 | 30-60 min | Wladyslaw Glinski | ⚠️ |
 | [Hey Pa! There's a Goat on the Roof](rules/hey-pa-there-s-a-goat-on-the-roof/) | 2-6 | 30 min |  | ❗ |
-| [Hey, That's My Fish!](rules/hey-thats-my-fish/) | 2-4 | 20 min | Günter Cornett, Alvydas Jakeliunas | ⚠️ |
+| [Hey, That's My Fish!](rules/hey-thats-my-fish/) | 2-4 | 20 min | Günter Cornett, Alvydas Jakeliunas | ✅ |
 | [Hide the Kids!](rules/hide-the-kids/) | 2-5 | 15 min |  | ✅ |
 | [High Frontier](rules/high-frontier/) | 2-5 | 180 min | Phil Eklund | ⚠️ |
 | [High Spirits with Calvin and the Colonel](rules/high-spirits-with-calvin-and-the-colonel/) | 2-4 | 30 min | Sid Sackson | ❗ |
@@ -1343,7 +1343,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | Game | Players | Time | Designer | Status |
 |------|---------|------|----------|--------|
 | [Macao](rules/macao/) | 2-4 | 90-120 min | Stefan Feld | ❗ |
-| [Machi Koro](rules/machi-koro/) | 2-4 | 30 min | Masao Suganuma | ⚠️ |
+| [Machi Koro](rules/machi-koro/) | 2-4 | Under 30 min | Masao Suganuma | ✅ |
 | [Macroscope](rules/macroscope/) | 2-6 | 20-30 min | Seth Hiatt | ⚠️ |
 | [Mad Gab](rules/mad-gab/) | 2-12 | 30 min | Uncredited | ⚠️ |
 | [Maestro](rules/maestro/) | 2-4 | 45 min | Reiner Knizia | ⚠️ |
@@ -1791,7 +1791,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [Star Wars: Rebellion](rules/star-wars-rebellion/) | 2-4 | 180-240 min | Corey Konieczka | ⚠️ |
 | [Star Wars: The Deckbuilding Game](rules/star-wars-the-deckbuilding-game/) | 2 | 30 min | Caleb Grace | ✅ |
 | [Summoner Wars (Second Edition)](rules/summoner-wars-second-edition/) | 2 | 40-60 min | Colby Dauch | ⚠️ |
-| [Sushi Go!](rules/sushi-go/) | 2-5 | 15 min | Phil Walker-Harding | ⚠️ |
+| [Sushi Go!](rules/sushi-go/) | 2-5 | 20 min | Phil Walker-Harding | ✅ |
 
 ### T
 
@@ -1803,7 +1803,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [The Crew: The Quest for Planet Nine](rules/the-crew-the-quest-for-planet-nine/) | 2-5 | 20 min | Thomas Sing | ⚠️ |
 | [The Gallerist](rules/the-gallerist/) | 1-4 | 120 min | Vital Lacerda | ⚠️ |
 | [The Guild of Merchant Explorers](rules/the-guild-of-merchant-explorers/) | 1-4 | 45 min | Matthew Dunstan, Brett J. Gilbert | ⚠️ |
-| [The King Is Dead: Second Edition](rules/the-king-is-dead-second-edition/) | 2-4 | 30-45 min | Peer Sylvester | ⚠️ |
+| [The King Is Dead: Second Edition](rules/the-king-is-dead-second-edition/) | 2-4 | 30-45 min | Peer Sylvester | ✅ |
 | [The Omega Virus](rules/the-omega-virus/) | 1-4 | 60 minutes | Joe Huber | ⚠️ |
 | [The Oregon Trail Card Game](rules/the-oregon-trail-card-game/) | 2-6 | 30 minutes | Pressman Toy | ✅ |
 | [The Princes of Florence](rules/the-princes-of-florence/) | 3-5 | 75-100 minutes | Richard Ulrich, Wolfgang Kramer | ❗ |

@@ -5,14 +5,15 @@ bgg_id: 172
 player_count: "3-6"
 play_time: "30 min"
 designer: "Stefan Dorra"
+rulebook_version: "Coin rules with IELLO English (2020) edition differences"
 source_pdf: "for-sale-rules.pdf"
 extracted_date: "2026-03-19"
-summarized_date: "2026-12-11"
-verification: "unverified"
-verification_date: "2026-06-12"
+summarized_date: "2026-12-12"
+verification: "verified"
+verification_date: "2026-12-12"
 ---
 <!-- verification:begin -->
-> ⚠️ **Unverified** — this AI-generated summary has not yet been fact-checked against the rulebook. Double-check critical rules against the full rulebook text linked below.
+> ✅ **Verified** — this summary was fact-checked against the rulebook text and no significant issues were found.
 >
 > 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/for-sale-rules.txt) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20For%20Sale&game=for-sale)
 <!-- verification:end -->
@@ -29,7 +30,7 @@ Buy one House per auction, then sell one per round for a Cheque. A high House he
 
 ## Setup
 
-Shuffle the Houses and Cheques separately. With **4 players**, set aside the top **2 Houses and 2 Cheques** unseen. That leaves 28 cards in each deck for seven full rounds per phase. The [IELLO rules, page 3](https://iellogames.com/wp-content/uploads/2020/07/For-Sale_Rulebook_EN_V2.pdf#page=3) clarify this setup.
+Shuffle the Houses and Cheques separately and keep both decks face down. With **4 players**, set aside the top **2 Houses and 2 Cheques** unseen. That leaves 28 cards in each deck for seven full rounds per phase. The [IELLO rules, page 3](https://iellogames.com/wp-content/uploads/2020/07/For-Sale_Rulebook_EN_V2.pdf#page=3) clarify this setup.
 
 | Players | Coins each | Rounds per phase |
 |---|---|---|
@@ -42,8 +43,8 @@ Keep unspent money hidden. Choose the first player at random.
 
 ## Turn Structure
 
-1. **Buy.** Reveal one House per player. Go clockwise, skipping anyone who has passed. As soon as one player remains, settle the auction. That player opens the next auction. Finish the entire House deck before selling.
-2. **Sell.** Reveal one Cheque per player. Everyone plays a House simultaneously. Award one Cheque to each player, then repeat until all Houses have been sold.
+1. **Buy.** Turn one House face up per player. Go clockwise, skipping anyone who has passed. As soon as one player remains, settle the auction. That player opens the next auction. Finish the entire House deck before selling.
+2. **Sell.** Turn one Cheque face up per player. Everyone plays a House simultaneously. Award one Cheque to each player, then repeat until all Houses have been sold.
 
 ## Actions
 
@@ -67,7 +68,7 @@ Add your Cheques and unspent coins. The highest total wins. If tied, the tied pl
 
 ### Optional variant with one fewer House
 
-Use the [IELLO variant setup](https://iellogames.com/wp-content/uploads/2020/07/For-Sale_Rulebook_EN_V2.pdf#page=11) in place of the standard removals. Set aside 10 cards from each deck at 3 players, 2 from each at 5, and none at 4 or 6. The linked coin text says 3 at 5 players, which leaves 27 Houses for auctions of 4. IELLO's 28 Houses make seven complete auctions.
+Use the [IELLO variant setup](https://iellogames.com/wp-content/uploads/2020/07/For-Sale_Rulebook_EN_V2.pdf#page=11) in place of the standard removals. Remove cards at random without looking at them. Set aside 10 from each deck at 3 players, 2 from each at 5, and none at 4 or 6. The linked coin text says 3 at 5 players, which leaves 27 Houses for auctions of 4. IELLO's 28 Houses make seven complete auctions.
 
 - Reveal one fewer House than players. The first player to pass takes back their entire bid and gets no House. Resolve later passes normally.
 - Reveal one Cheque per player who still has Houses. Players with empty hands drop out. If only one player has Houses left, they take all remaining Cheques.

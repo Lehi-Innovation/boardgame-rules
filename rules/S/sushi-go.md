@@ -3,22 +3,22 @@ permalink: /rules/sushi-go/
 title: "Sushi Go!"
 bgg_id: 133473
 player_count: "2-5"
-play_time: "15 min"
+play_time: "20 min"
 designer: "Phil Walker-Harding"
 source_pdf: "sushi-go-recovery.pdf"
 extracted_date: "2026-11-06"
-summarized_date: "2026-12-11"
+summarized_date: "2026-12-12"
 source_url: "https://cdn.1j1ju.com/medias/e5/92/74-sushi-go-rulebook.pdf"
 source_type: "rulebook_pdf"
 source_language: "English"
-verification: "unverified"
-verification_date: "2026-11-04"
+verification: "verified"
+verification_date: "2026-12-12"
 ---
 
 # Sushi Go!
 
 <!-- verification:begin -->
-> ⚠️ **Unverified** — this AI-generated summary has not yet been fact-checked against the rulebook. Double-check critical rules against the full rulebook text linked below.
+> ✅ **Verified** — this summary was fact-checked against the rulebook text and no significant issues were found.
 >
 > 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/sushi-go-rules.txt) · 🌐 [Source PDF (English)](https://cdn.1j1ju.com/medias/e5/92/74-sushi-go-rulebook.pdf) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20Sushi%20Go%21&game=sushi-go)
 <!-- verification:end -->
@@ -56,7 +56,7 @@ Shuffle the 108 sushi cards once and form a face-down draw pile. At the start of
 1. Everyone chooses one card and places it face down. If you want to use Chopsticks already in front of you, announce them before the reveal.
 2. Reveal together. Keep your chosen cards face up in front of you.
 3. Pass the remaining hand face down to your **left**. Repeat with the hand you receive. When you receive just one card, play it face up automatically.
-4. Score the round and record your running total. Keep Puddings face up and discard all other played cards face up beside the draw pile. Deal the next round from the **undealt cards**. After round three, ignore any leftovers and score Puddings.
+4. Announce your score for the round and update your running total. Keep Puddings face up and discard all other played cards face up beside the draw pile. Deal the next round from the **undealt cards**. After round three, ignore any leftovers and score Puddings.
 
 ## Actions
 

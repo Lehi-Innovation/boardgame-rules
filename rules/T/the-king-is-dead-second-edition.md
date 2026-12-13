@@ -5,17 +5,22 @@ bgg_id: 319966
 player_count: "2-4"
 play_time: "30-45 min"
 designer: "Peer Sylvester"
+extracted_date: "2026-12-12"
+source_url: "https://www.ospreypublishing.com/media/3yxddtqg/tkid2_rulebook.pdf"
 source_pdf: "https://www.ospreypublishing.com/media/3yxddtqg/tkid2_rulebook.pdf"
-summarized_date: "2026-12-11"
+summarized_date: "2026-12-12"
 rulebook_version: "Osprey Games, Second Edition (2020)"
-verification: "unverified"
+verification: "verified"
+verification_date: "2026-12-12"
 ---
 
 # The King Is Dead: Second Edition
 
-> ⚠️ **Unverified** — this independently written rules reference is based on the publisher's official Second Edition rulebook, but has not passed the repository's automated semantic verification.
+<!-- verification:begin -->
+> ✅ **Verified** — this summary was fact-checked against the rulebook text and no significant issues were found.
 >
-> 📄 [Official rulebook PDF (Osprey Games)](https://www.ospreypublishing.com/media/3yxddtqg/tkid2_rulebook.pdf) · [Source reference](https://lehi-innovation.github.io/boardgame-rules/extracted/the-king-is-dead-second-edition-rules.txt)
+> 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/the-king-is-dead-second-edition-rules.txt) · 🌐 [Source PDF (English)](https://www.ospreypublishing.com/media/3yxddtqg/tkid2_rulebook.pdf) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20The%20King%20Is%20Dead%3A%20Second%20Edition&game=the-king-is-dead-second-edition)
+<!-- verification:end -->
 
 ## Overview
 
@@ -38,7 +43,7 @@ Players influence Scottish, Welsh, and English factions competing over eight reg
 6. Give each player eight basic action cards: Scottish Support, Welsh Support, English Support, Negotiate, Manoeuvre, Outmanoeuvre, and two Assemble cards.
 7. Shuffle the eight region cards and place them face up beside numbered spaces 1–8. Put the victory card nearby.
 8. The most recent visitor to a castle starts. Turns go clockwise.
-9. **Optional advanced game:** By unanimous agreement, replace each player's three faction Support cards with three secretly dealt cunning action cards. Do not reveal unused cunning cards.
+9. **Optional advanced game:** If everyone knows the game and agrees to play the advanced version, replace each player's three faction Support cards with three secretly dealt cunning action cards. Do not reveal unused cunning cards.
 
 ## Turn Structure
 
@@ -109,7 +114,7 @@ Triggered when all **eight** regions have resolved without a French invasion.
 
 Players opposite each other are teammates. **No tactical discussion or showing cards.** Each player has their own court and action cards.
 - **Invasion:** Combine teammates' court followers and count complete trios; tied teams break by last team to play an action card.
-- **Coronation:** Keep the courts separate; compare each player's followers as normal, and that player's teammate also wins. The final card-exhaustion tiebreak is decided at team level.
+- **Coronation:** Keep the courts separate; compare each player's followers as normal, and that player's teammate also wins. If players are still tied after comparing the second-ranked faction, the first team to play all its action cards wins.
 
 ## Special Rules & Edge Cases
 

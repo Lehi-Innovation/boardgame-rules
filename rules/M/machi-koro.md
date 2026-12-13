@@ -3,18 +3,19 @@ permalink: /rules/machi-koro/
 title: "Machi Koro"
 bgg_id: 143884
 player_count: "2-4"
-play_time: "30 min"
+play_time: "Under 30 min"
 designer: "Masao Suganuma"
+source_url: "https://cdn.1j1ju.com/medias/89/cb/e8-machi-koro-rulebook.pdf"
 source_pdf: "machi-koro-rules.pdf"
 extracted_date: "2026-03-21"
-summarized_date: "2026-12-11"
-verification: "unverified"
-verification_date: "2026-06-12"
+summarized_date: "2026-12-12"
+verification: "verified"
+verification_date: "2026-12-12"
 ---
 <!-- verification:begin -->
-> ⚠️ **Unverified** — this AI-generated summary has not yet been fact-checked against the rulebook. Double-check critical rules against the full rulebook text linked below.
+> ✅ **Verified** — this summary was fact-checked against the rulebook text and no significant issues were found.
 >
-> 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/machi-koro-rules.txt) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20Machi%20Koro&game=machi-koro)
+> 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/machi-koro-rules.txt) · 🌐 [Source PDF (English)](https://cdn.1j1ju.com/medias/89/cb/e8-machi-koro-rulebook.pdf) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20Machi%20Koro&game=machi-koro)
 <!-- verification:end -->
 
 ## Overview
