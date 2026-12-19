@@ -1,0 +1,24 @@
+{
+  "requested": {
+    "model": "inherited default",
+    "reasoning_effort": "inherited default"
+  },
+  "confirmed": {
+    "model": null,
+    "reasoning_effort": null
+  },
+  "runtime_evidence": "Isolated collaboration.spawn_agent tasks under the named paths. No model or effort overrides. The interface confirms task names but supplies no independent runtime model or effort record.",
+  "readers": {
+    "a": "/root/read03a",
+    "b": "/root/read03b"
+  },
+  "isolation": "fork_turns=none for each reader. Input access limited by instructions within a shared checkout.",
+  "prompt_template": "You are an independent rules-summary reader in a blind evaluation.\nRead ONLY these two input files:\n{folder}/summary-snapshot.md\n{folder}/questions.json\n\nDo not read any authoritative rulebook, extracted text, answer key, manifest, prior responses, other files, parent history or web links. Do not browse. Use only the supplied summary as evidence, not prior game knowledge. Do not communicate with other readers or delegate.\nAnswer every question in order, including every requested part. If a requested fact is absent, explicitly identify that part as unsupported. Do not guess.\nFor every question include id, answer, support (supported, partial or unsupported), evidence (a short quote or section from the summary).\nSave valid compact JSON to {folder}/reader-{reader}.json with top-level fields reader, inputs_read and answers (an array). You may read only the two allowed inputs and write only your assigned output. Do not evaluate or improve the summary. Use concise complete answers and brief precise evidence. Build in memory or append in batches if needed. Report count only.",
+  "auditor": {
+    "task": "/root/audit03",
+    "fork_turns": "none",
+    "inputs": "Summary snapshot and local extraction and PDF, including direct renders. No question or grading materials.",
+    "model": "inherited default, unconfirmed",
+    "reasoning_effort": "inherited default, unconfirmed"
+  }
+}

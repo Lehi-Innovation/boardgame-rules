@@ -20,163 +20,269 @@ verification_date: "2026-08-08"
 
 ## Overview
 
-Pandemic Legacy: Season 1 is a cooperative game — all players win or lose together — in which the team works to develop cures and prevent outbreaks before 4 diseases contaminate humanity. One disease has shown signs that it may become resistant to any treatment. The game is a Legacy campaign of 12 game months, January through December: succeed in a month and you move on to the next month; fail and you get exactly one more chance at that month (a fresh game with the same rules and objectives) before moving on regardless.
+In **Pandemic Legacy: Season 1**, 2–4 players work together to contain four diseases. In January the team wins as soon as it discovers all four cures, even with cubes left on the map. Later months bring new objectives. Everyone wins or loses together.
 
-Unlike games that fully reset, some elements carry forward permanently: you will write on the board, put stickers on cards and the board, and sometimes destroy (tear up) cards. Some rules, labeled A through Y, are missing from the rulebook and are gained as stickers during the campaign, permanently changing the rules. Sealed packages (8, numbered) and 5 dossiers hide content that is revealed only when the game instructs you to open them — never open or peek early. At the end of every game (win or lose) the group makes two Game End Upgrades. In all other ways the game resets each play: pieces on the board, cards in hand, outbreaks, etc. all start fresh.
+The campaign runs from January through December. Play each month once, with one more attempt after a loss, for **12–24 games**. Writing, stickers and destroyed components change your copy permanently. Most play pieces and cards reset between games.
 
-If you have never played Pandemic, the rulebook recommends at least two warm-up games using none of the Legacy rules (skip Game Months, Legacy Deck, Dossiers, Objectives, Funding, Game Calendar, Panic Levels, Scars and Lost Characters, and Game End Upgrades); the object of those warm-ups is simply to cure the four diseases before any game-losing condition triggers.
+This summary covers the 2015 English F2Z rulebook, including the starting cards, stickers and board shown there. Leave hidden material sealed and blank rule spaces alone until instructed. Apply new rules A–Y as you receive them by sticking them in the book. They change play permanently.
+
+**Practice games.** If you're new to Pandemic, the book recommends at least two warm-ups. Leave out game months, the Legacy Deck, dossiers, objectives, funding, the game calendar, panic levels, scars, lost characters and Game End Upgrades. Cure all four diseases before any of the three regular losses. The book gives no replacement Event count for practice without funding.
 
 ## Components
 
-- 1 board (world map; divided into six regions, each roughly a continent, which come into play later)
-- 5 Character cards
-- 61 Player cards (48 City cards, 5 Epidemic cards, 8 Event cards)
-- 62 Legacy cards (arranged in a fixed order — never look through or shuffle them)
-- 96 Disease cubes (24 in each of 4 colors)
-- 4 Cure markers (vial side / eradicated side)
-- 48 Infection cards
-- 4 Pawns and 4 Reference cards (one per player color)
-- 6 Research stations
-- 1 Infection rate marker and 1 Outbreaks marker
-- 4 Civilian cards
-- 1 Reminder token (used occasionally to remind players of something)
-- 5 Dossiers and 1 Sticker sheet
-- 1 Package box with 8 numbered packages (open only when instructed)
-- You will need a pen — not included in the box.
+- One board with six regions used later in play — North America, South America, Europe, Africa, Asia and Pacific Rim.
+- Five Character cards, four Civilian cards, four pawns and four Reference cards. Each player color has one pawn and a matching Reference card.
+- 61 Player cards (48 City, 8 Event, 5 Epidemic), 48 Infection cards and 62 Legacy cards.
+- Six research stations, 96 disease cubes (24 in each of four colors), four two-sided cure markers, one infection rate marker, one outbreaks marker and one Reminder token for occasional reminders.
+- Five dossiers, one sticker sheet and one box with eight numbered packages. **Bring a pen.**
+
+### Starting sticker sheet
+
+These counts describe the illustration on p. 2. Effects appear under Special Rules & Edge Cases.
+
+| Stickers | Quantity shown |
+|---|---|
+| Panic levels 1, 2, 3, 4 and 5 | 48, 34, 34, 27 and 20 respectively |
+| Research stations | 8 starting and 6 destroyed |
+| Scars | 12 total. Two each of Insomniac, Overcautious and PTSD, one each of the other six |
+| Character upgrades and Unfunded Events | 6 character upgrades and 3 events, one of each design |
+| Positive mutations | 3 at level 1, 3 at level 2, 2 at level 3 and 1 at level 4 |
+| Open Package 8 | 1 |
 
 ## Setup
 
-1. **Read the mission briefing.** When playing a month for the first time, draw cards off the top of the Legacy Deck one at a time until you reach a card that says STOP on the back (it tells you when to continue drawing — mid-game, at game end, or at the start of the next month). Read the mission briefing and integrate any new cards. Some setup steps are missing at first and will be added later in the campaign. If replaying the same month, your mission briefing and objectives are the same — do not draw or replace Legacy cards.
-2. **Set out the board and pieces.** Put all structures nearby (initially you only have research stations). Separate the cubes by color into 4 supply piles. Place a research station in each city with a starting research station sticker — you begin the campaign with one in Atlanta.
-3. **Place outbreaks marker, cure markers, and objectives.** Outbreaks marker on the "0" space of the Outbreaks Track; the 4 cure markers vial side up at the bottom of the disease tracking area; all current objectives in the objectives area of the board.
-4. **Select Funded Events and deal Player cards.** As a group, decide which Funded Event cards go into the Player Deck — the deck can have as many Funded Event cards as your current Funding Level (4 for your first game). Shuffle these Event cards and the City cards together and deal each player an initial hand, giving cards according to the number of players (per the setup table in the rulebook). In Pandemic Legacy, players keep their hands faceup at all times.
-5. **Prepare the Player Deck.** Divide the remaining Player cards into 5 facedown piles, as equal in size as you can. Shuffle 1 Epidemic card into each pile, facedown. Stack the piles to form the Player Deck, placing smaller piles at the bottom.
-6. **Select characters and starting location.** Each player selects a Character card and a player color, taking the matching Reference card and pawn. (In game 1, each player creates a character: pick a Character card and give the character a name.) Characters persist from game to game, and you do not have to play the same character every game. Place all pawns together at any one research station — players start their first game in Atlanta. If there are no research stations in play, players start in the ruins of Atlanta. Return unused Character cards and pawns to the box.
-7. **Place the infection rate marker and infect 9 cities.** Put the infection rate marker on the left-most "2" space of the Infection Rate Track. Shuffle the Infection cards and flip over 3: put 3 disease cubes of the matching color on each of those cities. Flip 3 more: 2 cubes each. Flip 3 more: 1 cube each. (18 cubes total, always matching each city's color.) Place these 9 cards faceup on the Infection Discard Pile; the rest form the Infection Deck.
-8. **Use your game-winning bonus.** Winning a month gives a bonus for the next month played — use it now. (You have no bonus for your first game.)
-9. **Begin play.** Take all the pawns and blindly select one: that player goes first, and play proceeds clockwise.
+### Before the first campaign game
+
+- Put the **Open Package 8** sticker **in the frame at door 8** on the package box. Open numbered packages only when directed by a yellow box. The sticker directs you to open package 8 after **four losses in a row**. A win breaks the streak.
+- Keep the Legacy Deck in its tray in order. Never shuffle it, look ahead or put a drawn card back, even on a retry. Use the two storage spaces to separate used cards from cards needed in future games. If the deck spills, have a nonplayer restore it by the numbers in the corners.
+- The first STOP back is **LD 01 B**. Just before the very first setup, draw it and read the reverse. This begins the first mission briefing. Continue through the deck one card at a time. At the next STOP back, pause **before** turning it over. Resume drawing and reading to the next STOP only when the current one directs you to, possibly mid-game, at game end or at the start of the next month.
+- When a Legacy card lists dossier numbers or letters, open only the matching doors. **Tear off each door using its precut corner** and resolve it before opening the next. A door may supply a one-time sticker or create a card used again in later games.
+
+### Each game, in printed order
+
+1. **Mission briefing.** On a month's first play, follow the Legacy Deck procedure above through to the next STOP. Read the briefing and integrate any new cards. A retry uses the same briefing, objectives and current rules. Leave the deck at its current point and observe its instructions.
+2. **Board and pieces.** Set out the board, structures and four separate cube supplies by color. Place a free research station in every city with an intact starting station mark. Initially there's just one, printed at Atlanta.
+3. **Markers and objectives.** Put outbreaks at 0, all four cure markers vial side up at the bottom of the disease tracking area, and all current objectives in the objectives area.
+4. **Initial infections.** Put the infection rate marker on the leftmost 2. Shuffle the Infection cards. Reveal three cities for three cubes each, three more for two each and three more for one each. All 18 cubes match their cities. Put the nine cards faceup in the Infection Discard Pile. The rest form the Infection Deck.
+5. **Funded Events and starting hands.** After seeing those infections, the group chooses a number of Funded Events **equal to the Funding Level** (four in the first January game). Shuffle them with the City cards and deal according to the table below. Only City and selected Event cards can be dealt. Keep hands faceup throughout play.
+6. **Prepare the Player Deck.** Divide the remaining cards into five facedown piles as evenly as possible. Shuffle one Epidemic into each separately, facedown, then stack the piles with smaller ones at the bottom.
+7. **Characters and starting location.** After seeing the infections and hands and preparing the deck, each player chooses a Character card and a player color and takes the matching pawn and Reference card. In game one, give your character a name. Survivors keep their scars and upgrades, and players may switch characters between games. Box unused Character cards and pawns. Start together at any one station, initially Atlanta. If no stations remain, start together in the ruins of Atlanta.
+8. **Reserved for rule D.** Leave this and other gaps such as B and C empty until instructed.
+9. **Win Bonus.** Apply the bonus earned for this month as described on the Legacy cards. The first game has none.
+10. **First player.** Blindly select one of the players' pawns. Its player starts, then play goes clockwise.
+
+### Deal and deck sizes
+
+Use the per-player deal every game. The other columns illustrate the first January deck of 48 Cities and four Funded Events, followed by five Epidemics.
+
+| Players | Deal each | Left after deal | Five piles before Epidemics | Final stack, top to bottom |
+|---|---|---|---|---|
+| 2 | 4 | 44 | 9, 9, 9, 9, 8 | 10, 10, 10, 10, 9 |
+| 3 | 3 | 43 | 9, 9, 9, 8, 8 | 10, 10, 10, 9, 9 |
+| 4 | 2 | 44 | 9, 9, 9, 9, 8 | 10, 10, 10, 10, 9 |
+
+The first pair can include at most one Epidemic. Two together require an Epidemic last in one pile and first in the next, with a draw spanning the boundary. Drawing only in pairs from an undisturbed deck, that requires a pile ending at an odd position. In the table only the three-player deck has such an internal boundary, between cards 39 and 40.
 
 ## Turn Structure
 
-Each player turn is divided into 3 steps, done in order; after step 3 the player on the left goes next. Players should freely give each other advice, but the player whose turn it is decides what to do.
+The team may advise. The active player decides what to do. Stop immediately if the game ends, even partway through a turn.
 
-### 1. Do 4 Actions
-Do up to 4 actions (the Generalist may do up to 5): any combination of the 8 actions below, repeating actions if you like, each time counting as 1 action. Your character's special abilities may change how an action is done. All cards discarded by actions go to the Player Discard Pile.
+### 1. Do up to four actions
 
-### 2. Draw 2 Player Cards
-Draw the top 2 cards of the Player Deck together. **If fewer than 2 cards remain when you are about to draw, the game ends and your team has lost — do not reshuffle the discard pile to form a new deck.**
+Mix and repeat the eight actions below. Each use normally costs one action. The Generalist can take up to five actions. Stopping early still leaves the draw and infection steps to do.
 
-Any Epidemic cards drawn are never added to your hand and are not replaced with new draws. Resolve each immediately, in these steps:
+### 2. Draw the top two Player cards together
 
-1. **Increase** — move the infection rate marker forward 1 space on the Infection Rate Track.
-2. **Infect** — draw the **bottom** card of the Infection Deck. Unless that disease color has been eradicated, put 3 cubes of that color on the named city; if the city already has cubes of that color, add only enough to bring it to 3, and then an outbreak of that disease occurs there. Discard the card to the Infection Discard Pile.
-3. **Intensify** — reshuffle **only** the Infection Discard Pile and place it on top of the Infection Deck.
+If fewer than two cards remain **when the draw is due**, the team loses. Never reshuffle the Player Discard Pile. Drawing the last pair is safe in itself.
 
-Drawing 2 Epidemics at once is rare but possible: do all three steps once, then again. The second epidemic's Infection card is then the only card "reshuffled" and ends up on top of the Infection Deck, so an outbreak will occur in that city during Infect Cities unless an Event card prevents it. Discard resolved Epidemic cards.
+Draw the **top pair together** from the Player Deck. Keep City and Event cards. Resolve any Epidemics immediately, before enforcing the hand limit. Epidemics never enter your hand. Discard them after resolving them, with no replacement draws.
 
-**Hand limit:** if you ever have more than 7 cards in hand (after first resolving any Epidemics you drew), discard cards or play Event cards until you are at 7. Only Player cards count toward the hand limit.
+**Resolve each Epidemic in this order.**
 
-### 3. Infect Cities
-Flip Infection cards from the top of the Infection Deck, one at a time, equal to the current infection rate (the number printed below the space the infection rate marker is on). For each card: place 1 disease cube matching the city's color on that city, unless that disease has been eradicated. If the city already has 3 cubes of that color, do not place a 4th — an outbreak of that disease occurs there instead. Discard each card to the Infection Discard Pile.
+1. **Increase.** Advance the infection rate marker one space. The track reads **2, 2, 2, 3, 3, 4, 4** from left to right. The rates after the five successive Epidemics are **2, 2, 3, 3, 4**. The first advance still leaves the rate at 2.
+2. **Infect.** Draw the **bottom** Infection card. Count only cubes matching that city's color. If none are there, add three, with no outbreak. If one, two or three are there, add just enough to reach three (possibly zero), then cause one outbreak of that color there. Apply eradication and Medic protection as usual. After resolution, discard the card to the Infection Discard Pile even if placement was prevented.
+3. **Intensify.** Shuffle only the entire Infection Discard Pile. Place it on top of the remaining Infection Deck, leaving the underlying deck intact.
+
+**Two Epidemics.** Resolve all three steps twice in succession. Both cards have been drawn. Wait until both resolve before playing any Event. The second bottom card is alone in the second reshuffle. It ends up on top for the first regular infection. A city filled to three will outbreak then unless something prevents it, such as an Event played after both Epidemics resolve. Eradication or the Medic can prevent placement even during the Epidemic.
+
+### 3. Infect cities
+
+Read the rate under the marker. Flip that many Infection cards from the **top**, one at a time. For each, add one cube matching the city unless prevented. With three of that color already there, an outbreak replaces the fourth cube. Finish resolving the card, including its entire outbreak chain, then discard it to the Infection Discard Pile before flipping the next. Even a card that places nothing counts toward the rate. Once infections finish, apply turn-end effects and pass play to the left.
+
+### Hand limit and Event timing
+
+- Count only Player cards. The normal limit is **seven**. Whenever over your limit, immediately discard cards or play legal Events until within it, even off turn after receiving a card. First finish resolving any Epidemics you drew. Apply mandatory discards separately, then check how many cards remain.
+- A lower limit takes effect immediately. For example, getting Insomniac with seven in hand during a regular Infection means discarding to six now. If it happens during your own Epidemic draw, finish the Epidemic first, then reduce to six by discarding or playing an Event.
+- **Events cost no action.** The player playing the Event chooses its use. Play on anyone's turn, including between actions or between fully resolved Infection cards. Never play one between drawing a card and resolving it. Once an Infection is flipped, an Event cannot head off its outbreak or interrupt the chain.
+- Put used Events and cards discarded for actions in the Player Discard Pile. All discard piles are open to inspection at any time.
+- Two illustrated Funded Events are **Remote Treatment**, which removes two disease cubes from the board, and **One Quiet Night**, which skips the next entire Infect Cities step. With One Quiet Night, draw normally, resolve any Epidemics and settle your hand limit before skipping infections and passing left. If you play it between Infection cards, finish the current step and skip the next player's regular infections.
 
 ## Actions
 
-| Action | Description |
-|--------|-------------|
-| **Drive/Ferry** | Move to a city connected by a white line to the one you are in. A white line that runs off the board wraps around to the other edge (e.g., Sydney and Los Angeles are connected). |
-| **Direct Flight** | Discard a City card to move to the city named on it. You cannot use Direct Flight in or out of a city that is rioting, collapsing, or fallen. |
-| **Charter Flight** | Discard the City card that matches the city you are in to move to any city. You cannot use Charter Flight into or out of a city that is rioting, collapsing, or fallen. |
-| **Shuttle Flight** | Move from a city with a research station to any other city that has a research station. |
-| **Build a Structure** | Discard the City card that matches the city you are in to place a structure there. In January, the only structures available are research stations; more come later. Take the structure from the pile next to the board; if all structures of a type have been built, you may instead take one from anywhere on the board and move it to your current city. Each city may contain one of each type of structure. You cannot build a research station in a city that is rioting, collapsing, or fallen. |
-| **Treat Disease** | Remove 1 disease cube from the city you are in, returning it to the supply. If that color has been cured, remove **all** cubes of that color from your city. If a city holds cubes of several cured colors, you must still Treat Disease once per cured color. |
-| **Share Knowledge** | Either give the City card that matches the city you are in to another player, or take that card from another player. The other player must also be in that city, and both of you must agree. If the player receiving the card now has more than 7 cards, they must immediately discard a card or play an Event card. (On your turn you may take the matching card from another player — and you may take **any** City card from the Researcher — if you are in the same city.) |
-| **Discover a Cure** | At **any** research station (its city's color does not need to match), discard 5 City cards of the same color to cure that disease. Cover the disease icon in the disease tracking area with its cure marker. If no cubes of that color are on the board at that moment, the disease is immediately eradicated (flip the marker to its eradicated side). |
+| Action | What to do for one action |
+|---|---|
+| Drive/Ferry | Follow one white line to a connected city. Lines crossing the map edge wrap around. Sydney connects to Los Angeles, and San Francisco connects to Tokyo and Manila. Check the destination's panic level for any entry cost. |
+| Direct Flight | Discard the destination City card and move there. |
+| Charter Flight | Discard the City card of your departure city and move to any other city. |
+| Shuttle Flight | Move between any two cities with research stations. Normally no card is needed. |
+| Build a Structure | Discard the City card matching your current city to place a structure there. In January only research stations are available. |
+| Treat Disease | Remove one cube in your city and return it to the supply. For a cured color remove all local cubes of that color. Treat each color separately. |
+| Share Knowledge | Give or take one City card matching the city you and the other player occupy. Both must agree. The recipient checks the hand limit immediately. |
+| Discover a Cure | At any research station, discard five City cards of one color from your own hand. Cover that disease's icon in the tracking area with its cure marker. The station city's color is irrelevant. |
 
-**Cured diseases:** the cubes stay on the board and new cubes can still be placed by epidemics and infections — but treating that color is now easier. (If a positive mutation makes curing require no action, a player may discard the needed cards immediately, even outside their turn.)
+**Buildings and flights.** A city can hold one of each structure type. Use a piece from the supply. If all of that type are built, you may move one from anywhere on the board to your city for the usual build cost. A starting station mark stays where it was. Only an actual station supports a shuttle or ordinary cure during play. At panic 2 or higher, stations are destroyed, building one is forbidden, and Direct and Charter Flights are barred in both directions.
 
-**Eradication:** if the last cube of a **cured** disease is removed from the board, that disease is eradicated — flip its cure marker to its eradicated side. No new cubes of an eradicated disease are placed when its cities are infected. Eradicating is not needed to win. The first time you eradicate a disease, invent a name for it and write the name on the board in the disease tracking area. Eradicating also unlocks the option to give that disease a Positive Mutation at the end of that game. Removing the last cube of a disease that is *not* cured has no effect.
+**Sharing and curing.** The active player must be one of the two participants in a Share. Each additional card needs another action. Stations never allow remote sharing. A plain Event cannot be shared. One player must discard the entire cure set. Teammates cannot pool hands.
+
+**Cure and eradication.** A cure makes treatment easier. Existing cubes stay and new cubes can still appear, subject to the Medic's ability. Removing the last cube while a disease is uncured has no special effect. As soon as a disease is both cured and absent from the board, **flip its marker to the eradicated side**. This includes curing with no cubes present and removing the last cured cube by any means, even off turn.
+
+On a disease's first eradication in the campaign, invent a name and write it in the disease tracking area. Eradication prevents further placements of that color this game, including during Epidemics. Other colors can still spread into those cities. Eradication can earn a mutation and is unnecessary for the January win.
+
+### Characters
+
+- **Generalist** may use five actions per turn and has four upgrade slots.
+- **Scientist** needs four same-color City cards for a cure.
+- **Researcher** can give any one City card when sharing in the same city by agreement. The Researcher can spend the action to give it or the recipient can spend the action on their own turn to take it. Only cards leaving the Researcher's hand get this exception.
+- **Medic** clears all cubes of one color with one Treat, even uncured. Cured cubes disappear automatically from the Medic's city upon entry or while present, including when someone discovers the cure there or elsewhere. This costs no action and works even on another player's turn or when moved by the Dispatcher. The Medic also prevents placement and outbreaks of cured colors in that city alone, including spread and Epidemics. Uncured diseases can still infect the Medic's city.
+- **Dispatcher** can spend an action on either move below. Always get the moved pawn owner's agreement. The Dispatcher can move teammates but cannot direct them to Treat or perform other nonmovement actions.
+
+| Dispatcher option | How it works |
+|---|---|
+| Move to another pawn | Move any pawn, including your own, to a city containing another pawn. No route or travel card is needed. Drive/Ferry entry costs do not apply. The arriving character's own scars still apply, such as Germophobic on entering a station city. |
+| Move another pawn as your own | Make one legal movement action using the moving pawn's departure and destination for routes and flight restrictions. Use the Dispatcher's hand, scars and upgrades. The Dispatcher supplies the destination card for Direct, the moving pawn's origin card for Charter, and any required Drive/Ferry discards. |
+
+### Two sample turns from the rulebook
+
+- **Researcher.** Drive Atlanta to Chicago, then Chicago to San Francisco. Spend the last two actions treating two uncured blue cubes there, returning one per action to the supply.
+- **Scientist.** Treat the last three cured red cubes in Manila in one action, eradicating red. Discard Manila to Charter to Chennai, take the black Cairo card from the willing Researcher there with Share Knowledge, then discard all four black cards at Chennai's station to cure black.
 
 ## Scoring / Victory Conditions
 
-**Win:** You win as soon as you meet the necessary number of objectives for the month — the number is shown on the board for that month, and every objective marked MANDATORY must be among those completed. The game ends immediately, even in the middle of a player's turn or a series of outbreaks. You do not have to declare which optional objectives you are pursuing; some objectives stay in play until completed, others expire at the end of a particular month. January starts with one objective, and its mandatory objective is: discover cures to the 4 diseases.
+### Win immediately
 
-**Loss conditions (any one ends the game immediately):**
-- The outbreaks marker reaches the last space of the Outbreaks Track (the 8th outbreak).
-- You are unable to place the number of disease cubes actually needed on the board (possible during an epidemic, an outbreak, or infections). Any further cubes and/or outbreaks then don't happen.
-- A player cannot draw 2 Player cards after doing their actions. Never reshuffle the Player Discard Pile to form a new deck.
+Meet the month's required objective count **including all mandatory objectives**. Stop even mid-turn or in a series of outbreaks. January begins with one mandatory objective, discovering cures for all four diseases. Optional choices can wait until play. Some objectives last until completed, others expire at the end of a specified month, and new ones can appear.
 
-**Game end and campaign progression (win or lose):**
-- The group chooses **two Game End Upgrades** at the end of every game it completes.
-- Clear the board of all pieces and discard all City cards — everything except permanent changes resets for the next game. Never put Legacy cards back in the Legacy Deck, even when replaying a month.
-- **If you win:** you get the Win Bonus for the next month (described on Legacy Deck cards); start your next game at the beginning of the next month; your Funding Level is cut by 2 (minimum 0).
-- **If you lose:** if this was the month's first play, you must try the month again (same mission briefing and objectives); otherwise move on to the next month. Your Funding Level is increased by 2 (maximum 10).
-- Record wins/losses, players, and your new Funding Level on the game calendar (back cover of the rulebook).
+| Printed month | Objectives required |
+|---|---|
+| January–February | 1 |
+| March–April | 2 |
+| May–November | 3 |
+| December | 2 |
+
+### Lose immediately
+
+- **Outbreaks** reach the last space on the track (8). Count the eighth city's panic increase, then stop without further spread.
+- **Cubes** of a required color cannot be supplied when actually needed for an Epidemic, infection or outbreak. Stop all further placements and outbreaks. Using the last cube is safe until another is required. A prevented placement or a fourth cube replaced by an outbreak needs no cube. Spread from that outbreak may still require cubes.
+- **Player Deck** has fewer than two cards when a player must draw after actions. A victory before that draw ends the game first.
+
+### After every campaign game
+
+Use the **Game Calendar** on the back cover. In the month's Early or Late row, record funding, date, players and characters, and win or loss. Record the new funding for the next game. The illustrated character Service Record has Month, Player, Win? and Date fields. The book gives no separate procedure for it and still calls for the calendar.
+
+| Result | Next game | Funding and rewards |
+|---|---|---|
+| Win either attempt | Advance to Early next month, skipping any unused Late attempt | Subtract 2 to a minimum of 0. Take two upgrades and earn the next month's Win Bonus from the Legacy Deck. |
+| Lose Early | Play Late in the same month with the same briefing, objectives and current rules | Add 2 to a maximum of 10. Take two upgrades without a new Win Bonus. |
+| Lose Late | Advance to Early next month. No third attempt. | Add 2 to a maximum of 10. **Take two upgrades even after a second loss.** No new Win Bonus. |
+
+The printed calendar ends in December. These rules give no final campaign points formula or tiebreak.
+
+Choose the **two Game End Upgrades** in the table as a group before clearing the board. You may choose the same kind twice if eligible. Then clear all pieces and discard all City cards. Reset hands, outbreak count, infection rate, cures, eradications and other temporary state at setup. Seed infections afresh even for previously eradicated colors. Keep written names, scars, upgrades, panic and other stickers, destroyed components and Legacy progress.
+
+**Rules mistakes.** Usually just note the error and move on. If it made a whole game much too hard, the group may consider raising next game's funding. If much too easy, consider lowering it. No amount is prescribed for this correction.
 
 ## Special Rules & Edge Cases
 
-**Legacy framework:**
-- The Legacy Deck describes the campaign's 12 months. It is a one-way trip: draw and read cards in order, stopping at STOP cards; never look ahead, shuffle, or return cards. If it gets scattered, have a non-player restore the order using the numbers in each card's corner.
-- Dossiers: when a Legacy card shows dossier numbers or letters, open (tear off) the matching dossier doors one at a time, resolving each before opening the next. Some contain one-time stickers; others create cards used in future games.
-- Packages: open a numbered package only when a yellow box instructs you to. Before your very first game, place the "Open Package 8" sticker on door 8 of the package box: open Package 8 if you lose 4 games in a row.
-- Writing on the board, stickers, and torn-up components are permanent. Missing rules A–Y are stickered into the rulebook as you gain them and permanently change the rules.
-- If you discover you played a rule wrong, usually just note it and move on. If the mistake made a whole game far too easy or too hard, the group should reduce or increase funding for the next game accordingly.
+### Outbreaks and chains
 
-**Panic levels:** Whenever an outbreak occurs in a city, its panic level goes up by one — place the level 1 (unstable) sticker the first time, then each next numbered sticker over the previous one. Effects are **cumulative**:
+A city can hold **up to three cubes of each color**. When a disease would place a fourth, the three stay and that color outbreaks instead.
 
-| Level | State | Effect |
-|-------|-------|--------|
-| 1 | Unstable | No effect. |
-| 2–3 | Rioting | Players cannot take Direct Flights or Charter Flights in or out. Research stations there are **destroyed and cannot be rebuilt** (when a city's panic level reaches 2, remove any research station present; cover a starting research station sticker with a destroyed research station sticker). No research station may be built in a rioting, collapsing, or fallen city. |
-| 4 | Collapsing | Also: discard 1 card of the city's color to enter this city with the Drive/Ferry action. |
-| 5 | Fallen | Also: discard an additional card of the city's color (2 total) to Drive/Ferry into this city. If your character is in a city when it falls, that character is lost. |
+1. Advance the outbreaks marker one space and raise the city's panic one level (maximum 5), covering the previous sticker. Apply the city's new panic effects, including removing any station at level 2, before checking scars.
+2. Spread one cube of the outbreaking color to each connected city, whatever the neighbor's own color. If a neighbor already has three of that color, place no fourth cube. Resolve its chain outbreak after the current outbreak finishes.
+3. Each chain outbreak also advances the marker, raises local panic and spreads. **Skip every city that already had an outbreak during this Infection card**, including earlier chains. Other shared neighbors can receive multiple cubes. The exclusion ends with this card. On a new Infection card a city can outbreak again. Each time, advance the track and overlay the next panic sticker up to level 5.
+4. Check characters in each outbreaking city for scars. Merely receiving a cube next door causes no scar.
 
-- When an outbreak occurs in a city already at panic level 5, place no sticker but resolve the outbreak as usual.
-- If the game is ending due to outbreaks, only increase panic levels for the first 8 outbreaks; if chain reactions would outbreak more than 8 cities, the players choose which cities outbreak and raise their panic levels, stopping at the 8th outbreak.
-- In later games, cities can become isolated so that their outbreaks do not affect adjacent cities; the isolated city's panic level still rises, but the Outbreaks marker does not advance.
+**Track limit.** If a chain would go beyond eight outbreaks, players choose which cities outbreak and raise panic, counting only through the eighth. Loss is immediate at eight. The book explicitly includes the eighth panic increase and leaves scar timing at that cutoff unclear.
 
-**Outbreaks and chain reactions:** When a city that already has 3 cubes of a color would receive another, an outbreak of that disease occurs: move the outbreaks marker forward 1 space, then place 1 cube of that color on every city connected to it. Any connected city already holding 3 cubes of that color does not get a 4th; instead each suffers a chain reaction outbreak after the current outbreak is done (move the marker forward 1 more space and place cubes the same way, but never add a cube to a city that has already outbreaked while resolving the current Infection card). A city can hold up to 3 cubes of **each** color, so multiple colors can coexist there. Every city that outbreaks has its panic level increased, and every character standing in an outbreaking city receives a scar.
+**Isolation.** In later games, an outbreak in an isolated city that affects no neighbors causes no spread and no advance on the outbreaks track. Still raise panic and check for scars.
 
-**Scars:** When your character must be scarred (standing in a city that outbreaks — other causes appear in later rules), choose an available scar sticker and add it to your Character card. A character can have more than one of the same scar. Sample scars: Insomniac (hand limit −1), Fear of Small Planes (discard a card to use Shuttle Flight), Intimidated (spend 1 extra action to Treat Disease in a rioting city), Demoralized (discard 1 card every time an Epidemic is revealed).
+**Example at rate three.** Flip one card at a time from the top. Put each in the **Infection Discard Pile** after resolving it. Seoul gets no cubes because red is eradicated. Paris goes from one blue to two. Algiers already has three black, so it outbreaks in black despite the cure. Madrid, Paris and Istanbul each receive one black. Cairo already has three black and chains next, sending one black each to Istanbul, Baghdad, Riyadh and Khartoum. Istanbul gets two in all. None goes back to Algiers. Algiers goes to the Infection Discard Pile only after this chain finishes.
 
-**Lost characters:** If you must place a scar on a character with no empty scar slot, or your character is in a city when it falls (panic level 5), the character is lost: destroy (rip up) the Character card — it can never be played again. Discard all cards you have, take the Civilian card matching your pawn, and place your pawn in a city with a research station (this may be your current city); if there are no research stations in play, place it in Atlanta. If your character was lost during your turn, continue your turn, keeping any remaining actions.
+### Panic
 
-**Characters (special abilities):**
-- **Medic:** Treat Disease removes all cubes of one color, not 1. Once a disease is cured, the Medic automatically removes all cubes of that color from his city just by entering or being there — no action needed, and it also happens during other players' turns. He also prevents cubes (and outbreaks) of cured diseases from being placed in his location.
-- **Scientist:** needs only 4 (not 5) City cards of the same color to Discover a Cure.
-- **Researcher:** when doing Share Knowledge, may give **any** City card from her hand to a player in her city (it need not match the city); the transfer must be from her hand to the other player's, and can happen on either player's turn.
-- **Dispatcher:** as an action, may either move any pawn (if its owner agrees) to any city containing another pawn, or move another player's pawn (if its owner agrees) as if it were his own. He can only move pawns — he may not direct them to do other actions. When moving another pawn as his own, use the Dispatcher's scars and upgrades, and any cards played or discarded (for Direct/Charter Flights or to enter a collapsing or fallen city) come from the Dispatcher's hand; a Charter Flight discard must match the city the pawn is moving **from**.
-- **Generalist:** may do up to 5 actions each turn, and has slots for 4 character upgrades (other characters have 2).
+**Each outbreak raises the city's permanent panic level up to 5.** Put the first sticker in the panic box near the city. Cover the previous sticker with the next number on each further increase. Effects accumulate.
 
-**Funding and Event cards:**
-- Your Funding Level is 4 at the start of the first January game and moves up and down between games (win: −2, lose: +2; minimum 0, maximum 10). Each setup, the group adds Funded Event cards of its choice to the Player Deck — at most as many as the current Funding Level.
-- Playing an Event card is not an action, and the player who plays it decides how it is used. Events may be played at any time **except between drawing and resolving a card** (e.g., you cannot cancel an outbreak after its Infection card is flipped, but you may play events after it resolves and before the next flip). Discard played Events to the Player Discard Pile. Funded Event examples: One Quiet Night (skip the next Infect Cities step — flip no Infection cards), Remote Treatment (remove 2 disease cubes from the board).
-- City cards may gain stickers over the campaign (each card at most one). A stickered card is played either as a City card or for its sticker effect — never both. Unfunded Event stickers make a card both a City and an Event card, usable every game regardless of funding.
-- Players may always examine the discard piles, and all hands are kept faceup.
+| Level | State | What changes |
+|---|---|---|
+| 1 | Unstable | Put 1 in the city's panic box. No penalty. |
+| 2 | Rioting | No Direct or Charter Flights in or out. Remove any station and forbid rebuilding. **A starting station city needs two stickers.** Cover panic 1 with 2 and cover the starting mark with a destroyed station sticker, even if the piece moved away. Elsewhere just cover 1 with 2, with no destroyed sticker for a temporary station. |
+| 3 | Rioting | Cover 2 with 3. No added penalty. Drive/Ferry still has no panic discard. |
+| 4 | Collapsing | Cover 3 with 4. Also discard one card of the destination city's color to Drive/Ferry in. |
+| 5 | Fallen | Cover 4 with 5. Drive/Ferry entry now costs two cards of that city's color in total. Characters there when the city falls are lost. |
 
-**Game End Upgrades** (choose 2 after every completed game, win or lose; the same upgrade may be chosen twice):
-- **Character Upgrade:** add an upgrade sticker to a character that was in the just-played game, using one of its upgrade slots (2 per character; Generalist 4). Upgrades may be stuck over existing upgrades — covered upgrades are no longer in play. Examples: Grizzled (no scar from being in an outbreaking city), Flexible (as an action, discard a card to draw a same-color card from the Player Discard Pile), Forecaster (at the start of your turn, look at the top 2 Infection cards), Archive Access (hand limit +1), Local Connections (once per turn, Treat Disease in a city connected to yours), Pilot (Direct Flight without discarding — show the card and return it to your hand).
-- **Unfunded Event:** add an event sticker to any City card that has no sticker.
-- **Starting Research Station:** pick a city that currently contains a research station and mark it with a starting research station sticker (place it near the city, never in a panic level sticker box). Every future setup places a free research station in each stickered city.
-- **Positive Mutation:** only for a disease eradicated during the just-played game. Mutations must be added in order (you can't add level 4 before levels 1, 2, and 3). Examples from the sticker sheet: a level 3 mutation lets you Discover a Cure for that disease with one fewer card; a level 4 mutation makes Treat remove all cubes of that color from your city. A disease with the "Efficient to Sequence" mutation is cured as soon as one player discards the necessary cards — no action required, even on another player's turn.
+Pay the Drive/Ferry discard on entry, in addition to the action. Arriving after a fall does not itself cause loss. At level 5, resolve subsequent outbreaks normally, including scars, with no new sticker or second fall.
 
-**Structures:** Each city may contain one of each type of structure. Research stations are needed to Discover a Cure and for Shuttle Flight. Destroy a research station in a city if it is rioting (replacing a starting research station sticker with a destroyed one), and never build one in a rioting, collapsing, or fallen city.
+### Scars, loss and Civilians
+
+Each character standing in an outbreaking city chooses one available scar and adds it to their Character card unless protected. Later rules may cause other scars. A character may have duplicate scars. Filling the last of the illustrated two scar slots is safe. **Needing a scar with no room, or being in a city when it falls, loses the character.** A fall causes loss even if the character has room or avoids the scar.
+
+Tear up the lost Character card permanently. Discard the whole hand, take the Civilian matching your pawn and put the pawn in any city still containing a research station, including your current city if eligible. If there are none, go to Atlanta. Continue your turn with any remaining actions if lost on your turn.
+
+A **Civilian** has no special abilities, upgrades or relationships. When a Civilian would receive a scar, add no scar. Discard the hand, put the pawn at a research station and retain any remaining actions. The Civilian card gives no fallback for this later scar if no stations exist.
+
+| Scar | Effect |
+|---|---|
+| Insomniac | Reduce your hand limit by one per copy. |
+| Overcautious | Add one card of the disease color to your cure requirement per copy. |
+| PTSD | Write the region where you gained this scar on it. Lose one action if you start your turn there. Entering later in the turn does not trigger it. |
+| Fear of Small Planes | Discard a card to use Shuttle Flight. You need a card to do it. |
+| Obsessed | At the end of your turn, after infections, discard one card if your hand size is even. |
+| Regretful | Discard a card each time you leave a city with three cubes of the same color. Three mixed cubes alone do not qualify. |
+| Germophobic | On entering a city with a station, discard one card if you have one. An empty hand can enter. |
+| Intimidated | Each Treat in a rioting city costs one additional action. With Local Connections use the city being treated. The Medic's automatic removal is free. |
+| Demoralized | Discard one card whenever anyone reveals an Epidemic, even off turn. Two Epidemics cost two cards. Playing an Event cannot replace this required discard. |
+
+### Game End Upgrades
+
+**Starting Research Station.** Pick a city containing a station at game end. Mark it near the city, outside the panic sticker box. Each intact starting mark supplies a free station at future setup.
+
+**Character Upgrade.** Choose a character who took part in this game. Use an upgrade slot (two normally, four for the Generalist). You can cover an existing upgrade. A covered upgrade stops working.
+
+| Upgrade | Effect |
+|---|---|
+| Grizzled | Avoid the scar from being in an outbreaking city. A fall still causes loss. |
+| Flexible | Spend an action and discard one card to draw a card of the same color from the Player Discard Pile. |
+| Forecaster | At the start of your turn look at the top two Infection cards, regardless of rate. Leave them in order. |
+| Archive Access | Increase your hand limit by one. Apply Insomniac reductions as well. |
+| Local Connections | Once per turn you may Treat Disease in a city directly connected to yours. Pay the usual action cost. |
+| Pilot | On Direct Flight show the destination City card and return it to hand. Panic restrictions still apply. Charter Flight still costs the departure card. |
+
+**Unfunded Event.** Add one Event sticker to a City card in the Player Deck with no sticker. Each City card can have only one sticker. Two choices require two different eligible cards. The card remains usable every game, even at funding zero, without counting toward funding. Sharing the card transfers it without playing it. When playing a stickered City card, choose **either** its City use **or** its sticker effect. Event timing applies to Event use.
+
+| Unfunded Event | Effect |
+|---|---|
+| Experimental Program | Remove one disease cube anywhere on the board. |
+| Trending Data | Look at as many Infection cards as the current rate. Keep them in order. |
+| Grassroots Program | The player using this Event may discard up to three of their own City cards. Teammates cannot contribute. For each, remove one cube of that card's color anywhere on the board. |
+
+**Positive Mutation.** Only a disease eradicated in the just-completed game qualifies. Put its sticker in the disease tracking area. Add levels in order, keeping prior benefits. Both choices can go to the same eligible disease in sequence.
+
+| Level | Effect for that disease |
+|---|---|
+| 1 · Common Structure | You may Discover a Cure anywhere, still spending an action on your turn and discarding the required cards. |
+| 2 · Efficient to Sequence | No action required. Even off turn, the holder may choose when to discard the full set from their own hand. That discard cures the disease immediately. Simply holding the cards never forces the cure. |
+| 3 · Easier Agents | Use one fewer matching card to cure. The Scientist now needs three, or four with one Overcautious scar. |
+| 4 | When you Treat this color, remove all its cubes from your city, even before curing it. Other colors stay. |
+
+The printed starting rules give no substitute if required stickers run out, intact starting marks exceed the supply of stations, or funding exceeds available Funded Events. Follow any instructions revealed in your campaign.
 
 ## Player Reference
 
-| Step | Summary |
-|------|---------|
-| 1. Do 4 actions | Any combination of the 8 actions; repeats allowed (Generalist: up to 5) |
-| 2. Draw 2 cards | Resolve any Epidemics; discard to 7 cards |
-| 3. Infect cities | Flip Infection cards equal to the current infection rate; 1 cube each; a city at 3 cubes outbreaks |
-
-**Epidemic (resolve immediately):** 1) Increase — infection rate marker forward 1 space. 2) Infect — bottom card of the Infection Deck: 3 cubes (top up to 3, then outbreak); skip if eradicated. 3) Intensify — reshuffle only the Infection Discard Pile onto the top of the Infection Deck.
-
-**Infection rate:** the marker starts each game on the left-most "2" space of the Infection Rate Track; the current rate is the number below the marker's space; each Epidemic moves the marker forward 1 space.
-
-**Panic levels (cumulative):** 1 Unstable — no effect · 2–3 Rioting — no Direct/Charter Flights in or out; research stations destroyed, cannot be rebuilt or built · 4 Collapsing — discard 1 card of the city's color to Drive/Ferry in · 5 Fallen — 2 cards total to Drive/Ferry in; characters there when it falls are lost.
-
-**Key numbers:** hand limit 7 (Player cards only) · cure = 5 same-color City cards at any research station (Scientist: 4) · max 3 cubes per color per city · setup infects 9 cities with 18 cubes (3/3/3 cities at 3/2/1 cubes) · Player Deck gets 5 Epidemic cards (1 per pile) · Funding 0–10, starts at 4, −2 on a win / +2 on a loss · 2 Game End Upgrades per game.
-
-**Lose immediately:** outbreaks marker reaches the last space of the Outbreaks Track (8th outbreak) · needed disease cubes can't be placed · a player can't draw 2 Player cards (no reshuffling the Player Discard Pile).
-
-**Win:** meet the month's required number of objectives, including all mandatory objectives — the game ends immediately.
+| Timing | Quick check |
+|---|---|
+| Start of turn | Check Forecaster and PTSD. Take up to four actions, five for the Generalist. |
+| Draw | Take the top two together. Resolve each Epidemic fully, then reduce to your hand limit, normally seven. |
+| Epidemic | Advance one space. Infect from the bottom, filling to three and outbreaking if that color was already present. Shuffle only the Infection discard onto the top. |
+| Infect | Flip from the top at the current rate, one at a time. Apply prevention, resolve outbreaks, panic and scars, then send each card to the Infection Discard Pile. Check Obsessed before passing left. |
+| End immediately | Meet the objective total with all mandatory objectives, or lose at outbreak 8, an actual cube shortage or a failed two-card draw. |
+| After play | Record the result and next funding. Choose two upgrades before clearing the board. Keep permanent changes and the Legacy Deck's place. |

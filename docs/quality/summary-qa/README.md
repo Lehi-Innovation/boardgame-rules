@@ -4,7 +4,7 @@ Use this workflow to test whether an assistant can answer table questions from a
 
 This complements the repository's [semantic audit](../../../CLAUDE.md#semantic-audit): source auditing checks the summary's rules, while this test checks whether readers can recover and apply them. A passing question set does not replace an independent source audit.
 
-For multiple games, use the [local coordinator prompt](multi-game-prompt.md) to create a separate chat per game, queue the work, isolate reader contexts, and coordinate shared catalog updates.
+For multiple games, use the [local coordinator prompt](multi-game-prompt.md) to keep up to three game chats running, fill each opening as a game finishes, isolate reader contexts and coordinate shared catalog updates. Use the [method history and run list](../../rules-evals/history.md) to find earlier games affected by a change.
 
 ## Roles and access
 
@@ -116,6 +116,8 @@ Treat an explicit abstention as partial rather than a wrong rule. Flag correct c
 
 For compound questions, require every requested part for full credit. Report correct, partial and incorrect counts separately for each reader; do not hide omissions in a fractional score. These are complete-answer scores for the chosen questions, not the percentage of all rules in the game that are accurate.
 
+Grade the answer actually submitted under each question ID. For example, a reader in [Concordia iteration 3](concordia/2026-12-12-rules-evals-002/iteration-03/results.json) swapped the cash and production answers. Both IDs existed exactly once. Compare each answer with its own prompt and key, preserve the original response and score each affected ID under the usual rubric. Never move an answer to a different question to recover credit. For a reader-only mistake, keep the failed grades and retest the unchanged summary with a fresh pair.
+
 ## Repair and retest
 
 1. For every partial or incorrect answer, check the authoritative source to determine whether the summary omits a rule, states it incorrectly or presents it ambiguously. Some abstentions reflect overly conservative reading; distinguish those from missing content in the report.
@@ -173,7 +175,7 @@ git diff --check
 
 Use the existing audit-recording and stamping workflow in [CLAUDE.md](../../../CLAUDE.md#verification--trust-stamping). A question-test pass alone must not overwrite semantic verification status. Stamp before freezing the final snapshot, or verify that stamping leaves it unchanged. In a shared worktree, preserve unrelated changes; generated artifacts can be regenerated in temporary files and compared before replacing live files.
 
-The final report should state the game and source scope, model and effort, question-bank version and size, per-reader scores by iteration, what changed, source-audit outcome, validation results and evidence links. Describe success as passing the fixed regression set for that version. Use a separately frozen, previously unseen set for a later held-out evaluation; passing the known set does not establish exhaustive coverage or general model equivalence.
+The final report should state the game and source scope, method version and effective date, model and effort, question-bank version and size, per-reader scores by iteration, what changed, source-audit outcome, validation results and evidence links. Describe success as passing the fixed regression set for that version. Use a separately frozen, previously unseen set for a later held-out evaluation. Passing the known set does not establish exhaustive coverage or general model equivalence.
 
 ## Heat pilot
 

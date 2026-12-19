@@ -1,0 +1,61 @@
+# Crokinole questions
+
+- **Q01** Can we play with three people or as four individuals? Which player arrangements does this ruleset support?
+- **Q02** Where should we put the board before anyone shoots?
+- **Q03** What discs do we hand out for a two-player game, including material, count and colors?
+- **Q04** With four players, where do partners sit, and how are discs and colors divided between and within teams?
+- **Q05** How do we pick the first shooter of the game, and which way does play go?
+- **Q06** From the center outward, how can we identify the hole and all three scoring zones relative to the posts and outer shooting circle?
+- **Q07** How many posts does the diagram show, where are they and what do they do?
+- **Q08** How do we find the ditch and which removed discs go there? Do saved 20s go there too?
+- **Q09** Are the diagram’s Shooting Line and the text’s Starting Line different? How can I locate the line I shoot from?
+- **Q10** Which markings on the board divide the shooting positions, and how much of the board is one quadrant?
+- **Q11** May we rotate the board for a tricky shot or move it between rounds of this game?
+- **Q12** May I slide my chair or rise off my seat to reach a shot? How much seat contact must I keep?
+- **Q13** Who may touch the board during a turn? Can my partner steady it while I shoot?
+- **Q14** During an ordinary turn in a partnership game, how many discs do I play and whose supply do I use? If I sink one and the round continues, who plays next?
+- **Q15** In my own quadrant, may I start with just the disc’s edge touching the Starting Line? What if I leave a small gap?
+- **Q16** With the disc on the Starting Line, is exactly half in my quadrant enough? What about just under half?
+- **Q17** How do I propel a disc? Can I push it along with my finger?
+- **Q18** What am I trying to hit on the opening shot of the game?
+- **Q19** Later in a partnership round, only my partner’s discs remain on the board. What must I aim for?
+- **Q20** The game’s opening shot lands completely in the hole. Where does the disc go, when is it counted and for how much?
+- **Q21** On an empty board I miss the hole but stop fully inside the posts in the 15 Zone. Does the shot stay?
+- **Q22** With no opponent’s discs on the board, my shot stops on the 10 side just touching the 15 Zone line. Does it stay, and what does it score if it never moves?
+- **Q23** Under the basic rule with no opponents’ discs in play, what happens to shots that stop wholly in 10 or wholly in 5?
+- **Q24** Can a group allow unopposed shots to stay wholly in 5 or 10? Why is the restriction used and what does this sheet say the World Crokinole Championship does?
+- **Q25** There are three opposing discs on the board. What do I have to try to do? Would a direct hit on any one of them suffice?
+- **Q26** Can my shooting disc ricochet off a post or another disc before hitting an opponent’s disc?
+- **Q27** Does it count if my shooting disc never touches the opponent’s but knocks another of my own discs into it?
+- **Q28** I hit an opponent’s disc and my shot ends fully in 5, clear of all lines. Do I keep it there?
+- **Q29** With an opponent’s disc present I try to hit it, miss everything and stop in 15. Where does my disc go?
+- **Q30** I miss all opposing discs but my shot directly hits one of my discs and one of my partner’s. Which discs are removed and where do they go? What about our untouched discs?
+- **Q31** My shot hits my partner’s disc first, then hits an opponent’s. All stop in scoring zones clear of the lines. Do we lose either friendly disc?
+- **Q32** An opposing disc was on the board. I miss it completely and sink my shooting disc in the 20 Hole. Can I save the 20 and where does my disc go?
+- **Q33** After an otherwise valid shot, my shooter and an opponent’s disc are touching the Starting Line. When and where do they go?
+- **Q34** Does a disc leaning into the hole or balanced partly above it come out as a 20? What if a later legal shot by its owner knocks it all the way in?
+- **Q35** On a valid shot a disc goes off the board, strikes something outside the main board and rebounds onto it, moving other discs safely into scoring zones. What happens to the returning disc and do we undo the movement of the others?
+- **Q36** In a four-player game how do we combine partners’ zone discs and saved 20s for comparison?
+- **Q37** At round end I have one disc clearly in each scoring zone and two 20s set aside. How much is each worth and what is my total before comparison?
+- **Q38** At the end of a round my disc touches the dividing line between 10 and 5. What does it count for and why?
+- **Q39** Tan counts 60 and red counts 35 for the round. How much does each add to the running score and why?
+- **Q40** We both count 40 for a round and both running scores are below 100. What do we add, and who leads next?
+- **Q41** After a non-winning round with unequal totals, does the higher scorer start the next round? How do we choose the lead?
+- **Q42** I have 85 points and sink a legal 20 mid-round. Have I won yet? When can I win?
+- **Q43** My partnership has 90 points and earns 15 more for the round. Have we won or must we play again to land on exactly 100?
+- **Q44** Our group omits the unopposed 5/10 removal. An opening shot stops touching the Starting Line. Can we leave it there?
+- **Q45** I knock the only opposing disc off the board and my shooter stops wholly in 10. Does my shooter come off as well?
+- **Q46** An opponent just sank a 20 that was set aside. No other discs are on the board. What is my target now?
+- **Q47** At round end a disc left by a successful opposed shot lies across a radial quadrant mark in 5, clear of the circular lines. Does that mark remove it or reduce its value? What does it count for?
+- **Q48** A disc is still leaning into the hole when we score, otherwise inside the posts and clear of the outer edge of 15. What is it worth?
+- **Q49** I start a round on 95 points and outscore my opponent 45 to 40. What is my new score and do we start another round?
+- **Q50** We omit the rule removing unopposed shots in 5 and 10. Does this change what to aim for on an empty board or let me miss an opposing disc and keep my shot in 10?
+- **Q51** With no opponents’ discs on the board, I clip another of my own discs. It stays in 15 and my shot ends wholly in 10. Under the basic rules which discs come off?
+- **Q52** Opposing discs are present. I directly knock my partner’s disc fully into the hole, but we miss every opponent. Do we save that disc and what happens to my shot?
+- **Q53** The only opposing disc is balanced partly over the hole. May I treat the board as clear? What must I aim at?
+- **Q54** On a successful opposed shot a disc momentarily overlaps the Starting Line but stops wholly in 5 without leaving the main board. Does it come off?
+- **Q55** I hit an opponent and then my shooting disc lands completely in the hole. What do I do with it, and when and how much does it count?
+- **Q56** I still have unused discs. May I reclaim a ditched disc or a saved 20 for my next ordinary shot this round? Why?
+- **Q57** May I start legally, shoot across a quadrant divider to hit an opponent and leave my shot wholly in 5 in their quadrant, clear of all lines?
+- **Q58** My legal shot hits an opposing disc leaning over the hole and knocks it wholly into 10, clear of the lines. Do we have to put it back on the lip? How does it count if it stays there?
+- **Q59** I hit an opponent, then my shooting disc leaves the main board, strikes an outside rail and bounces back straight into the 20 Hole. Do I save it? Where does it go?

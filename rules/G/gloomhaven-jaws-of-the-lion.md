@@ -20,272 +20,419 @@ verification_date: "2026-08-08"
 
 ## Overview
 
-Gloomhaven: Jaws of the Lion is a fully cooperative tactical combat game played as a campaign of scenarios. It accommodates two to four characters; a solo player controls two separate characters (a more complex experience). The campaign is tracked on a city map board with stickers: completing a scenario unlocks new locations, and completed scenarios are marked off and cannot be replayed. The Learn to Play Guide (the rulebook this summary is based on) teaches the game step by step across the first five scenarios, introducing rules gradually; the Rules Glossary contains the comprehensive rules reference.
+Work together through a campaign of tactical battles. **Start with the front cover of the Scenario Book.** Read the story, unlock Scenario 1, then return to page 3 of the Learn to Play Guide when directed. Play as you read. A yellow exclamation mark calls for an action at the table. Complete each scenario before advancing. You can save at the end of any scenario.
 
-Scenarios are played on hex maps printed directly in the Scenario Book (with some maps extended by the Supplemental Scenario Book). Each round, every player secretly picks two ability cards; the cards determine initiative and provide the two actions of the character's turn. Played cards go to a discard pile (or are lost permanently for the scenario), and stamina is managed by resting — a character who cannot play two cards, or whose hit points reach 0, is exhausted and out of the scenario.
+The **2020 Learn to Play Guide** teaches the first five scenarios, then explains how to continue. This summary uses that guide, including its pictured cards, maps and charts. Keep the Scenario Book, Supplemental Scenario Book and Rules Glossary handy for the actual missions, Treasure Index and detailed rulings the guide refers to elsewhere.
 
-The four characters are: **Demolitionist** (melee damage and obstacle destruction), **Hatchet** (ranged damage and looting), **Red Guard** (protection and monster manipulation), and **Voidwarden** (healing and support).
+- **Solo** requires two separate characters. With two to four players, the guide strongly recommends one each. The game supports up to four players and two to four characters.
+- **Choose a character** using the mat in each large character box. Artwork is on the front and the description on the back.
+- **Track locations** on the city map board. Only Scenario 1, **Roadside Ambush**, is open initially. Align the first sticker with the artwork at **B1**, then set the board aside. Stickers are permanent. You may instead keep a separate list of available, completed and closed locations.
 
 ## Components
 
-- Scenario Book (scenario maps, goals, special rules, introductions, conclusions, rewards printed inside)
-- Supplemental Scenario Book (extra map space and text for larger scenarios)
-- Rules Glossary (comprehensive rules, monster behavior appendix, Treasure Index on the inside back cover)
-- City map board with permanent location stickers (optional to apply; you may track scenarios another way)
-- 4 character boxes (large and small), each containing: character mat, figure, player reference card, ability card deck (level "A", "B", "1", "X", "2" and higher cards, plus a sealed pack not opened until level 5), a 20-card starting attack modifier deck, a sealed deck of character-specific attack modifier cards (added via perks), character sheet pad, a strip of circular character tokens, and a zip bag with a rectangular initiative order token
-- Hit point dials (red side tracks hit points; experience is tracked on the right side of the dial)
-- Monster zip bags: cardboard standees (numbered), large square stat cards, initiative order tokens, and monster ability card decks (four-card "Basic" decks used in Scenarios 2–3, full eight-card decks from Scenario 4 on)
-- Stat card envelopes/sleeves (six-section; a 10-section envelope for the 10-standee Giant Vipers) — rotate the stat card so the desired monster level shows
-- White plastic stands (normal monsters) and gold plastic stands (elite monsters)
-- Monster attack modifier deck labeled "M" (20 cards, shared by all monsters)
-- Bless cards (10 total, usable in any modifier deck) and Curse cards (marked separately for monsters and for characters; max 10 per deck)
-- Token tray: damage tokens, money tokens, condition tokens, destruction tiles, trap tiles, treasure tiles, activation tokens (for opened doors), element tokens
-- Element board with six element tokens (Fire, Ice, Air, Earth, Light, Dark)
-- Item deck with card divider ("Available Items" / "Unavailable Items"; also an "Encountered Events" side for events)
-- City event deck
-- Battle goal deck
-- Sticker sheet
+| Character and box symbol | Specialties | Suggested first pair, either card may lead |
+|---|---|---|
+| Demolitionist, orange bomb with a heart cutout | Melee damage and destroying obstacles | One-Two Punch and Knock Out the Support |
+| Hatchet, blue axe | Ranged damage and looting | Center Mass and Double Throw |
+| Red Guard, red chain | Protection and controlling monsters | Blinding Sickle and Shocking Advance |
+| Voidwarden, black staff | Healing and support | Suggestion and Wicked Scratch |
+
+**First game.** Take the figure from the small box. From the large box take the mat, rectangular initiative order token from the zip bag, the small deck without a warning and the first seven large cards from the deck without a warning. These are a reference card and six playable cards marked A under the title. Take a hit point dial from the game box. Leave both warning packs, the other large cards, sheet pad and strip of circular character tokens in the box for now.
+
+**Shared materials.** Use the scenario books for maps, the tray for tokens and tiles, and the listed monster bags for standees, stat cards, initiative tokens and later ability decks. Set out the monster modifier deck marked **M**. Later scenarios introduce items, events, battle goals and the element board.
+
+**Three kinds of cards.** A character's large ability cards supply their actions. A monster ability card directs an entire set of monsters. Small attack modifiers adjust the damage of individual attacks. Keep these decks separate.
 
 ## Setup
 
-1. **Characters:** Each player takes their character's mat, figure, player reference card, ability cards, attack modifier deck, hit point dial, and initiative order token. Set the red side of the hit point dial to the red number printed below the white "1" (or below your current level, once leveled) on the character mat. Place the initiative order token near the center of the table.
-2. **Hand of cards:** In Scenario 1 each character plays with their six ability cards marked "A". As the campaign progresses the card pool grows (see Special Rules); characters may only bring into a scenario a number of cards equal to the hand limit printed in the top right corner of their character mat.
-3. **Scenario Book:** Open it to the current scenario and place it in the middle of the table. Note the goal, the scenario key (which monsters, tokens, and tiles are needed), and the map layout (whether a Supplemental Scenario Book page is needed). Read the introduction, then the special rules. Do not read the conclusion until the scenario is successfully completed.
-4. **Character placement:** Each character's figure goes on any starting hex icon, no two characters on the same hex.
-5. **Monsters:** Retrieve the listed monster bags. Insert each stat card into an envelope so the section matching the monster level shows. Put standees into white (normal) or gold (elite) stands and populate the map per the setup icons: the icon's top row applies to 2 characters, middle row to 3, bottom row to 4; black means no monster, white a normal monster, gold an elite monster. Standee numbers should be randomized during setup. Only monsters in the room the characters start in are set up; other rooms wait until revealed. If you ever run out of standees of a set, place what you can, elites first, and don't set up the rest.
-6. **Monster ability decks** (Scenario 2 on): shuffle each monster set's ability deck and place it face down by its stat card. Don't reveal cards for sets with no monsters on the map. From Scenario 4 on, use the full eight-card decks (the four-card "Basic" decks are never used again).
-7. **Attack modifier decks:** Place the 20-card "M" deck (with no Curse or Bless cards in it) next to the monster stat cards. Shuffle it and every character's attack modifier deck.
-8. **Map tokens:** Place money tokens, treasure tiles, and trap tiles where the map indicates. Damage traps get a 3-damage token (trap damage rises with scenario level); some traps instead get the condition tokens shown in the scenario key. Place the token tray nearby.
-9. **Element board** (Scenario 4 on): place the six element tokens in the "Inert" column.
-10. **Battle goals** (Scenario 4 on): shuffle the battle goal deck and deal two cards secretly to each character; each keeps one and discards the other.
-11. **Items:** Characters may bring owned items: one Head, one Body, one Feet, two Hand, and one Small item (from level 3, the small-item limit is half the character's level, rounded up).
+### Set the table
+
+1. Open the Scenario Book in the middle with the token tray nearby. Check the number, title, location and goal. **Map Layout** shows the required pages. The **scenario key** lists monsters, tokens and tiles. A dividing line before a supplemental page means extra text only. A joined page without a line extends the map. Fold the Supplemental Scenario Book to show just that page, align it as pictured and check it for text too.
+2. Read the introduction, then the special rules, stopping at any section break. Read each later section and its rules immediately when its own trigger occurs. Use tips as needed. Save the conclusion and rewards for success.
+3. Put your mat, reference, scenario hand, modifier deck and dial in front of you. Start at character level 1. Set the red side of the dial to maximum hit points (HP) for your current level. Find the red number under the white level on your mat. Red Guard starts at 10. Ignore the blue side until Scenario 3. Choose any start icon (blue circle with an arrow entering a doorway), one character per hex.
+4. Put monster stat cards beside the map in sleeves with the desired level showing at upper left. Group monster and character initiative tokens near the center. Use **scenario and monster level 1 throughout Scenarios 1–5** under the standard setup. If struggling, see the level 0 alternative under *Failure*. Only place monsters in the starting room. Set out indicated map tokens and tiles even in rooms where monsters wait.
+5. Read each monster icon by **character count**. Use the top row for two characters (including solo), middle for three, bottom for four. Black leaves the hex vacant. White takes a normal monster in a white stand, gold an elite in a gold stand. Choose standee numbers at random. If short of standees for a set, place as many as possible, elites first, and omit the rest.
+6. Each character has a separate modifier deck. All monsters share M, placed by the monster stats. Shuffle each deck separately. Each original 20-card deck has six +0, five +1, five −1, one +2, one −2, one ×2 and one null. Start without Bless or Curse. Keep permanent perk changes in later games.
+
+### Roadside Ambush
+
+Use Scenario Book pages **2–3**. The key calls only for Vermling Raiders. Kill all enemies. There are four entrances on the left page, three along the left edge and one a column farther in. Get the Vermling Raider standees, white and gold stands, initiative token and square stat card in a **six-section** sleeve. Leave the monster ability cards in the bag. Both ranks act at **50**, each choosing a focus, moving up to **1** closer if possible, then making **Attack 2** against that focus if adjacent. Draw from M for each attack.
+
+The setup illustration on guide pages 4–5 gives these placements.
+
+| Raider position | 2 characters | 3 characters | 4 characters |
+|---|---|---|---|
+| Only left-page Raider | Normal | Normal | Normal |
+| Right page, far upper right | Normal | Normal | Elite |
+| Right page, by the setup tip | Vacant | Normal | Elite |
+| Low row on right page, leftmost | Elite | Elite | Elite |
+| Low row, middle | Normal | Normal | Normal |
+| Low row, far right | Vacant | Normal | Elite |
+| **Totals, normal / elite** | **3 / 1** | **5 / 1** | **2 / 4** |
+
+**First move.** The left-page Raider starts three hexes from each left-edge entrance and two from the forward entrance, with a clear step between. If it acts before the characters move, it cannot attack those on the edge yet. A character at the forward entrance is its closer focus, within reach of Move 1 then Attack 2.
+
+**Reading at the table.** If the Raiders act first, go to Monster Turns on guide page 10, then back to Character Turns on page 7 when a character acts. From the reminder on page 9 through the character rules on page 10, look up Target, Suffer Damage, conditions, Heal, Self, grants and destroying obstacles as needed. Finish all turns in order before End of Round on page 12.
+
+### What changes in each scenario
+
+Each stage adds to the earlier rules. In the first fight use **six A cards** and short rests. The blue boxes explain the card effects. Ignore the small center-left action icons. There is no damage cancellation by losing cards, loot, monster coin drop or experience (XP) in Roadside Ambush.
+
+- **2 · A Hole in the Wall.** Bring four A and two B cards. Add basic and lost actions, area attacks, Push, Pull, Disarm, damage cancellation, doors, loot and traps. Place one money token, treasure tile or trap tile per matching symbol. Every trap here is a damage trap. Put a 3-damage token on each. Leave the bottom room's Raiders off the map until revealed. Shuffle the four Basic Vermling Raider ability cards face down beside their stat card.
+- **3.** Normally use eight cards, including your first two level 1 cards. The guide does not cover a level-up during repeated failed attempts changing this hand. Place money, treasure and traps as in 2, again with 3 damage. Retrieve standees, stat cards and initiative tokens for Zealots and Giant Vipers. Ten Vipers require a ten-section sleeve. Shuffle each set's own four-card Basic deck beside its stats. Only the two starting Zealots go on the map. Reveal only the Zealot card at the start of round one. There are three rooms. Open the matching numbered door to read each delayed section. The supplemental page carries the conclusion and rewards. Introduce XP, active bonuses, Shield, Jump, Poison, Wound, Curse, Bless and long rests. Punch the circular tokens out of the strip in your large character box and store them in your zip bag.
+- **4.** Bring your full hand of level 1 cards. Align the supplemental map extension below the spread. Place money, treasure and 3-damage traps. Put all indicated Zealots and Stone Golems in this single room. Use full eight-card monster ability decks from now on. Retire all four-card Basic decks, including the Raiders' and Vipers'. Follow each of the two section triggers separately. Set up spawns as directed. **You must destroy the yellow-bordered objectives to win Scenario 4.** Read the scenario for exact criteria and objective HP.
+- **5.** Pick a full hand from your enlarged pool. Use both scenario books and prepare the listed monsters. The key distinguishes damage traps (3 damage) from traps marked with the listed condition tokens **instead** of damage. Get the universal Boss deck, Blood Tumor standee and boss stat card in a normal six-section sleeve. Wait until the final room to place the boss. Opening its door triggers the first section break with additional boss rules.
+
+**Every start from Scenario 4, including retries.** Place Fire, Ice, Air, Earth, Light and Dark on **Inert** on the element board. Shuffle battle goals and secretly deal two random goals to each character. Each keeps one and discards the other. The guide discourages discussing them during play.
 
 ## Turn Structure
 
-Every round follows the same order: **1) Card Selection, 2) Ordering of Initiative, 3) Character and Monster Turns, 4) End of Round.**
+### 1. Select cards
 
-### 1. Card Selection
-Each player privately and simultaneously selects two ability cards from their hand to play face down. Players may make general statements and discuss strategy, but may not show cards or give specific information about any numerical value or card title. One of the two cards is chosen as the **initiative card** (placed beneath the other, so it shows on top when revealed); its center initiative value sets the character's place in the order — lower goes first.
+Choose **two** cards per character privately and simultaneously. You may discuss plans in general terms. Keep cards, exact numbers and titles private. Place both face down with your chosen initiative card **underneath**. When everyone has committed, flip the pair so the chosen card is on top with its central number visible. The revealed pair and initiative stay fixed even if another figure takes out your intended target. Choose which halves to play on your turn.
 
-Instead of selecting two cards, a character may declare a **long rest** (available from Scenario 3 on; see Special Rules), which is their entire turn at initiative 99.
+From Scenario 3 you may declare a **long rest** instead during selection. Without two cards in hand or an available long rest, you exhaust at the start of the round. See *Resting and exhaustion* below.
 
-After all characters have revealed their cards, flip the top card of the ability deck of each monster set currently on the map (one card per set — e.g., all Vermling Raiders share one card). The card sets that monster set's initiative and its abilities for the round. If no monsters of a set are on the map at the start of a round, do not flip a card for them. (In Scenario 1, the monsters have no ability deck and act on initiative 50 by special rule.)
+From Scenario 2, after all characters reveal, flip **one** ability card for each monster set currently on the map. All its ranks share that initiative and those abilities. Skip absent sets, even if this leaves only character turns.
 
-### 2. Ordering of Initiative
-Reveal and compare all initiative values, then arrange the initiative order tokens from lowest to highest. Ties between a character and a monster go to the character. Ties between two characters are broken by the initiative value of their second card.
+### 2. Order initiative
 
-### 3. Character and Monster Turns
-Each figure takes its turn in initiative order.
+Line up tokens from low to high. Characters go before tied monsters. Tied characters compare their other cards, lower first. The guide gives no further tiebreak for a double tie, two long rests or two tied monster sets.
 
-**Character turn:** Perform the top action of one of your two cards and the bottom action of the other, in either order (never two top actions or two bottom actions; which card was your initiative card no longer matters). An action — the entire half of a card — must be performed in the order written. Actions are composed of abilities separated by dotted ability lines; any ability, or the entire action, may be skipped. After an action is performed, that card goes to your discard pile (left side of your mat), or to your lost pile (right side) if the action shows the lost icon in its lower right corner. **Basic actions:** instead of the printed abilities, any card can be used as an "Attack 2" top action or a "Move 2" bottom action; the card is then always discarded regardless of what is printed on it, and basic actions never trigger the action's printed experience. Using items is free and in addition to the two actions. At the end of their turn, a character automatically loots their own hex. Elements infused by the turn's actions are placed on the board at the end of the turn.
+In the illustrated opening, Red Guard leads with Shocking Advance (14), Demolitionist with Knock Out the Support (20), Raiders act at 50, then Hatchet with Double Throw (64). Leading with One-Two Punch (66) instead puts the Demolitionist last. The suggested pairs and leads are optional.
 
-**Monster turn:** All monsters of one set act on their card's initiative. Elites act first in standee-number order, then normals in standee-number order; each monster carries out its entire turn before the next acts. Monster ability cards give value modifications to the base stats on the stat card (e.g., "Attack +1" with base attack 2 means Attack 3). A monster performs only the abilities written on its card — if the card doesn't say "Move", it doesn't move. On its turn a monster first finds its **focus**, then moves, then attacks (see Special Rules for focus and movement details).
+### 3. Take turns
 
-### 4. End of Round
-- Any attack modifier deck that revealed a card with a shuffle icon (the ×2 or null card) is shuffled back together.
-- Any monster ability deck whose played card shows a shuffle icon has its played cards shuffled back into the deck.
-- Characters with at least two cards in their discard pile may perform a **short rest** (see Special Rules).
-- All elemental infusions wane, moving one column left on the element board (Strong → Waning, Waning → Inert).
-- Round-duration active bonuses end; those cards go to the discard or lost pile (per their lost icon).
+**Characters.** Use the top of one selected card and the bottom of the other, either card and either action first regardless of initiative choice. You cannot use two tops, two bottoms or both halves of one card. Each half is one action. Dotted lines separate abilities. Resolve the abilities in printed order, finishing the action before starting the other. You may skip any ability or the whole action.
 
-The scenario always concludes at the end of the round in which the goal was completed (success) or all characters became exhausted (failure) — so after meeting the goal you may still finish the round and pick up last-minute loot.
+- Discard each ordinary card to the left of your mat immediately after its action. Skipping a whole action discards that card for no effect.
+- From Scenario 2, performing a printed action with the loss symbol (red X over a card) at lower right sends that card directly to the **lost** pile on your right. Active bonuses stay out until they end.
+- From Scenario 2, any card's small left icons let you replace the **whole** top with melee **Attack 2** or the **whole** bottom with **Move 2**. This basic action always discards the card, even over a loss symbol. It carries none of the printed action's range, other abilities, XP or infusion.
+- Items are free additions when their text permits. At the end of your turn, automatically loot your hex from Scenario 2 and resolve any pending elemental infusions from Scenario 4.
+
+**Monsters.** On a set's initiative finish each monster's entire turn before starting the next. Do all elites in ascending standee order, then all normals in ascending order. Each chooses focus at the start of its own turn, using current positions and survivors. After Scenario 1 perform only the abilities printed on the set's card, in order. Apply changes to base stats. For example, Attack +1 on base 2 means Attack 3. A card without Move gives no movement.
+
+### 4. End the round
+
+When all figures have acted, resolve round-end effects.
+
+- For each modifier deck that revealed a shuffle symbol, shuffle its discard pile back in, even if the triggering card was passed over under Advantage or Disadvantage. Continue drawing normally until round end.
+- Separately, for each monster ability card with a shuffle symbol, shuffle that set's played ability cards back into its deck.
+- End round bonuses, move Strong elements to Waning and Waning elements to Inert, and take any eligible short rests.
+
+Begin the next round unless the goal was met or everyone exhausted. **Finish the round** when either happens, including remaining turns to fight or loot. See *Scoring / Victory Conditions* for the boss exception and cleanup.
 
 ## Actions
 
-### Move
-"Move X" lets a figure move up to X hexes (it need not use all movement). Figures can move through allies (characters through characters, monsters through monsters) but cannot end on an occupied hex, and cannot move through enemies, obstacles, or walls. **Difficult terrain** (purple border) costs 2 movement points per hex to enter (also counted when determining monster focus; forced movement from Push/Pull ignores it). Moving onto a trap hex springs the trap. **Jump:** movement with jump is unaffected by all terrain and enemy figures — it may pass through obstacles and enemies, does not spring traps it passes over, and pays no difficult-terrain penalty — but cannot pass through walls and must end in a viable hex (no figures or obstacles); ending a jump on a trap still springs it.
+### Movement, sight and targets
 
-### Attack
-"Attack X" causes one targeted enemy within range to suffer a base X damage. Figures cannot attack their allies unless otherwise specified.
-- **Ranged:** "Range X" written under the attack — target one enemy within X hexes. Range cannot be counted through a wall. A ranged attack against an adjacent enemy gains Disadvantage.
-- **Melee:** no "Range" listed — targets adjacent enemies only, unless otherwise specified.
-- **Target X:** the attacker can target X different enemies within the attack's range; the same enemy cannot be targeted twice by one ability. A separate attack modifier card is flipped for each separate attack.
-- **Area effects:** the targeted hexes are shown by a depiction — a grey hex is the attacker's own hex (an area attack that includes a grey hex is always melee), red hexes are where enemies may be affected. If an area attack specifies a range and has no grey hex, only one of the red hexes must be within range (even an empty one). Any rotation or mirroring of the depiction is valid. A separate modifier card is drawn per enemy, line-of-sight is required to each target, and a ranged area attack on an adjacent enemy still has Disadvantage.
+**Move X** (winged boot) allows up to X hexes. Stop early if you wish. Pass through allies but end each Move on a hex free of other figures. Enemies, obstacles inside green outlines and thick dark wall lines block ordinary movement. From Scenario 3, purple-bordered difficult terrain costs **two movement points together** to enter. Count that cost for monster focus too.
 
-**Damage resolution order:** the attack value is modified first by any bonuses, then by the attack modifier card; then the target's Shield reduces it; the target then suffers the remaining damage (or a character may negate it — see Special Rules). Even if an attack does no damage, its conditions are still applied.
+**Jump** (arcing arrow over a hex) ignores terrain costs and lets you cross allies, enemies, obstacles, objectives and traps. Walls still block you. Each Jump must end on a viable hex free of figures and obstacles. A single movement point suffices to enter difficult terrain or a trap when landing. Jump triggers a trap only on landing. The guide allows crossing intact objectives with Jump but leaves landing on one unclear.
 
-Monsters killed: when damage tokens on a monster's stat-envelope section equal or exceed its maximum hit points, it dies and is removed; a money token is placed in the hex where it died.
+**Line of sight** applies whenever you target another figure. A straight line from any part of your hex to any part of theirs, even edge to edge, must avoid touching any wall. Grazing a wall fails. Figures and obstacles do not block sight. Count range in hexes without counting through walls.
 
-### Attack Modifier Cards
-Every attack flips one card from the attacker's deck per target:
-- A numerical value is added to or subtracted from the attack value.
-- A **×2** card doubles the attack value.
-- A **null** card makes the attack do no damage.
-- ×2 and null bear a shuffle icon: if either is revealed, that whole deck is shuffled at the end of the round.
+**Grants.** The Voidwarden must see the ally or enemy targeted by her grant and respect its range. That figure acts during her turn, using its own position, sight, movement limits, conditions and attack modifier deck unless specified otherwise. Only the recipient needs sight to its attack target. The grant gives no extra turn, so it causes no start-of-turn Wound damage, condition expiry or automatic end-of-turn loot for the recipient.
 
-Each character has their own deck; all monsters share the "M" deck. Every starting deck is the same 20 cards: six +0, five −1, five +1, one −2, one +2, one ×2, one null. Bless cards function exactly like a ×2 card and Curse cards exactly like a null card; each is removed from the deck when drawn.
+Check restrictions on **who performs the ability**. A Disarmed Voidwarden may grant an attack, but a Disarmed recipient cannot make it. An ally who declared a long rest may attack on a grant before their turn and still rest at 99. The guide leaves some off-turn cases open, including who chooses a target if the grant is silent, how a monster focuses on a grant, and exactly when new monsters act if the recipient opens a door.
 
-### Advantage and Disadvantage
-- **Advantage:** draw two modifier cards, apply the better.
-- **Disadvantage:** draw two, apply the worse.
-- An attack can't have multiple instances of either; Advantage and Disadvantage cancel each other out.
-- Ranged attacks on adjacent targets gain Disadvantage.
-- Ambiguity (e.g., "+1 wound" vs "+2"): with character Advantage, choose whichever card you want; with ambiguous character Disadvantage, apply the first card drawn. Use your own judgment about what is ambiguous.
+### Attacking
 
-### Conditions
-Conditions can be applied by their own ability or by an attack (even a 0-damage one). Character condition tokens go on the lower left of the character mat; monster tokens go on the stat envelope section matching the standee number.
+**Attack X** (striking weapon) targets one enemy in sight and within reach for base X damage. Attacking allies requires explicit permission. With no Range the attack is melee and normally requires adjacency. **Range X** (bow) reaches up to X hexes. An adjacent ranged target gives that attack Disadvantage.
 
-- **Immobilize:** cannot perform Move abilities.
-- **Stun:** cannot perform any abilities, including moving and attacking.
-- **Muddle:** all the figure's attacks gain Disadvantage.
-- **Disarm:** cannot perform Attack abilities.
-- **Strengthen** (positive): all the figure's attacks gain Advantage.
+- **Target X** (bullseye) allows up to X different eligible enemies. One ability cannot hit the same enemy twice. Separate attack abilities can hit the same surviving target or different ones.
+- **Area patterns** can rotate or reflect. A grey hex makes the pattern melee. Anchor it on the attacker. In the illustrated triangle both red hexes must touch the attacker **and each other**. Red hexes mark enemy targets. Check sight to each enemy. For a ranged pattern without grey, just one red hex must be in range, even an empty one. Other targets can lie farther out. Check adjacent ranged Disadvantage separately for each.
+- Both pictured B-card tops on page 15 attack **all visible enemies in the chosen area**. You may skip the ability but cannot pick just some of those enemies. **Close Cuts** uses melee Attack 3 on both adjoining red hexes next to the attacker. **The Big One** uses ranged Attack 3 on a seven-hex cluster with at least one hex within Range 2. Lose The Big One after that printed top.
 
-Immobilize, Stun, Muddle, Disarm, and Strengthen stay on the target until the **end of the target's next full turn** — which may be later this round, or next round if the target already took its turn this round.
+### Resolve each attack separately
 
-- **Poison:** all attacks targeting the figure gain a +1 Attack bonus (applied before the modifier card). Removed only when the figure is affected by a heal — and the poison prevents that heal from increasing the figure's hit points.
-- **Wound:** the figure suffers 1 damage at the start of each of its turns. Removed only when the figure is healed; the heal still increases hit points normally (unless the figure was also poisoned, in which case both conditions are removed and the heal does nothing else).
-- A figure cannot have multiple instances of Poison or of Wound.
-- **Curse:** shuffle one Curse card into the figure's attack modifier deck (monster and character Curse cards are marked differently and are not interchangeable). Maximum 10 Curse cards in any one deck. Removed when drawn.
-- **Bless** (positive): shuffle one Bless card into the figure's deck (10 Bless cards; any deck). Removed when drawn.
-- All Bless and Curse cards are removed from all decks at the end of every scenario, and all condition tokens are removed when characters refresh at scenario end.
+1. Start with the attack value and apply bonuses, including +1 against a poisoned target. Then draw from the attacker's modifier deck **separately for every attack and target**. An ordinary attack draws one. Add or subtract a number, double the modified base for ×2, or deal zero with null. The ordinary purple ×2 and gold slashed circle (null) stay in the deck. Their circular arrows trigger the round-end shuffle.
+2. With **Advantage** draw two and use the better. With **Disadvantage** draw two and use the worse. Multiple instances of either count once. Having both cancels them all, leaving one normal draw. You judge whether a comparison like +1 with Wound versus +2 is ambiguous. In that case a character with Advantage chooses either card. With Disadvantage the character must use the first one drawn.
+3. Apply **Shield X** after bonuses and the draw. Subtract X from attack damage, minimum zero. Shields stack in any order. An Attack 2 doubled against Shield 1 therefore deals 3. Apply attack conditions even if the attack deals zero, including after damage cancellation.
+4. Lower a character's red HP dial, or put damage tokens on the monster's stat sleeve section matching its standee number. A monster dies as soon as damage reaches or exceeds its maximum HP. Remove the standee, return all tokens in that numbered section to the tray and, **from Scenario 2**, place one money token in its hex even if it already has money. This also applies to deaths from traps and other causes.
 
-### Heal
-"Heal X" heals X damage on one ally within the specified range, or on the ability's user ("Self" abilities can only target the user). Characters rotate the red side of their hit point dial up; a figure can never exceed its maximum hit point value. Healing a poisoned figure removes Poison instead of restoring hit points; healing a wounded figure removes Wound and still restores hit points (with both, both are removed and nothing else happens).
+An effect that simply makes figures **suffer damage** without attacking needs no line of sight or modifier draw. Apply the stated amount unchanged. Shield only reduces attack damage, so it cannot reduce this, a trap or Wound.
 
-### Suffer Damage
-Some abilities make figures suffer damage without an attack. This damage is not modified by cards and is not affected by line-of-sight.
+### Conditions and healing
 
-### Push and Pull
-Effects attached to attacks or standalone, each with a number. **Push X** forces the target up to X hexes, each hex spatially farther from the pushing figure; **Pull X** forces it up to X hexes, each hex spatially closer. Targets can be pushed/pulled through allies but not through enemies, obstacles, or walls; forced movement ignores difficult terrain, and moving into a trap springs it. A character performing push/pull chooses distance and direction; when a monster pushes or pulls, players choose the direction but the target must be moved as far as possible. If no viable hexes exist, the effect ends.
+Apply conditions immediately, either on their own or with attacks. For monsters put tokens in the numbered section used for damage. For characters, the text on page 9 says lower left on the mat, while the mats pictured on pages 5 and 16 label **Conditions** at lower right. The guide gives no priority between the two locations.
 
-### Loot
-At the end of its turn, a character automatically loots its own hex. A "Loot X" ability loots the figure's hex and all hexes within Range X. Money tokens and treasure tiles can only be collected during the scenario — anything left on the map at scenario end is not collected. Treasure tiles: note the number and immediately gain the reward listed under that number in the Treasure Index (inside back cover of the Rules Glossary); each treasure tile can only ever be looted once. If a monster loots a money token or treasure tile, return it to the tray for no effect (a monster-looted treasure can only be obtained by restarting the scenario).
+| Condition | Effect through the end of the target's next full turn |
+|---|---|
+| Immobilize (red boot) | Cannot perform Move abilities, including granted Moves. Other figures may still Push or Pull you. |
+| Stun (dark blue starburst) | Cannot perform any abilities, including those granted by another figure. |
+| Muddle (brown question mark) | All attacks have Disadvantage. |
+| Strengthen (blue arm) | All attacks have Advantage. |
+| Disarm (grey hand, from Scenario 2) | Cannot perform Attack abilities. Other abilities remain available. |
 
-### Experience
-Some actions show an experience value; performing the action grants that XP, tracked on the right side of the character's dial. A lone XP icon in an action still requires performing some part of the accompanying abilities (e.g., an attack needs a target). If the XP is conditional on written text, that text must be satisfied. Basic actions never grant the printed XP. Characters do **not** gain experience for killing monsters.
+Time each condition separately. If applied before the target acts, remove these tokens at the end of its upcoming turn this round. If applied during or after its turn, the effects last through the end of its next turn. For instance, gaining Strengthen partway through your turn affects attacks from then on, including later grants and your next full turn.
 
-### Active Bonuses
-Some actions grant bonuses lasting until the end of the round, the end of the scenario, or a set number of uses; the card sits in the active area above the character mat while active. **Persistent bonuses** with use slots: place a character token on the first slot and advance it every time the effect triggers — this is mandatory even when no benefit is gained; moving off a slot with an XP icon grants that XP; moving off the last slot ends the bonus and the card goes to the lost or discard pile per its lost icon. **Round bonuses** end at the end of the round. A card with an active bonus may be moved to the appropriate pile early, immediately ending its effects.
+**Heal X** (drop) targets yourself or one ally within the stated range and sight. **Self** restricts an ability to its user. Restore up to X HP, turning the red dial up for a character. Maximum HP is a cap on recovery. Even a full-health ally can be healed to clear a condition.
 
-### Shield
-"Shield X" (an active bonus) reduces damage the figure suffers **from an attack** by X, to a minimum of 0, applied after attack bonuses and the modifier card. Multiple shields stack in any order. Shield does not reduce non-attack damage such as traps.
+The following effects enter play in Scenario 3.
 
-### Granting Actions
-The Voidwarden can grant actions to other figures — allies or enemies. The granted action follows all normal attack/move rules, happens on the Voidwarden's turn (the figure does not take another turn), and a granted attack uses the acting figure's own attack modifier deck unless otherwise specified.
+- **Poison** (skull) adds 1 to every attack against the figure before the modifier. A heal clears Poison and restores no HP.
+- **Wound** (orange heart) causes 1 damage at the start of every turn of that figure, before the healing from a long rest. A heal clears Wound and restores HP normally. With both conditions, one heal removes both and restores no HP. Neither condition stacks with itself.
+- **Bless** and **Curse** can affect characters or monsters. Shuffle one corresponding card into the character's deck or the shared M deck. Use star-marked Curses for characters and M-marked ones for monsters. The limit is ten Curses per deck and **ten Bless cards total** across all decks.
+- A **Bless** is a purple double flanked by gold marks. A **Curse** is a gold null flanked by purple lightning. Bless doubles and Curse nullifies damage when applied. Remove either on draw, even when the other drawn modifier is used. These special cards lack the shuffle icon. Remove all remaining Bless and Curse cards from all decks at the end of any attempt.
 
-### Destroying Obstacles
-The Demolitionist has abilities that destroy an obstacle within a range. Place destruction tiles on every hex of the destroyed obstacle (some obstacles span several hexes), even hexes out of range; those hexes are then normal, traversable hexes.
+### Obstacles, forced movement and loot
+
+The Demolitionist can destroy a green-bordered obstacle in the specified range. If even one hex qualifies, place destruction tiles on every hex inside that outline, including the parts beyond range. They are now normal traversable hexes.
+
+From Scenario 2, **Push X** (straight arrow right) and **Pull X** (straight arrow left) can accompany attacks or stand alone. Every step must increase distance from the source for Push or decrease it for Pull. No sideways steps at equal distance. Move through the target's allies, never its enemies, walls or obstacles. Finish clear of other figures. Ignore difficult terrain's extra cost and spring traps on entry. Stop when no legal step remains. A character causing the effect chooses direction and distance up to X. For a monster, players choose direction and must move the target as far as possible up to X.
+
+**Loot** (arrow rising from a coin) starts in Scenario 2. Characters automatically collect all money and treasure on their own hex at the end of each of their turns, including a long rest. Merely crossing a hex or ending a granted Move there gives no automatic pickup. A **Loot X** ability collects everything on the acting figure's hex and within Range X when performed. Loot 1 includes all adjacent hexes. A character can then move and still collect on the final hex at turn end.
+
+- Keep collected money on that character's mat for recording. Remove a collected treasure tile and immediately give the looter the matching reward from the Treasure Index inside the back cover of the Rules Glossary. For chest 14 look up entry 14. Its contents are outside the guide.
+- Monsters collect only via Loot abilities. Return what they take to the tray with no benefit. To obtain treasure they took, the party must restart the scenario. Completed scenarios cannot be replayed.
+- Money and treasure left on the map after the round that ends the scenario yield nothing.
+
+### Experience and active bonuses
+
+From Scenario 3, record action XP on the blue, right side of the dial. A standalone XP symbol (numbered starburst) awards its value once when you actually perform at least part of the printed action. An attack needs a legal target. A null still counts as performing it. Meet any written condition for conditional XP. Kills have no automatic XP value.
+
+Place active cards above the mat when played. Effects start immediately and only cover events from that point on. Look under the red arrow on the action. A **circular arrow** marks a **round bonus**, which expires at round end. An **infinity sign** marks a **persistent bonus**, which lasts to scenario end or until uses run out.
+
+- For limited uses, punch out the circular character tokens from the strip in your large character box in Scenario 3. Keep them in your zip bag. Put one on the first slot. Advance one place per trigger, left to right then top to bottom, even without a benefit. A bonus per attack uses one slot per target attacked, even within one ability.
+- Gain XP when **leaving** a marked slot, including the last. On the illustrated four-circle card (page 21), the second and fourth triggers each give 1 XP. The fourth takes the token off the final slot and the card goes to lost.
+- On expiry or voluntary removal at **any time**, the effects end immediately. Check only the half that supplied the bonus. Lose the card if that action bears a loss icon, otherwise discard it. Ignore a loss icon on the unused half. An active card is neither a hand card nor a discard until moved. Ending a bonus without a loss icon can supply a needed discard before resting, negating damage or checking a goal.
 
 ### Elements
-From Scenario 4 on, some actions **infuse** an element (Fire, Ice, Air, Earth, Light, Dark): performing any part of the action moves that element's token to the "Strong" column at the end of that turn. At the end of every round all infusions wane one column left (Strong → Waning → Inert). Abilities showing a crossed-out element icon may **consume** that element if its token is in Strong or Waning: move it to Inert and gain the described augmentation. An element cannot be infused and used on the same turn. If an ability has multiple augments, the character chooses which to use. Monsters always consume elements when they can, and every activated monster of the set gains the benefit, not just the first. The multicolored wild icon stands for any one element; players choose which element a monster's wild icon infuses or consumes.
+
+Use one token for each element. **Fire** is a red flame, **Ice** a blue snowflake, **Air** grey swirls, **Earth** a green leaf, **Light** a yellow sunburst and **Dark** a crescent. The multicolored circle is wild.
+
+From Scenario 4, a standalone element on a printed action **must** be infused if the figure performs any part of that action. Move its token to Strong **at the end of that turn**. A later figure can use it this round. At each round end, Strong becomes Waning and Waning becomes Inert.
+
+A crossed-out symbol offers an augment. Consume an existing Strong or Waning token by moving it to Inert and applying the stated effect. Characters choose which separate augments to use. A new infusion is unavailable during the turn that creates it. An **existing** supply stays available until spent, even if an earlier action this turn scheduled a fresh infusion. You can spend the old supply before or after the action that generates the new one. The token goes to Inert when spent and becomes Strong at turn end.
+
+Monsters must consume if they can. One expenditure benefits every activated monster of that set. For a monster's wild symbol, players choose one of the six elements. A plain wild infuses it at turn end. A crossed wild consumes one available element if possible.
+
+**Red Guard level 1 examples** (page 26). These cards have different effects from the A versions.
+
+| Card | Top | Bottom |
+|---|---|---|
+| Flaming Sickle (63) | Attack 3, Range 2, Pull 1, infuse Fire | Loot 1, infuse Fire |
+| Twirling Stabs (38) | Attack 2 against all adjacent enemies, 1 XP total | Melee Attack 2 against one enemy. Spend Fire to add Wound and gain 1 XP. |
+
+Flaming Sickle can pull a surviving enemy two hexes away into an open adjacent hex, putting it in reach of Twirling Stabs' bottom. If you decline the Pull, it stays out of melee reach. Starting from Inert, Fire becomes Strong after the turn and Waning at round end. If still available next turn, spend it to augment Twirling Stabs. The extra XP comes from spending Fire on a legal attack. An objective can be attacked and ignores Wound, so you still gain that XP.
 
 ## Scoring / Victory Conditions
 
-**Winning:** The scenario's goal is printed in the Scenario Book (kill all enemies, kill the boss, destroy objectives, etc.). The scenario is complete at the end of the round in which the goal is achieved, provided at least one character is not exhausted. Then read the conclusion text and rewards.
+### Resolve the last round
 
-**Losing:** If all characters become exhausted, the scenario is lost. Set it up again from the beginning and replay it: all money tokens and experience earned before failing carry over to the next attempt, and rewards from looted treasure tiles are kept (treasure tiles can only be looted once) — everything else resets. If a scenario is giving you significant trouble, you may set all monster stat cards to level "0" at the start of a scenario to make it easier.
+The printed scenario goal determines success. Check the Scenario Book for the full goals of Scenarios 2–4. Clearing one room may leave others to explore. If all characters exhaust, the attempt fails. Resolve the result at round end. The guide gives a specific survival test for Scenario 5 and leaves simultaneous conflicting results elsewhere unspecified.
 
-**After a successful scenario:**
-- Mark the scenario complete on the city map board and add any "New Location" stickers from the rewards. Completed scenarios cannot be replayed. Some rewards close scenarios — marked off and no longer playable; you will not play every scenario in one campaign.
-- Characters fully refresh: recover all ability cards and items, remove all condition tokens, remove all Bless and Curse cards from every modifier deck, and return hit point dials to maximum.
-- Convert money tokens to gold (2 gold per token in the first five scenarios; the conversion rate rises with scenario level) and record total gold on the character sheet. Characters can never share or trade gold or money tokens.
-- Record experience: XP earned during the scenario plus a scenario-completion bonus (6 XP at scenario level 1; rises with scenario level).
-- From Scenario 4 on, record one check mark if you achieved your battle goal (nothing if the scenario was lost); the goal card is discarded either way. A character can have at most 18 check marks; every three check marks unlocks a perk.
-- Some rewards are individual (e.g., a single item): the players decide which one character receives it.
-- After Scenario 3 onward, encounter a **city event** after each successful scenario: draw the top event card, read the front, collectively choose one of the two options (some options have requirements), then — only after choosing — flip it and apply all effects of outcome A or B, if possible. The card is then retired to "Encountered Events" and never used again.
+**Scenario 5.** Kill the Blood Tumor. Finish the round, including any remaining enemy turns. Win with at least one character still unexhausted, regardless of surviving monsters. If the final character exhausts that round, the party loses. A survivor who just played the last two cards is still in the fight. There is no next round for the hand check.
 
-**Leveling up:** After any scenario, a character whose total XP meets the threshold printed below the levels on their character sheet reaches the next level (level 2 requires 45 XP). They then: (1) add one new ability card of a level equal to or lower than their new level to their card pool (at level 2, choose one of the two level "2" cards; at level 3, choose from the level "3" cards or the level "2" card not previously taken); (2) gain one perk; (3) increase their maximum hit points to the white number below their new level on the character mat. Leveling never resets total XP, and a character can never lose experience. At level 5 the character opens their sealed pack of higher-level ability cards.
+**After every attempt**, check any end-of-scenario goals against the final state before recovering cards. Note the money and dial XP earned. Everyone refreshes, including exhausted characters. Recover all ability cards, even lost ones, return to maximum HP, clear conditions, refresh every item and strip remaining Bless and Curse cards from every modifier deck. Keep permanent upgrades.
 
-**Perks:** Gained from leveling up, from every three battle-goal check marks, and from certain scenario rewards. Each perk: check one box on the list on the right side of the character sheet and permanently apply that change to your attack modifier deck — removing bad cards and/or adding character-specific cards from the separate modifier deck in the character box.
+**Failure.** Set up the same scenario again from the beginning. Carry forward earned money tokens and XP and keep treasure rewards. Each collected treasure pays only once. Reset everything else in the scenario, including enemies, doors and traps. No victory rewards, completion XP, battle checks, city event or new unlocks. In Roadside Ambush there was no money, treasure or XP to keep. If struggling, check for missed rules first. If still struggling, at the **start** of an attempt you can rotate **all** monster stat cards to level 0. The guide does not specify whether that tutorial adjustment also changes trap damage or completion XP.
 
-**Scenario level:** The recommended ("Normal") scenario level is the average character level divided by two, rounded up. Easy = recommended −1; Hard = +1; Very Hard = +2. Monster level always equals the scenario level (rotate the stat cards accordingly). Trap damage, gold per money token, and the scenario-completion XP bonus all increase with scenario level (at level 1 they are 3 damage, 2 gold, and 6 XP).
+### After a win
+
+Read the conclusion, then rewards. Mark the white box on the completed location and add any new location stickers or update your separate tracker. Completed scenarios cannot be replayed. A reward can also **close** an unplayed scenario. Mark it off and remove it from future choices. You won't visit every location in one campaign.
+
+Everyone who took part, even if exhausted, records personal earnings and receives applicable party rewards.
+
+- **Gold from Scenario 2.** Each character adds the value of their own money tokens to their gold notes and returns the tokens to the tray. Use 2 gold each at the tutorial level. Include tokens carried over from failed attempts. The guide gives no rate for carried tokens when changing between levels with different rates. Update the running balance with purchases, sales and earnings. Characters may never share or trade money tokens or gold.
+- **XP from Scenario 3.** Add dial XP to the character sheet's XP notes plus the completion bonus (6 at level 1) and any separate XP reward. Keep the cumulative total. A failed attempt grants its earned action XP only, with no completion bonus.
+- **Battle goals from Scenario 4.** Each character meeting their chosen goal on a win gets one check below the perks at bottom right on their sheet. A failed goal or failed scenario earns none. Discard the goal either way and choose afresh on the next setup. Every third check gives a perk, up to 18 checks and six perks this way. *Streamliner* requires at least five cards in hand and discard combined at scenario end. Active and lost cards don't count.
+
+### Tutorial rewards and hands
+
+1. **After Roadside Ambush**, mark 1 complete and add **2, A Hole in the Wall**, also at B1. This is your last chance to switch characters. Get the chosen character's materials and a sheet from the large box. Name the character and mark level 1. Replace the two A cards matching the names of the two B cards from the box. Retire those As permanently. You now have four A and two B.
+2. **After Scenario 2**, mark it complete and place the Scenario 3 sticker. Each character receives **25 gold once**, in addition to the 2 per token. The shop opens. Add the first two level 1 cards listed below to the six available cards. Use all eight in Scenario 3.
+3. **After Scenario 3**, mark it complete and place the Scenario 4 sticker. Each character gains one perk. Resolve the first city event. Permanently retire all A and B cards. Add the remaining level 1 cards to the two already held. Keep this full level 1 set for the campaign. Bring all of it to Scenario 4.
+4. **After Scenario 4**, update the map and record 2 gold per token, action XP plus 6 and any earned battle check. Then look up the reward item by index number in the item deck. The group chooses **one** character to receive it. Resolve a city event. **Every** character adds their three X cards from the large box to their pool permanently.
+5. **After Scenario 5**, update the map and record earned checks, 2 gold per token, action XP, 6 completion XP at the usual level and the separate XP award in the scenario rewards. The guide omits that award's amount. Resolve the city event before leveling up.
+
+| Character | First two level 1 cards, added after Scenario 2 |
+|---|---|
+| Demolitionist | Windup and Crushing Weight |
+| Hatchet | The Favorite and Retrieval |
+| Red Guard | Swift Strength and Healing Sands |
+| Voidwarden | Signs of the Void and Close to the Abyss |
+
+The **hand limit** is the number at the top right of your mat, shown in red as 10 on the illustrated Red Guard mat. From Scenario 4 bring exactly that many cards. From Scenario 5 you may inspect the upcoming scenario information before choosing from the pool each time, respecting unopened sections. Initially leave three behind, even all three X cards if you like. Each level-up adds another option to the pool without enlarging the hand. Even a newly gained card may be left out. A card left behind is unavailable during that scenario. It stays in the pool for the next setup.
+
+### Perks and city events
+
+For each **perk**, choose one effect on the right side of your sheet. Check one box and immediately make the indicated permanent changes to your attack modifier deck. Remove cards as instructed. Add new ones from the character-specific small **Halt** pack.
+
+The **Demolitionist** sheet on page 13 shows these choices. Apply the whole listed change for each box you check. The deck size can change.
+
+| Boxes on the line | Effect of one check | Deck size if first perk |
+|---|---|---|
+| One | Remove four +0 cards | 16 |
+| Two | Remove two −1 cards | 18 |
+| One | Remove one −2 card | 19 |
+| Two | Replace one +0 with one +2 Muddle | 20 |
+| One | Add one plain +2, keeping the original +2 | 21 |
+| Two per line | Add one +1 with a curved arrow and Poison, Earth or Fire, each on a separate line | 21 |
+| Two | Add one +0 that deals 1 damage to all adjacent enemies | 21 |
+
+The guide does not explain the curved arrow on these modifiers.
+
+**City events** are mandatory once per success from Scenario 3 onward. Before the first one, shuffle the event deck. Draw the top card and read the front. Collectively choose one eligible option. The guide gives no tiebreak for a split group. If it requires a character to be present, that character must be there when resolving the event. Only after choosing, flip and read the corresponding outcome. Apply all possible effects. File the card permanently under Encountered Events, even for no effect. Return the remaining deck to New Events.
+
+<details>
+<summary>Illustrated city event outcome (guide page 24)</summary>
+
+For the Quatryl with mechanical wings, option A (dive in) gives each character 10 XP. Option B (hold back the crowd) has no effect. Apply only the chosen outcome.
+
+</details>
+
+### Leveling and changing the party
+
+**Check XP after any scenario**, including a failure before retrying. Finish rewards and any event first. Reaching or exceeding the next threshold qualifies. Never lose, spend or reset XP. Mark the new level, take one perk, raise maximum HP to the value under the new level on your mat and add one new ability card at or below the new level to your pool.
+
+At 2, choose one of the two level 2 cards in the large box. At 3, choose one of the two level 3 cards or the remaining level 2 card. Unchosen lower-level cards remain options at later levels. At character level 5, open the higher-level ability pack, turn the warning card over and follow its special instructions.
+
+| Character level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| Total XP required | 0 | 45 | 95 | 150 | 210 | 275 | 345 | 420 | 500 |
+| Red Guard HP, hand limit 10 | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 |
+| Demolitionist HP, hand limit 9 | 8 | 9 | 11 | 12 | 14 | 15 | 17 | 18 | 20 |
+
+Page 29 calls the health number white. Its illustration and the page 4 setup show **red HP under white levels**. For example, mark the Red Guard sheet's level 2 box above 45 XP, leaving level 1 marked. The illustration shades both. On the mat use the red 12 below the white 2 as maximum HP.
+
+Players can join, miss sessions or return without catching up. Keep two to four characters. Teach a newcomer directly. They can join an ongoing campaign at level 1 with all their level 1 and X cards available, without replaying the tutorial.
+
+### Difficulty after Scenario 5
+
+After the tutorial you may choose the difficulty freely. **Normal** is the average level of the participating characters divided by two, rounded **up at the end**. Use Normal −1 for Easy, Normal +1 for Hard or Normal +2 for Very Hard. All level 2 characters give Normal 1. Levels 2, 2 and 3 give 7/6, rounded up to 2. If unsure, the guide suggests staying at 1 until someone reaches character level 3, then moving to 2. That suggestion can differ from the formula for mixed parties.
+
+Rotate each monster stat card in its sleeve to the scenario level. Use the setup level throughout the attempt. The guide gives no instruction to recalculate when a character exhausts.
+
+| Scenario level | Monster level | Damage per damage trap | Gold per token | Completion XP each |
+|---|---|---|---|---|
+| 0 | 0 | 2 | 2 | 4 |
+| 1 | 1 | 3 | 2 | 6 |
+| 2 | 2 | 4 | 3 | 8 |
+| 3 | 3 | 5 | 3 | 10 |
+| 4 | 4 | 6 | 4 | 12 |
+| 5 | 5 | 7 | 4 | 14 |
+| 6 | 6 | 8 | 5 | 16 |
+| 7 | 7 | 9 | 6 | 18 |
+
+### Saving and starting over
+
+After updating the map, put each character's sheet, modifier deck, available ability cards and initiative token in their zip bag. Store the bag with the mat in the large character box. After Scenario 1 this means the six updated ability cards. To reset the campaign, sort every deck by the white numbers at the bottoms of the cards and take fresh character sheets. The permanently stickered board is difficult to reverse.
 
 ## Special Rules & Edge Cases
 
-### Character Exhaustion
-A character becomes exhausted in either of two ways:
-- **Hit points:** if their hit point dial ever reaches 0, they are immediately exhausted (a character may instead negate the damage — see below — before this happens).
-- **Running out of cards:** if a character is unable to play two cards at the start of a round because they do not have at least two cards in their hand, they become exhausted. (Only cards in hand matter for this check.)
+### Resting and exhaustion
 
-An exhausted character's figure is removed from the map and they can no longer influence the scenario in any way. Exhaustion is not death: characters fully refresh at the end of every scenario. If all characters are exhausted, the scenario is lost.
+**Short rest, end of round.** With at least two discards, you may rest even with cards in hand. Shuffle all your discards, lose one random card to the right of your mat and return the rest to your hand. Keep any cards already in hand. Once per short rest you may suffer **1 damage** to keep the first card and lose a different random discard instead. With exactly two discards this forces the other card to be lost. The damage can exhaust you. Short resting gives no healing or item refresh and leaves the next turn free for ordinary play.
 
-### Negating Damage Through Lost Cards
-Whenever a character suffers damage from any source (monster attack, trap, or anything else), they may negate the **entirety** of that one source's damage by losing either **one card from their hand or two cards from their discard pile** — moved immediately to their lost pile. Note the two cards selected for the current round are not in your hand; they only reach the discard pile during your turn.
+In Roadside Ambush, six cards last three rounds. Resting then returns five cards. Two rounds later, one remains in hand and four are discarded. Short rest now to retain the held card and recover three more. Waiting until the next round starts is too late. With no further losses beyond resting as late as possible, hands of 6, 5, 4, 3 and 2 let you play 3 + 2 + 2 + 1 + 1 turns. A legal rest after round nine with two discards returns just one card. You exhaust at the start of round ten if the fight continues.
 
-### Short Rest (end of round)
-A character with at least two cards in their discard pile may short rest at the end of a round: shuffle the discard pile, place one random card in the lost pile, and return the rest to hand. If the character would rather keep the lost card, they may suffer 1 damage to instead lose a different random card from the discard pile — only once per short rest.
+**Long rest, from Scenario 3.** Declare at card selection in place of playing two cards. This can keep you in play even with an empty hand and enough discards to rest. It takes your whole turn at **99**. Monsters can still attack you. Take any start-of-turn Wound damage first. If still standing, choose one discard to lose, return all other discards to your hand, perform **Heal 2 Self** and upright all spent items. Four discards thus return three cards of your choice. Keep any cards already in hand. Neither rest recovers lost cards. The guide specifies a two-discard minimum only for short rests. It leaves long-rest eligibility with zero or one discard, and resolution with none left at 99, unclear.
 
-### Long Rest (declared during card selection; from Scenario 3)
-Instead of selecting two cards at the start of a round, a character may declare a long rest, which is their entire turn for the round at initiative 99. On the turn they: choose one discarded card to move to their lost pile and return the rest of the discard pile to hand; perform "Heal 2, Self"; and upright all spent items so they can be used again. Monsters still act while you rest — you can be attacked mid-rest.
+**Exhaustion.** Reaching zero HP exhausts you immediately, even mid-Move or during a rest. Running short of cards exhausts you at round start if you cannot play a pair or take a long rest. Remove the figure. You lose any remaining turn and cannot act, receive healing or influence this attempt further. Others can still win. Everyone refreshes after the attempt.
 
-Cards in the lost pile cannot be returned to hand for the rest of the scenario.
+### Negating damage from Scenario 2
 
-### Monster Focus
-Before doing anything, an acting monster focuses on the character it can perform its attack against using the least movement (a character already in attack position is the focus without pathing). The path calculation assumes infinite movement — it does not matter whether the monster can reach attack position this turn — and focus does not require line-of-sight. If multiple characters can be reached in the same number of movements, the monster focuses on **the one earlier in the initiative order**. If no valid hex exists from which the monster could ever attack any character, it does not move or attack. Monsters treat traps as obstacles when determining focus and movement, unless moving through traps is the only way to reach a focus — then they path through the fewest traps possible.
+Whenever you would suffer damage from **one source**, you may cancel that entire amount by immediately losing **one card from your hand or two cards from your discard**. Move the payment to your lost pile. Pay separately for each source, even an attack followed by a trap triggered by its Push. This cancels damage only. A card lost to prevent Wound damage can keep you alive to perform a long rest.
 
-**Multi-target attacks:** a monster able to attack multiple targets finds its primary focus normally, then finds additional foci by pathing to the closest hex from which it can attack its primary focus plus as many other targets as its attack allows. When monster behavior is ever unclear, have it behave intelligently and don't sweat the specifics (the Rules Glossary has an extensive monster-behavior appendix).
+The two cards selected for this round have left your hand. Neither is available before your turn. Once the first action puts its card in discard, that card can count alongside an older discard to prevent a new hit, even during the second action. The second card is still committed. Active cards must first reach discard to count. The guide doesn't say whether cancelling a short-rest redraw's cost buys the redraw.
 
-### Monster Movement and Attacks
-A monster with a Move ability moves to get closer to its focus; if it cannot get closer (already adjacent, or blocked by other monsters), it does not move. If multiple destinations are equally viable, the players decide. After moving, if it can attack its focus (adjacent for melee, within range for ranged), it does, flipping a card from the monster attack modifier deck. **Ranged attackers** move only the minimum distance needed to get within range, and — because a ranged attack on an adjacent target has Disadvantage — an adjacent monster with a ranged attack will move away (up to its full movement) until no longer adjacent if it can; it won't bother if it already has Disadvantage from another source (e.g., Muddle). This move-away logic applies only when performing a ranged attack; a monster making a melee attack or no attack (disarmed, or no attack ability) simply tries to get adjacent.
+### Monsters, focus and movement
 
-**Monster stat cards** show name, level, normal (white) and elite (gold) stats: maximum hit points, base move, and base attack. Some monsters have permanent bonuses printed beside their base stats (left = normal, right = elite) that always apply regardless of their ability card; a permanent negative-condition bonus applies to all of that monster's attacks.
+Read the stat card's name, level, white normal values on the left and gold elite values on the right. The drop gives maximum HP. The winged boot shows base Move and the striking weapon shows base Attack. Permanent bonuses beside these stats always apply, even if absent from the ability card. An attack condition there applies on every attack, including at zero damage.
 
-### Rooms, Doors, and Spawning
-Doors (blue border) separate rooms; only the starting room's monsters are set up initially. A character moving onto a door hex opens it (place an activation token), revealing the room: set up its monsters, then the character immediately resumes their turn, including remaining movement. A closed door counts as a wall for line-of-sight and monster movement. Monsters set up by revealing a room always act in the round they appear: if no ability card was flipped for their set this round, flip one immediately; if their initiative is lower than the revealing character's, they act immediately after that character's turn, otherwise at their normal place in the order. If a round starts with no monsters on the map, flip no monster cards and just take character turns until a door is opened. **Spawned monsters** (added by scenario special rules) are set up at their spawning location or the nearest empty hex, are treated exactly like monsters revealed with a room, and always act in the round they spawn.
+The illustrations on pages 10, 23 and 28 show level 0 and 2 stats beside the standard level 1 examples. The PDF text identifies the cropped level 0 labels.
 
-### Objectives
-Yellow-bordered hexes tied to some scenario goals. Their maximum hit points are set by the scenario's special rules, often using "C" = number of characters at scenario start (with three characters, "C+1" is 4). They are destroyed only by reducing them to 0 hit points (stack damage tokens on them). Objectives count as enemies to characters and can be attacked, but are unaffected by all negative conditions and by forced movement (Push/Pull). Figures cannot move through them (except by jumping), though they are not obstacles. When destroyed, place a destruction tile: the hex becomes normal and traversable.
+| Illustrated stat group | Normal HP / Move / Attack | Elite HP / Move / Attack | Attack condition |
+|---|---|---|---|
+| Vermling Raider level 0 | 4 / 1 / 2 | 8 / 1 / 2 | None |
+| Vermling Raider level 1 | 5 / 1 / 2 | 10 / 1 / 2 | None |
+| Vermling Raider level 2 | 9 / 2 / 2 | 14 / 3 / 3 | None |
+| Zealot level 0 | 4 / 2 / 2 | 7 / 2 / 3 | None |
+| Zealot level 1 | 6 / 2 / 2 | 8 / 2 / 3 | Elite inflicts Wound |
+| Zealot level 2 | 7 / 3 / 3 | 11 / 3 / 3 | Elite inflicts Wound |
+
+1. **Find focus before acting.** Imagine unlimited movement to a legal attack position. Pick the character requiring the fewest movement points to attack, counting difficult terrain and any ranged reach. Current sight and this turn's movement allowance do not limit focus. Attacking without moving costs zero. Break ties by earlier initiative order, even if that character already acted. If no eventual attack position exists, there is no focus, move or attack.
+2. **Avoid traps.** Treat them as obstacles for movement and focus if there is any safe way to attack anyone, however long the route. Only if none exists, cross the fewest traps possible. Follow that path even if a trap is lethal. A monster killed en route drops its coin there and never attacks. Jumping over a trap onto a clear hex counts as a safe route, so use that shortcut if it takes fewer movement points. A ranged attack may allow a safe stationary shot at someone a melee monster would avoid.
+3. **Move only as allowed.** With a Move, advance toward an attack position up to the allowance. For melee or no attack (including Disarm), seek adjacency. If already there or unable to shorten the path, stay put. Players choose between equally viable moves. An ally might block the only useful stopping place this turn even when there is a path beyond it.
+4. **Ranged attacks.** Move only as far as needed for a shot. Keep the chosen focus, even if adjacent. If beside it, move just far enough to escape adjacent Disadvantage while keeping the shot, provided you can get clear this turn. An adjacent shot is already a safe attack, so never enter a trap just to get clear. If movement falls short or another source such as Muddle would leave Disadvantage anyway, stay and shoot with Disadvantage.
+5. **Multiple targets.** Keep the normal primary focus and seek the nearest position allowing an attack against it and as many other eligible targets as permitted. When ready, attack if possible, using the shared M deck. If behavior is unclear, use your best judgment to play intelligently. The guide gives no priority when optimizing target count conflicts with avoiding Disadvantage. The Rules Glossary has an illustrated monster appendix on page 26.
+
+**Screaming Shot**, the pictured Basic Vermling Raider card, acts at 85. Push 1 against all adjacent enemies first. Then make one Attack +1 at Range 2 against the eligible focus (Attack 3 for a level 1 Raider). It has no Move. The Push is a separate ability, so a Disarmed Raider still pushes, springing any traps entered, but skips the Attack. If blocked from pushing the target away and still adjacent, shoot with Disadvantage. Its shuffle icon applies to the Raider ability deck at round end.
+
+### Doors, spawning and terrain
+
+A closed **blue-bordered door** acts as a wall for sight and monster movement. On first entry by a character during normal movement, place the round blue exclamation activation token on the door. Reveal the room, read any triggered section and place the new monsters **to act this round**. First the opener finishes their entire turn, including any unused movement.
+
+The guide does not say how Loot range works across closed doors, whether jumping across a door without landing opens it, or which monster placement row to use if a character exhausted before the reveal.
+
+**Initiative on reveal.** All newly revealed monsters take turns this round. Immediately flip an ability card for each arriving set only if none has been revealed for that set this round. Otherwise use the existing card, even if every original member died. For initiative **strictly lower** than the opener's, put the arrivals next, after the opener finishes the entire turn. Equal or higher values use normal initiative order, so all tied characters go before the arrivals. Monsters that already acted get no extra turn.
+
+- **Spawning** follows scenario instructions for timing and placement. Use the indicated location or, if occupied, the nearest empty hex. Apply the same card and turn rules as for revealed monsters.
+- **Empty** means inside the walls, free of difficult terrain, figures, obstacles, objectives and traps. Money and treasure alone do not disqualify a hex. Open doors and destroyed obstacles or objectives count as empty unless a figure or trap is there.
+- **Traps** are separate from obstacles. Any figure entering one, even in transit or by force, immediately springs and removes it and suffers its damage or conditions. Jumping over it without landing bypasses it. Destroying obstacles cannot clear traps.
+- **Yellow-bordered objectives** are enemies to characters, so attacks can target them. The scenario sets their HP. **C** counts characters at scenario start, even if some later exhaust. For three starting characters, C + 1 means 4 HP. Put damage tokens directly on the objective. It ignores negative conditions and forced movement. It blocks ordinary passage, and Jump can cross. Obstacle destruction cannot remove it. Only zero HP destroys it. Cover it with a destruction tile, making a normal traversable hex. This gives no monster coin drop.
 
 ### Bosses
-Bosses act with the universal "Boss" ability deck, mostly "Special 1" / "Special 2" cards — the boss performs the corresponding special ability detailed on its stat card (abilities too complex for the card appear in the scenario's special rules). Boss stats often scale with "C" (character count). Bosses are immune to the negative conditions listed on the left side of their stat set, under the level. A "–" base move means the boss cannot move even if its ability card has a Move, though it can still be pushed, pulled, or moved by granted actions.
 
-### Traps
-Entering a trap hex — by normal movement, forced movement, or ending a jump there — springs the trap: remove it and suffer its damage (3-damage tokens at scenario level 1) or its printed conditions. Traps are not obstacles (but monsters treat them as obstacles when pathing — see Monster Focus).
+Bosses use the shared Boss ability deck. For Special 1 or Special 2 read the matching action on the boss stat card. Check scenario special rules for complex abilities. Immunities are shown on the left under the level.
 
-### Empty Hexes
-A hex is "empty" if it is within the scenario's walls, is not difficult terrain, and contains no figure, obstacle, objective, or trap. Open doors and destroyed obstacles/objectives count as empty unless a figure or trap is there.
+On the **Blood Tumor** card on page 28, C counts starting characters. The dash for Move prevents its own movement even on a Move card. It can still be pushed, pulled or moved by a grant. The level 1 and 2 panels show immunity to Disarm, Muddle and Stun. Wound is absent. Check the physical card for level 0 immunities, which the guide image cuts off.
 
-### Items
-Between scenarios, characters may buy items from the shop at their gold value, sell owned items for half their gold value (rounded up), and trade items freely with each other (gold can never be traded). Items 01–13 are available for purchase at the start of the campaign. A character can never own more than one copy of an item. Ownership is unlimited, but a character may bring into a scenario only: one Head, one Body, one Feet, two Hand, and one Small item (small-item limit becomes half their level rounded up as they level). Using an item is free, on top of the two card actions. Usage types (bottom right of card): **Consumed** — once per scenario, flip facedown; **Spent** — once per long rest, rotate 90° until uprighted by a long rest; **Persistent** (no icon) — usable whenever the situation allows. No item is ever permanently removed, even potions; all items refresh at scenario end.
+| Level | HP | Base Attack | Special 1 | Special 2 |
+|---|---|---|---|---|
+| 0 | 7 × C | C − 1 | Heal C Self | Heal 2 targeting all allies |
+| 1 | 10 × C | C | Heal C Self | Heal 2 targeting all allies |
+| 2 | 12 × C | C | Heal C + 1 Self | Heal 3 targeting all allies |
 
-### Card Pool Progression (campaign)
-- After Scenario 1: take a character sheet, name the character, mark level 1; swap the two level "B" cards in for the two level "A" cards of the same names (pool stays six cards).
-- After Scenario 2: add the first two level "1" cards (eight-card pool); the item shop opens.
-- After Scenario 3: add the rest of the level "1" cards and permanently remove all "A" and "B" cards; from now on bring cards up to your hand limit.
-- After Scenario 4: add the three level "X" cards, which give flexible deck-building options; you may look at the upcoming scenario before choosing which cards to leave behind.
-- Leveling up adds one card per level; the sealed pack opens at level 5.
+### Shop and items
 
-### Changing the Party
-Players can be added or dropped between scenarios freely (two to four characters supported). A new character starts at level 1 with all their level "1" and "X" cards; the scenario level scales to the average character level.
+The shop opens **after winning Scenario 2**. You may wait to buy until you've read the Scenario 3 rules. Shop and freely transfer items between characters only between scenarios. Read the numbers at center left on the red backs. Make **01–13** available initially. Store the rest under Unavailable Items and return unsold stock to Available Items.
 
-### Saving
-Save between scenarios by putting each character's sheet, attack modifier deck, and hand of cards into their zip bag with their initiative token, back in the character box. The stickered city map board preserves campaign state. To restart the campaign, re-sort all decks by the white number at the bottom of each card and take new character sheets (the map board itself is hard to reverse; stickers are permanent, and you may track scenarios another way if you prefer).
+- Pay printed gold value for an available copy, take it from the shop and optionally log it under Items on your sheet. The quantity mark tells how many copies exist. Sell back to the shop for half value rounded up. Update your gold balance. You can transfer equipment to a teammate but cannot pay another character gold.
+- Own any number of distinct items, at most one copy of each per character, including gifts. Bring at most **one Head** (helmet), **one Body** (shirt), **one Feet** (boot), **two Hand** (hand) and **half your character level rounded up in Small items** marked with a bag (one at levels 1–2, two at 3–4, three at 5–6).
+- Follow the item's function text for timing, generally on your turn. Using an item is free alongside your two actions. Look at the lower right for its usage limit.
+
+| Icon | Use | Ready again |
+|---|---|---|
+| Red X | Consumed, flip face down | Next scenario or retry |
+| Curved red arrow | Spent, rotate 90° | Long rest or scenario refresh |
+| No icon | Persistent | Whenever the text allows |
+
+All items refresh at the end of each attempt. You keep even consumed potions.
+
+**Eagle-Eye Goggles** (01, Head, 30 gold, two copies) can be spent during the wearer's attack, even one granted by the Voidwarden. They give Advantage for the **entire Attack action**, including every target and every separate attack ability in that half, ending before the next action. Against an adjacent ranged target this cancels Disadvantage for one draw. Against a distant target with no other effects take the better of two.
 
 ## Player Reference
 
-**Round structure:**
-1. Card Selection (two cards, one as initiative; or declare long rest; then flip monster ability cards)
-2. Ordering of Initiative (low to high; character wins ties vs. monsters; character ties use the second card)
-3. Character and Monster Turns (top action of one card + bottom of the other, either order)
-4. End of Round (shuffle decks that showed a shuffle icon, optional short rests, elements wane)
+**Each round** choose two cards or declare a long rest, reveal monster cards for sets present, order tokens low to high, take complete turns, then resolve round-end shuffles, bonuses, elements and short rests. Finish the goal round before packing up.
 
-**Exhaustion (out of the scenario):**
-- Hit points reach 0, or
-- Fewer than two cards in hand at the start of a round (cannot play two cards) — hand only; discard pile does not save you.
+| Timing | Check |
+|---|---|
+| Round start | Two hand cards or a legal long rest from Scenario 3. Otherwise exhaust. |
+| Turn start | Wound deals 1 before abilities or rest. Zero HP exhausts immediately. |
+| Character turn | Top of one card and bottom of the other, either first. Discard, lose or activate each card as used. |
+| Damage from Scenario 2 | One hand card or two discards lost per source to negate all its damage. |
+| Turn end | Automatic loot, infusions to Strong, expire temporary conditions after the target's next full turn. |
+| Round end | Short rest with two or more discards. Lose one random discard, return the rest. Strong → Waning → Inert, one step per round. |
+| Long rest at 99 | Choose one discard to lose, recover the rest, Heal 2 Self, refresh spent items. |
 
-**Damage negation (any single damage source):** lose 1 card from hand OR 2 cards from your discard pile (to the lost pile); negates all damage from that source.
+### Illustrated starting A cards
 
-**Key numbers (at scenario level 1, the level used throughout the Learn to Play Guide):**
-| Item | Value |
-|------|-------|
-| Starting hand (Scenario 1) | 6 level "A" cards |
-| Starting attack modifier deck | 20 cards (six +0, five +1, five −1, one +2, one −2, one ×2, one null) |
-| Short rest | End of round; needs ≥2 cards in discard; 1 random card lost (may suffer 1 damage once to redraw) |
-| Long rest | Initiative 99; lose 1 discarded card of your choice; Heal 2 Self; upright spent items |
-| Trap damage | 3 (scales with scenario level) |
-| Money token value | 2 gold (scales with scenario level) |
-| Scenario completion bonus | 6 XP (scales with scenario level) |
-| Level 2 threshold | 45 XP |
-| Battle goal | Keep 1 of 2 dealt; check mark on success; 3 check marks = 1 perk; max 18 |
-| Curse / Bless cards | Max 10 Curse per deck; 10 Bless total; removed when drawn and at scenario end |
-| Item slots per scenario | 1 Head, 1 Body, 1 Feet, 2 Hand, 1 Small (Small = half level rounded up from level 3) |
-| Scenario level | Average character level ÷ 2, rounded up (Easy −1, Hard +1, Very Hard +2) |
+The guide illustrates these cards on pages 5–7 and 16. Some overlap in the pictures. The PDF text supplies the covered values. Attacks without Range are melee. Resolve each separate attack with its own draw.
 
-**Condition expiry:**
-| Condition | Ends |
-|-----------|------|
-| Immobilize, Stun, Muddle, Disarm, Strengthen | End of the target's next full turn |
-| Poison | When healed (that heal restores no hit points) |
-| Wound | When healed (heal restores hit points normally) |
-| Curse / Bless | When the card is drawn; all removed at scenario end |
+| Card | Initiative | Top | Bottom |
+|---|---|---|---|
+| One-Two Punch | 66 | Attack 2 then Attack 1, same or different adjacent enemies | Attack 1 |
+| Knock Out the Support | 20 | Attack 3 | Move 2, then destroy an adjacent obstacle. Only actual destruction gives Strengthen Self. |
+| Implode | 88 | Attack 3 with Muddle | Move 2, then destroy one obstacle within Range 3 |
+| Piston Punch | 42 | Attack 3 | Stun one adjacent enemy without attacking |
+| Center Mass | 24 | Attack 3, Range 3 | Move 3 |
+| Double Throw | 64 | Attack 2, Range 3, Target 2 | +1 Attack to all your attacks for the rest of this turn |
+| Blinding Sickle | 87 | Attack 2, Range 2, Immobilize | Move 4 |
+| Shocking Advance | 14 | Attack 3, Immobilize | Move 3 |
+| Twirling Stabs | 38 | Attack 2 against all adjacent enemies | Attack 2 |
+| Flaming Sickle | 63 | Attack 3, Range 2 | Attack 2 |
+
+**Order matters.** Destroy an obstacle with Knock Out the Support first to Strengthen both attacks of One-Two Punch. Use Double Throw's bottom before Center Mass to make it Attack 4 at Range 3 before drawing a modifier. Bonuses cannot improve earlier attacks. The A versions of Twirling Stabs and Flaming Sickle have no elemental effects or Pull. See *Elements* for the later level 1 versions.

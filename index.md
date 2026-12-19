@@ -559,7 +559,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [Catan: Portable Edition](rules/catan-portable-edition/) | 3-4 | 60-90 minutes | Klaus Teuber | ✅ |
 | [Catapult Feud](rules/catapult-feud/) | 2 | 20 min | Kristian Fosh | ⚠️ |
 | [Cathedral](rules/cathedral/) | 2 | 20 min |  | ✅ |
-| [Caverna: The Cave Farmers](rules/caverna-the-cave-farmers/) | 1-7 | 30-210 min | Uwe Rosenberg | ❗ |
+| [Caverna: The Cave Farmers](rules/caverna-the-cave-farmers/) | 1-7 | 30-210 min | Uwe Rosenberg | ✅ |
 | [Cavum](rules/cavum/) | 2-4 | 75-120 min | Wolfgang Kramer | ⚠️ |
 | [Caylus](rules/caylus/) | 2-5 | 60-150 min | William Attia | ✅ |
 | [Celestia](rules/celestia/) | 2-6 | 30 min | Aaron Weissblum | ✅ |
@@ -679,7 +679,7 @@ Every game page has a **Report a rules error** link. Reports are verified agains
 | [Cranium Whoonu](rules/cranium-whoonu/) | 3-6 | 30 min | Cranium Inc. | ⚠️ |
 | [Critter Kitchen](rules/critter-kitchen/) | 2-5 | 60-90 min | Alex Cutler, Peter C. Hayward | ✅ |
 | [Crocodile Dentist](rules/crocodile-dentist/) | 2-4 | 5 min | Unknown | ⚠️ |
-| [Crokinole](rules/crokinole/) | 2-4 | 30 min | Unknown (traditional) | ⚠️ |
+| [Crokinole](rules/crokinole/) | 2 or 4 | 30 min | Unknown (traditional) | ✅ |
 | [Crossfire](rules/crossfire/) | 2 | 5-10 min | Unknown | ⚠️ |
 | [Crows](rules/crows/) | 2-4 | 30-45 min | Tyler Sigman | ✅ |
 | [Cry Havoc](rules/cry-havoc/) | 2-4 | 90-120 min | Grant Rodiek, Michal Oracz, Michal Walczak | ❗ |

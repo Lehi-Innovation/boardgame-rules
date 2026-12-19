@@ -2,17 +2,18 @@
 permalink: /rules/crokinole/
 title: "Crokinole"
 bgg_id: 521
-player_count: "2-4"
+player_count: "2 or 4"
 play_time: "30 min"
 designer: "Unknown (traditional)"
 source_pdf: "crokinole-rules.pdf"
 extracted_date: "2026-03-19"
-summarized_date: "2026-03-19"
-verification: "unverified"
-verification_date: "2026-06-12"
+summarized_date: "2026-12-12"
+rulebook_version: "Basic rules credited to Erik Arnenson, undated"
+verification: "verified"
+verification_date: "2026-12-12"
 ---
 <!-- verification:begin -->
-> ⚠️ **Unverified** — this AI-generated summary has not yet been fact-checked against the rulebook. Double-check critical rules against the full rulebook text linked below.
+> ✅ **Verified** — this summary was fact-checked against the rulebook text and no significant issues were found.
 >
 > 📄 [Full rulebook text](https://lehi-innovation.github.io/boardgame-rules/extracted/crokinole-rules.txt) · 🚩 [Report a rules error](https://github.com/Lehi-Innovation/boardgame-rules/issues/new?template=rule-error.yml&labels=rule-error&title=%5BRule%20error%5D%20Crokinole&game=crokinole)
 <!-- verification:end -->
@@ -20,76 +21,76 @@ verification_date: "2026-06-12"
 
 ## Overview
 
-Crokinole is a dexterity board game dating back to 1876. Players flick wooden discs across a round board, aiming to land in high-scoring zones while knocking opponent discs into the ditch. The game is played over multiple rounds, with the first player or team to reach 100 points winning.
+This traditional game has regional variations. These are the basic rules credited to Erik Arnenson (boardgames.about.com) for **two individuals** or **four players in partnerships**. Flick discs toward the center and hit opposing discs when they are in play. The first side to reach **100 points** wins.
 
 ## Components
 
-- 1 Crokinole board (round, with concentric scoring zones, pegs, and a central 20 Hole)
-- 24 wooden discs (12 per color for 2-player; 6 per player for 4-player partnerships)
+One Crokinole board and 24 wooden discs, 12 of each color.
+
+| Feature | Location and purpose |
+|---|---|
+| 20 Hole | Center of the board. |
+| 15 Zone | Around the hole, inside the posts. The diagram shows eight posts or pegs several inches from the hole. These bumpers make it harder to get inside. |
+| 10 Zone | Next ring out from the posts. |
+| 5 Zone | Outer scoring band just inside the Starting Line. |
+| Starting Line | Largest marked circle, about an inch in from the ditch. Labeled **Shooting Line** in the diagram. |
+| Quadrant lines | Short radial marks dividing the board into four equal quarters. |
+| Ditch | Outermost area, usually lower than the main board. Put discs removed from play here, except saved 20s. |
 
 ## Setup
 
-1. Place the board on a table with equal access for all players.
-2. With 2 players: each receives 12 discs of a distinct color.
-3. With 4 players: partnerships of 2; each partnership gets 12 discs (6 per player). Partners sit opposite each other.
-4. Choose the start player randomly. Play proceeds clockwise.
+1. Put the board on a table with equal access for everyone.
+2. With **two players**, each takes 12 discs of a distinct color. With **four**, partners sit opposite. Each pair takes a different color and splits its 12 discs equally, six per player.
+3. Choose the first shooter at random. Play proceeds clockwise.
 
 ## Turn Structure
 
-Players alternate turns, each flicking one disc per turn. A round ends when all discs have been played.
+Once play begins, keep the board and chairs fixed throughout the game, even between rounds. Everyone must keep at least one butt cheek on the chair at all times (the **one-cheek rule**). Only the current shooter may touch the board.
+
+Play **one of your own unused discs** per turn. After resolving the shot, the next player clockwise shoots if the round continues, even after a 20. Ditched discs are out of play. Saved 20s stay separate for scoring. Neither returns to your supply this round.
 
 ## Actions
 
-**Shooting a Disc:**
-- Place one disc on the Starting Line, with at least 50% within your quadrant.
-- Flick the disc (pushing is not legal).
+Place your disc touching the Starting Line, even if only at its edge, with **at least 50%** in your quadrant. Exactly half qualifies. Flick it. Pushing is illegal. The quadrant limit applies only to placement. Shots may cross dividers and finish in other quadrants.
 
-**When NO opponent discs are on the board:**
-- You must try to shoot into the 20 Hole.
-- If the disc lands completely in the 20 Hole, remove it and set aside for scoring (20 points).
-- If the disc stays on the board in the 15 Zone (or touching the 15 Zone line), it remains.
-- If the disc ends up in the 10 Zone or 5 Zone with no opponent discs present, it is removed to the ditch.
+**Check the board at the start of your turn.**
 
-**When opponent discs ARE on the board:**
-- You must hit at least one opponent's disc (directly, via ricochet off a post, or by knocking your own disc into theirs).
-- If you fail to hit an opponent's disc, your shot disc goes to the ditch. Any of your own discs (or partner's) that you hit also go to the ditch.
+### No opposing discs
+
+On the opening shot and whenever the board is empty or holds only friendly discs, aim for the 20 Hole. If you miss, your disc stays if it finishes in the 15 Zone or just touches its line. Ditch a shot finishing in 10 or 5 clear of the 15 line. Passing through 15 is insufficient.
+
+**Optional variation.** Some groups omit this outer-zone removal and allow unopposed shots to stay in 10 or 5. The restriction discourages hiding behind pegs. The sheet says the World Crokinole Championship uses it. Omitting it leaves both aiming rules and Starting Line cleanup unchanged.
+
+### One or more opposing discs
+
+Try to hit any one of them. A direct hit, a ricochet off a post or another disc, or knocking another of your own discs into an opponent’s disc counts. No knockout is needed.
+
+- **Hit.** Friendly discs you hit can stay. Your shot may finish in any scoring zone, even if you knocked off the last opposing disc.
+- **Miss.** Ditch your shot and every disc of yours or your partner’s that it hit, even one that finished in 15 or fully in the hole. Leave untouched friendly discs alone. This penalty applies only to opposed shots.
 
 ## Scoring / Victory Conditions
 
-At the end of each round:
+Score at **round end**. Each player or partnership totals the discs of their color. Partners pool their zone discs and saved 20s.
 
-| Zone | Points |
-|------|--------|
-| 20 Hole | 20 per disc |
-| 15 Zone (inside pegs) | 15 per disc |
-| 10 Zone | 10 per disc |
-| 5 Zone | 5 per disc |
-
-- A disc touching a scoring line counts as the lesser value.
-- Subtract the smaller total from the larger. The player/team with more points earns the difference.
-- First to reach 100 cumulative points wins.
-- Next round starts with the person to the left of the previous lead shooter.
+1. Count **15, 10 or 5** per disc in its final zone, plus **20** for each disc set aside from the hole. A scoring line gives the lower value. Touching the 15/10 line scores 10 even though it saved an unopposed shot. The 10/5 line scores 5. Radial quadrant marks neither remove discs nor reduce their value.
+2. Only the higher side adds the **difference** to its running score. With tan at 60 and red at 35, tan adds 25 and red adds zero. On a tie neither scores.
+3. Reaching or passing **100** after the award wins. Sinking a 20 mid-round cannot end the game immediately. If both sides remain below 100, the player to the **left of the previous round’s opening shooter** starts the next round, regardless of who scored.
 
 ## Special Rules & Edge Cases
 
-- **One-cheek rule:** Players may not move their chairs or lift themselves out of their chair while shooting.
-- Board may not be moved once the game starts.
-- No player may touch the board unless it is their turn.
-- A disc leaning into or balanced partly above the 20 Hole stays where it is unless knocked in.
-- A disc that leaves the board and bounces back on is placed in the ditch; any discs it touched remain where they ended up.
-- Discs touching the Starting Line after any shot are placed in the ditch.
+- **Starting Line.** After every shot, ditch all discs resting in contact with this line, regardless of owner. Crossing it during movement alone does not remove a disc.
+- **Rebound.** If a disc goes off the board, hits anything outside the main board and bounces back, ditch it even if it lands in the hole. Leave discs it touched where they finished.
+- **20 Hole.** On a valid shot, including one that made the required hit, immediately remove a disc that lands fully in the hole and set it aside for round-end scoring.
+- **Partial entry.** Leave a disc leaning into or balanced partly over the hole in play. It remains a target and counts as 15 if still there at scoring. A later legal shot can knock it fully in for 20 or move it away. Score a displaced disc where it finishes without putting it back on the lip.
+
+The sheet does not define what ends a round, how to reset the discs, whether a relay through a partner’s disc alone counts, or who gets the 20 for knocking in an opponent’s disc.
 
 ## Player Reference
 
-| Scoring Zone | Value |
-|-------------|-------|
-| 20 Hole | 20 |
-| 15 Zone | 15 |
-| 10 Zone | 10 |
-| 5 Zone | 5 |
-
-- Must flick (not push) discs
-- Must hit opponent disc if any are on the board
-- Disc on a line = lesser zone value
-- First to 100 points wins
-- Difference scoring between opponents each round
+| Check | Ruling |
+|---|---|
+| Before flicking | Touch the Starting Line with at least half the disc in your quadrant. |
+| No opposing disc | Aim for 20. Under the basic rule a miss must finish in or touching 15 to stay. |
+| Opposing discs | Try to hit one. A miss costs the shot and any friendly discs hit. |
+| After the shot | Check outside rebounds, Starting Line contact and complete 20s. |
+| Round end | Total each side, award the difference, then check for 100. |

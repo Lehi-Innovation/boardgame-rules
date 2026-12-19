@@ -13,4 +13,8 @@ For each candidate, return its number, a decision and the evidence below. Split 
 
 For partial coverage, cite the matching IDs **and** propose the missing part. If two rules are tested separately, check whether applying them together changes the decision. For example, knowing how to pass and when a round ends does not by itself test whether passing is allowed on the last card.
 
+Check that each situation can occur under the stated rules unless the question explicitly asks about legality. Flag impossible starting states, hidden assumptions, missing information or a mix of variants. Give the smallest correction that exercises the intended ruling. Keep the original and the reason for changing it.
+
+For the independent challenge before freezing, check the whole bank this way. Reconcile the coverage map with rule-bearing images, examples, icons and tables in the source, including information absent from extracted text. Report what you checked, missing cases and conflicting evidence, even when no additions are needed.
+
 Flag any untested rulebook branches, examples, exceptions or interactions you spot even if the questioner missed them. Propose questions for those too. Report the distinct additions and any missing evidence. Never count a skipped or ambiguous comparison as proof of coverage.

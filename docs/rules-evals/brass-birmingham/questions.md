@@ -1,0 +1,98 @@
+# Brass: Birmingham questions
+
+Use the standard rules unless a question names the introductory game.
+
+- **Q01** What player count, age and playing time does this edition list?
+- **Q02** Before setup, what shared board, cards, Merchant tiles, cubes, barrels and money should we find in a complete set? How does Deluxe differ?
+- **Q03** How many player sets are included? What does each player get for pieces, mat and aid, including the breakdown of Industry tiles?
+- **Q04** Which board face can we use? How do we identify and filter cards and Merchant tiles for two, three and four players, and which Location banner colours disappear at each count?
+- **Q05** How do we arrange the three card areas, including which cards to shuffle and which faces show?
+- **Q06** How do we distribute Merchant tiles and beer? Which Merchant towns get no tiles at two, three or four, and what happens beside blanks?
+- **Q07** How do we fill each Market, including the prices left open and starting cube counts? Where do the spare resources and money go?
+- **Q08** How much cash do I get, how do I lay out my tiles, and where do the markers start? What's my starting income level?
+- **Q09** What do I draw at setup, what may I show, what starts my discard pile and how is the first turn order decided?
+- **Q10** Which eras do we play, in what order, and how many rounds does each last at two, three and four players?
+- **Q11** Whose turn comes next in each round? How many actions does each player get in the first Canal round, later Canal rounds and the first and later Rail rounds?
+- **Q12** What actions can I choose, may I repeat one and can I pass once or twice on a normal two-action turn? How many cards for two passes, an ordinary action plus a pass, or Scout plus a pass?
+- **Q13** For which actions must the card match? How many do I give up normally and what happens to ordinary and Wild discards, including passes?
+- **Q14** Can I refill between actions? What if the Draw Deck runs out before my hand is full? When exactly does the era end?
+- **Q15** On a two-action turn I start with eight ordinary cards and Scout first. What do I discard and take, how many cards do I have immediately and can I use one of the new cards this turn?
+- **Q16** Can I Scout with a single Wild in hand by including it in my payment? What about Scouting twice in succession or Scouting with only two ordinary cards left?
+- **Q17** My industry is at A and my Link joins B to C. Other players' Links continue from C to D, where I have nothing. Which towns are in my network? Is C connected to D and can I build there with an Industry card?
+- **Q18** With pieces on the map, what can I build with a named Location card, a two-icon Industry card or each type of Wild? Can I build both pictured industries at once?
+- **Q19** I have no tiles on the map. Where can a Cotton Mill card put my first mill? Could I spend it on a canal elsewhere instead, and when does this freedom end?
+- **Q20** Which tile must I take from my mat and how do I place it? At Stoke-on-Trent may I choose a shared Manufacturer space over a free Manufacturer-only space? What if the last single-icon space fills, or no matching space is open even with a Location card?
+- **Q21** Where are the build costs shown, how do I pay them and can a Location card let me build a coal-requiring tile with no coal access?
+- **Q22** In Canal, can I share Birmingham with rivals and add a second industry of my own there? In Rail, what if I already have a surviving tile there?
+- **Q23** What do the black and blue half circles beside slots on my mat restrict? In Rail can I still build a level 1 Coal Mine or a level 1 Pottery, and how do I get past a barred mine?
+- **Q24** What cards work at the two unnamed Farm Breweries? Must I have the farm in my network if I own pieces elsewhere, and what if I have none?
+- **Q25** Does a tile in Cannock connect me to the farm to its left? What does a Kidderminster–Worcester Link connect and may anyone put another Link on that farm branch?
+- **Q26** I already have pieces out. Where can I put a canal, including whether I can use occupied or rail-only lines? Can I lay two in an action or in a normal turn and at what cash and card cost?
+- **Q27** How do I determine the output of a new Coal Mine, Iron Works or Brewery? Does a surviving Canal Brewery get Rail production at the changeover?
+- **Q28** I open a mine connected only to a Merchant space with no tile, a mine with no Merchant connection, or an isolated Iron Works. Which must supply the Market? Can I wait until my next action connects the mine or new vacancies appear?
+- **Q29** A new mine connected to a Merchant space produces two cubes. Both £1 and both £2 spaces are open and everything else is full. Where do the cubes go, what do I earn and what happens to the mine?
+- **Q30** My new Iron Works produces four cubes when only the two £1 spaces are open. What do I receive, what stays and can I sell the rest to market later?
+- **Q31** I need coal. A Merchant is one Link away, a rival's producing mine two and mine three. What must I use and at what cost? What if the mines are tied, or the first runs out and I need more?
+- **Q32** There is coal elsewhere but no mine connected to my build. Where can a route let me buy coal, does it need a matching Merchant tile and how do I pay if the Market has cubes or is empty?
+- **Q33** Can I take iron from two different players' distant, disconnected Iron Works or buy it instead? If there is only one such cube anywhere and I need two, what do I do and pay with the Market stocked or empty?
+- **Q34** Where do spent coal, iron and beer go, including beer from a Merchant?
+- **Q35** An opponent takes the last resource from my industry. Which industries can flip this way, when and for whose benefit? Which others flip through Sell?
+- **Q36** How do I recognize a flipped tile and where are its income and points printed? It shows an income gain of three. When and how far do I move, and what is the income limit?
+- **Q37** How many tiles can one Develop clear, which may I combine, what do I discard and pay and where do the tiles go? Can I expose and then remove the next level in one action?
+- **Q38** My lowest Pottery has a barred lightbulb. Can I Develop it, skip it or remove it some other way to reach higher levels?
+- **Q39** Which of my tiles can I sell, to whom and over whose Links? Where is the beer requirement shown? Can I sell when the buyer has no beer but I do, when my tile needs no beer or when I can only supply part of what it needs?
+- **Q40** My Manufacturer needs two barrels. Can I mix sources, and when may I use my Brewery, another player's Brewery or beer from either of two Merchant tiles in the same town?
+- **Q41** Can one Sell handle several different industries going to different Merchants? What do I spend once and what do I check, consume, flip and mark each time? When do industry VPs count?
+- **Q42** I provide my own beer instead of using my buyer's barrel. Do I remove its beer or get its bonus? When do I actually earn that bonus?
+- **Q43** What does Gloucester's beer bonus remove, at what card and iron cost? Can it clear a Pottery with a barred lightbulb?
+- **Q44** What do Oxford, Warrington, Nottingham and Shrewsbury award respectively when I use their Merchant beer, and when do I record the rewards?
+- **Q45** What do I discard, receive immediately and owe for a Loan, and exactly where does my Income Marker land on a level with several spaces? Can I take one at −7 or −8?
+- **Q46** My records for this round show £12 in base action costs, £2 on a Market cube and £5 received. Do receipts such as resource sales or Loans reduce my spending? What amount counts toward turn order and where does it go?
+- **Q47** Yellow, grey, red act in that order and spend £20, £6, £20. After everyone has acted what happens to order and the spent money, and when is income handled?
+- **Q48** How do I read my round income and who pays whom? In the full game what happens to income and turn order at the end of Canal, and to income at the end of Rail?
+- **Q49** I owe £5 in negative income and have £2. Can I remove a flipped £9 industry of mine? What will I have left, and can I remove another, use a Link or mat tile, or liquidate to pay for a build?
+- **Q50** If one removal is insufficient must I remove another? I still owe £4 after my last industry goes and have 2 VP. What happens?
+- **Q51** At an era end which pieces score first and when do we remove them? My Link touches two printed Merchant Link symbols at one end and three rival symbols and two of mine at the other. Who gets how many VP?
+- **Q52** I have flipped industries of levels 1 and 2 and an unflipped level 3 on the board at Canal scoring. What earns points, how do I tally them and what if I go over 100?
+- **Q53** After Canal scoring, which industries leave the board and where do they go? What about unbuilt tiles on our mats and surviving unflipped industries?
+- **Q54** Between eras, which Merchant beer spaces refill, and do we replace tiles or top up surviving Breweries?
+- **Q55** How do we rebuild the deck for Rail, including the face-down bottom cards and Wilds?
+- **Q56** If my only piece on the map is a Link, can I start a new route anywhere? With no pieces at the start of Rail could I lay a rail between empty towns if it would still have no access to coal?
+- **Q57** Which lines can I use in Rail? Compare cards, money, coal and beer for one rail, two rails together and two as separate actions. Can a single action lay three?
+- **Q58** For two rails in one action, the first would have no coal until the second is down. Is that legal? What if the first creates its own coal access and the second extends it?
+- **Q59** For a double rail, can I use Merchant beer, a disconnected Brewery of mine, or a rival Brewery reachable only from my first rail? What if the second rail itself reaches that rival?
+- **Q60** I want to replace my own flipped mill even though another space is free. What can replace it and what Build rules and costs apply? What if it is still unflipped?
+- **Q61** What happens if I replace my own Coal Mine or Iron Works that still has cubes? Can I sell the leftovers, and where does the old tile go?
+- **Q62** Can I replace an opponent's Brewery, Coal Mine or Iron Works? There is no iron except one cube in the Iron Market. Can I replace their empty Works now, and what if that cube goes while coal remains?
+- **Q63** If a tile scored in Canal and is overbuilt in Rail does its owner lose income or give back VP, and does it score at the end of Rail?
+- **Q64** A level 3 Cotton Mill sold in Canal remains until the end of Rail. Must I sell it again, and what is its total industry score?
+- **Q65** Do income and unspent cash score directly in the full game? When is the winner decided and how do we settle all ties?
+- **Q66** What do we play and score normally before adding the introductory bonuses? Do we play any Rail rounds?
+- **Q67** For the introductory game what are the cash points on £19 and £68? How many extra points for income levels −3 and +5?
+- **Q68** In introductory scoring I have a flipped level 1, a flipped level 2 and an unflipped level 3. How many times does each contribute industry VP? Do I score the Links twice?
+- **Q69** I use my only Wild to pass on action one and have three ordinary cards left. Where does the Wild go and may I Scout now before refilling?
+- **Q70** With two players can I use an Industry card in a blue-banner town in my network? What about a Wild Location if the town is outside my network?
+- **Q71** Do both rails in a double have to touch each other or can I place the second at a different part of my network?
+- **Q72** I am short of cash for a mine but its immediate Market sales would cover the gap. Can I pay after those sales?
+- **Q73** Can two of my mills sell to the same Merchant tile in one action? Can they both use its single barrel for the bonus?
+- **Q74** We tie for the most VP, our Income Markers are on different spaces of the same income level, and I have more money. Who wins?
+- **Q75** Two of my Links meet at a town. Can I count the same displayed Link symbol for each of them?
+- **Q76** I have two cards and the deck is empty in the last Canal round. May I pass twice, and does my last discard trigger immediate scoring if others still have turns?
+- **Q77** I have one industry in a Canal town. Can I overbuild that tile? Can I instead replace a rival's mine there if all coal has gone?
+- **Q78** How many slots are at each price on each Market and what do the first two purchases of each resource cost from starting stock when buying is legal? If a qualifying mine sends three cubes to an empty Coal Market, which prices pay out and what's the total?
+- **Q79** What does an ordinary income payment look like on Progress Track spaces 42 and 8? Does paying a negative amount count toward next round’s order? If I take a Loan from space 42 instead, what exact space and level do I reach?
+- **Q80** After my turn, a rival uses the last barrel on my Brewery before this round's income step. Whose income changes, when, and which level is used for this round?
+- **Q81** My negative income would force me to remove my only industry, a flipped one. In the full game's last Canal round and last Rail round, will it still be there for Link and industry scoring?
+- **Q82** In a two-player game my only Merchant route leads to Nottingham and no producing mine is connected. Can I buy coal there or sell goods there?
+- **Q83** With nothing of mine on the map, can a single double rail put two rails on completely disconnected lines even if I can supply all costs?
+- **Q84** I spend the last iron before Canal ends and no more appears. Is either Market replenished at the transition, and can I overbuild a surviving rival Iron Works on my first Rail action?
+- **Q85** I owe £6 in income with £3 in hand, a flipped £9 industry, an unflipped £5 industry and a Link. Which removals may I choose in which order and what money remains?
+- **Q86** A rival's Coal Mine and the Coal Market are empty. One unreachable mine still has coal. Can I overbuild the rival? What if the only resource cubes left on the board are iron?
+- **Q87** Must I sell every eligible industry if I have enough beer? Can I sell just one and stop if the rest lack beer? Can I declare Sell if I cannot complete even one sale?
+- **Q88** My Kidderminster–Worcester Link touches one displayed Link symbol in each town and two at the farm. How many VP is it worth, and why?
+- **Q89** How is an introductory game decided if we tie after all bonuses?
+- **Q90** My level 2 Coal Mine and level 2 Farm Brewery still hold coal and a barrel at Canal scoring. Do we empty, flip or score them then? What stock do they have as Rail opens?
+- **Q91** I own nothing on the board. A town has no vacant mine space but a rival's depleted Coal Mine. All board and Market coal is gone. Can the town's Location card let me replace it?
+- **Q92** My only piece is a flipped mine. Does it anchor an Industry card build in its town and limit where I can start a rail? A rival replaces it. Can I use that card at a matching vacancy there with no pieces left? What if I still own an industry elsewhere but have no Link there?
+- **Q93** My Income Marker is on space 99. I will take a Loan and sell a mill that raises income four spaces, with no other income changes. Can I save the increase until after borrowing? Compare the ending space and ordinary round income in each action order.
+- **Q94** In a double rail only the Market can supply the first rail. The second rail then reaches a producing mine. Can I buy both cubes up front or use that mine for both? What if the first instead used a mine that still has coal but is farther from the second?

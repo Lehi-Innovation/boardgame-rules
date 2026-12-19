@@ -1,0 +1,175 @@
+# Pandemic Legacy: Season 1 questions
+
+2015 English F2Z rulebook, printed pp. 2–16 including illustrated starting components, campaign and practice games. Apply the unmodified starting rules unless the question specifies an effect. Excludes hidden content and other editions.
+
+- **Q01** With five Character cards, what player counts have setup rules and what does each player select and receive?
+- **Q02** How many cards are in the initial Player set, by type and total, and in each of the Infection and Legacy Decks?
+- **Q03** How many cubes of each color and how many research stations should we find before playing, and what must we supply ourselves?
+- **Q04** Nobody has played Pandemic before. How many practice games are recommended and which campaign systems do we leave out of those games?
+- **Q05** In a practice game the fourth cure is found with cubes still on the map. Who wins, and what could have ended the game earlier?
+- **Q06** Before January, should we fill in the blank lettered rules and setup gaps? Which rule letters are missing and how do we use them when revealed?
+- **Q07** What should we do with the sticker for package 8 before we play, and what authorizes us to open any of the numbered packages?
+- **Q08** We've lost four campaign games with a win in the middle. How does this compare with losing both attempts in each of two consecutive months for opening package 8?
+- **Q09** The very top Legacy card already says STOP. When do we turn it over, and how far do we continue through the deck during the first setup?
+- **Q10** May we shuffle or peek past a STOP card? When it tells us to resume, what do we do, and what kinds of timing can it name?
+- **Q11** We spilled the Legacy Deck. Who should sort it, how, and how do we store drawn cards and the remaining deck?
+- **Q12** A Legacy card shows several dossier letters and numbers. Which doors do we open, how, and can their contents matter later?
+- **Q13** We're starting a new month. At what point do we read the mission and bring newly introduced cards and active objectives into play?
+- **Q14** How many objectives are needed in each month of the year on the printed board, and what's the first January objective?
+- **Q15** A month needs two objectives. We achieved two optional objectives while a mandatory one is unfinished. Have we won, and did we need to name our chosen objectives before play?
+- **Q16** We have unfinished objectives at the end of a month. Which stay in play and which drop out?
+- **Q17** How should we arrange the cube supply and structures on the first board, and what changes if two more cities have starting station stickers next time?
+- **Q18** We're setting up the board for January. How many regions is it divided into, and what do we use the Reminder token for?
+- **Q19** Where and which way up do we put the cure markers and where do the outbreaks and infection rate markers start?
+- **Q20** How do we seed the initial infections, from preparing the Infection Deck to distributing cubes and putting away the revealed cards?
+- **Q21** Before our first deal who chooses which Events to include, how many can go in, and which types of card could be in a starting hand?
+- **Q22** How many cards does each player get in a two-, three- or four-player game, and are hands private during play?
+- **Q23** In the first January game with three players, after dealing, how many non-Epidemics are left and what are the final pile sizes and order as we prepare the Player Deck?
+- **Q24** Can we wait until we see the starting infections and our hands to choose characters? How do we create characters and what happens to unused pieces?
+- **Q25** Do I have to play the same character and keep the same scars from one game to the next if that character survives?
+- **Q26** Where do all the pawns begin in the first game, in a later game with several stations and in one with none?
+- **Q27** Is there a reward in setup for our first game? After a win where do we find it and when do we use it relative to choosing characters and first player?
+- **Q28** How do we choose the first player and pass play around the table? Who makes the final call if the team disagrees on the active player's actions?
+- **Q29** What's the order of an ordinary turn and how does stopping after only two actions affect the rest of it?
+- **Q30** As the Researcher I want to drive Atlanta to Chicago to San Francisco and treat two uncured blue cubes there. Can I do all of this in one turn and where do the cubes go?
+- **Q31** I've used four actions as the Generalist and still have one more move in mind. How does that affect my draw and infection steps?
+- **Q32** Can I get from Sydney to Los Angeles in one action without any cards or stations if neither city is panicking?
+- **Q33** At safe Atlanta I have the Atlanta and Paris cards and want to fly to safe Paris. Which card would I spend for each of Direct and Charter Flight, and where does it go?
+- **Q34** We have two unconnected cities with stations and I have no cards. How can I move between them, and what if only my destination has a station?
+- **Q35** Chicago had no panic and just suffered its first outbreak. How do we mark this, and what does it do to flights and building there?
+- **Q36** A starting station city has gone from panic 1 to 2. What happens to the piece and the board marking, and can we replace the station later?
+- **Q37** A city has reached panic 3. Can I fly in or out with either type of card flight, and what would a Drive/Ferry into it cost?
+- **Q38** I want to Drive/Ferry from a level 4 blue city into a connected level 5 yellow city, then drive back. What do I have to spend each way and am I lost on arrival?
+- **Q39** I have the right cards to fly from a collapsing city to a safe one, or from a safe city to a fallen one. Which flight or research station options survive in collapsing and fallen cities?
+- **Q40** In January I'm standing in Chennai and want to build. What can I place, what does it cost, and can I build another one there?
+- **Q41** All six research stations are out and I can pay to build in a new eligible city. Can I still build, and how would a different structure already there matter?
+- **Q42** I'm in a city with three blue and two yellow cubes. Both diseases are cured. How many actions would an ordinary player need to clear the city?
+- **Q43** I treated the last cube of an uncured disease. What changes right away and what happens if we later discover its cure before any more cubes appear?
+- **Q44** We removed the last cube of a cured disease for the first time. What do we mark now, and how does that affect later Infections and Epidemics in this game?
+- **Q45** At a station in a blue city the Generalist has four black City cards and a teammate has a fifth. How can the Generalist cure black here? What happens to the marker and existing cubes away from any Medic?
+- **Q46** I'm in Moscow with a teammate. Which cards can I give or take with one ordinary Share Knowledge action and whose agreement is needed?
+- **Q47** Can two players in different cities with stations share the card for the receiving player's city?
+- **Q48** In Chennai the Researcher holds Cairo and the Scientist holds Paris. Can the Scientist take Cairo on the Scientist’s turn with permission? Can the Researcher take Paris on the Researcher’s turn?
+- **Q49** During my turn my teammate receives an eighth card from me. When must they deal with the excess and what options do they have?
+- **Q50** The Scientist in Manila holds Manila and three black cards. A willing Researcher with Cairo waits at the Chennai station. With both cities safe, can she treat the three remaining cured red cubes in Manila, get to Chennai and cure black this turn?
+- **Q51** The Medic treats a city with three uncured red cubes and one uncured blue cube. What does one action clear?
+- **Q52** Another player just cured yellow while the Medic was standing on two yellow cubes and there are more yellow cubes elsewhere. When do the Medic's local cubes come off, and can a subsequent yellow infection or spread place cubes or cause an outbreak there?
+- **Q53** The Dispatcher wants to send a distant teammate to my location, then move their own pawn there too. How many actions and whose permission would this take, and can they order my pawn to Treat Disease there?
+- **Q54** The Dispatcher in Paris wants to Charter Flight a willing teammate from Atlanta to Lima. All three cities are safe. Which card is needed, who provides it, and whose scars and upgrades apply?
+- **Q55** The Dispatcher wants to drive a teammate into a connected fallen blue city. The teammate has two blue cards but the Dispatcher has none. Can the move go ahead?
+- **Q56** The Dispatcher moves the Medic to a city with cubes of a cured color during the Dispatcher's turn. Does clearing those cubes need another action or have to wait?
+- **Q57** We've finished actions with exactly two cards left in the Player Deck. When will the team lose to the deck running out, and can the discard pile help if there's only one card when we need to draw?
+- **Q58** After actions with seven cards I draw a City and an Epidemic. How do I draw the two, handle the Epidemic including replacement or disposal, and apply the hand limit?
+- **Q59** I draw two ordinary cards with seven already in hand, plus a character and reference card on the table. What counts, and how much do I have to get rid of before infecting?
+- **Q60** Our first Epidemic hits an empty city of a disease still in play. Walk us through what happens to the rate, the city and both parts of the Infection Deck in order.
+- **Q61** What are all the printed infection rate spaces from left to right, and how many cities do we normally infect after each of the five Epidemics?
+- **Q62** An Epidemic names a blue city already holding one blue and three black cubes. No prevention applies. What do we place and what outbreaks happen there?
+- **Q63** The bottom card in an Epidemic is for an eradicated disease. What happens to the city, the card, the rate and the discard pile?
+- **Q64** We draw two Epidemics together. Both bottom cards name empty, unprotected cities with active diseases. How do we handle the Epidemics and their cards, and what city is first at risk when infecting?
+- **Q65** We've placed our last available yellow cube and no more are required for now. Have we lost? What if we later need another during a chain reaction with more outbreaks pending?
+- **Q66** At rate three we draw Seoul for eradicated red, Paris with one active blue cube and Algiers with three cured black cubes. How do we draw, resolve and dispose of these cards in order?
+- **Q67** Algiers outbreaks in black. Cairo has three black cubes and all their other neighbors have no black cubes. Assuming no prevention or shortages, which cities receive which cubes and when, including shared neighbors and the route back to Algiers?
+- **Q68** Cairo, below panic 4, had a chain outbreak during the first Infection card. Its card comes up next with three matching cubes still there. Can it outbreak again and how do we mark each outbreak?
+- **Q69** An outbreak sends black to a blue city with three blue cubes and two black. Is there any room for it and what would happen on another black placement?
+- **Q70** Our outbreak marker was at six when a city started a chain that would take us past the end. How many more outbreaks and panic increases apply, and who chooses which cities take them?
+- **Q71** A non-isolated city already at panic 5 outbreaks again, away from anyone. What changes on the board and track?
+- **Q72** In a later month an isolated city at panic 1 outbreaks with no effect on adjacent cities. What happens to panic and the outbreaks marker?
+- **Q73** Two ordinary characters with room for scars are in a city that outbreaks without falling. A third stands next door where only a cube spreads. Who gets scarred, how are scars assigned, and are duplicates allowed?
+- **Q74** A character with one scar fills the second printed scar space. Are they lost yet, and what happens the next time they need a scar?
+- **Q75** A character with no scars is in a city when it goes from collapsing to fallen. What happens to that character, their hand and their pawn, and can we use the character again?
+- **Q76** I lose my character during my own turn with two actions left. Can I stay at a station in my city and finish my turn? What happens if there isn't a station anywhere?
+- **Q77** As a Civilian do I have abilities, relationships or upgrades? If due a scar while stations are in play, what happens to the scar, my hand, pawn and remaining actions?
+- **Q78** Can I play an Event during someone else's turn between actions, what does it cost, who decides its use and where does it go?
+- **Q79** We flipped an Infection card that will trigger an outbreak. When can I next play Remote Treatment, and what can I remove with it?
+- **Q80** I use One Quiet Night before my draws and then draw an Epidemic. Which part of the turn is skipped and when does the next player start?
+- **Q81** May we check the Player and Infection discard piles on another player's turn to see what is still in circulation?
+- **Q82** Our final required objective is met with actions left and only one Player card remaining. Do we still draw or infect? What if the last objective is met partway through a chain of outbreaks?
+- **Q83** We just lost our first January game. Which calendar slot and funding should we use next, and what do we repeat or rewind in the mission, objectives, rules and Legacy Deck?
+- **Q84** We lost our second attempt at a month before December with funding at ten. Can we try again, and what funding and reward do we take forward?
+- **Q85** We won on our second January attempt at funding six. When and with what funding do we play next, and how many Funded Events do we select?
+- **Q86** We won on the first attempt with funding already at zero. What happens to the second half of this month, our funding and our next month's bonus?
+- **Q87** Where do we record each campaign game's details and what information do we need to write down?
+- **Q88** We're packing away after a loss. Which board and hand changes reset and which written, stickered, or destroyed components carry over to setup?
+- **Q89** How many upgrades can the team take after a win or loss, can they be the same kind, and at what point should we clear the board?
+- **Q90** A station we built in Paris was moved to London before game end. Which of these cities can receive a starting station upgrade, where do we put the sticker and what happens in later setups?
+- **Q91** May we upgrade the Medic who sat out this game? How many upgrades can a participating character hold normally and as Generalist, and what happens to one we cover?
+- **Q92** We put an Unfunded Event on a City card. Can we put on a second sticker, use both functions with one play, or lose access to it in a zero-funding game?
+- **Q93** We eradicated blue last month but only cured it this game. Red was eradicated this game and has no mutations yet. Which disease can we upgrade now, where does the sticker go and can we start with Easier Agents?
+- **Q94** I have five matching cards outside any station. How do Common Structure and then Efficient to Sequence change where, when and at what action cost I may cure this disease?
+- **Q95** Can a Scientist with three matching cards cure a disease with Easier Agents? How does the Overcautious scar affect that calculation?
+- **Q96** A disease already has its fourth positive mutation from earlier games but isn't cured yet this game. What does an ordinary Treat action remove in a city with three cubes of this color and one other color?
+- **Q97** I have the Grizzled upgrade. What happens to me if my city outbreaks while safe compared with when the outbreak makes the city fall?
+- **Q98** With Flexible I want a discarded red City card and have a blue and another red City card. How can I get the card back and where does it come from?
+- **Q99** With Forecaster, which cards can I inspect and when, if the infection rate is four?
+- **Q100** How many cards can I keep with Archive Access, and how would gaining Insomniac change that?
+- **Q101** With Local Connections, can I treat an adjacent city twice this turn, and can I use it to reach a city two links away?
+- **Q102** With Pilot, what do I have to do with the destination card on a Direct Flight, and does this let me fly into a rioting city?
+- **Q103** If I play Experimental Program, where may I use it and how many cubes can I remove?
+- **Q104** At infection rate three, how much does Trending Data let us see and can we rearrange what we see?
+- **Q105** I'm playing Grassroots Program. Can my teammates contribute cards and how many cubes of what colors can we remove from which cities?
+- **Q106** How does Fear of Small Planes affect traveling between two research stations when my hand is empty?
+- **Q107** With Obsessed I have six cards when my actions end and five when my turn ends. Do I discard, and what if I ended the turn with six?
+- **Q108** My PTSD scar was gained in Europe. How do I record that and how does the penalty differ between starting there and entering halfway through my turn?
+- **Q109** With Regretful, what happens when I leave a city with two red and one blue cube compared with leaving one with three red cubes?
+- **Q110** I have Germophobic. What happens when I enter a station city with cards in hand, and can I enter empty-handed?
+- **Q111** With Intimidated, how many actions will I spend treating two uncured cubes separately in a level 3 city?
+- **Q112** Another player reveals two Epidemics at once. I have Demoralized and three cards. What do I lose?
+- **Q113** We spotted a small rules slip after packing up. Should we replay? What can we do if a mistake instead made the entire game much harder or much easier?
+- **Q114** Besides decks, pawns, Character and Reference cards, disease cubes and stations, what board, markers, token, Civilian cards, dossiers, stickers and packages should be in the box, and how many of each?
+- **Q115** What months does the printed campaign span and how many campaign games are scheduled at minimum and maximum?
+- **Q116** Can we choose Funded Events after seeing the seeded infections? Can we wait until we see our initial hands?
+- **Q117** For a PTSD scar, what regions are marked on the printed map?
+- **Q118** After reaching panic 2, how do we mark subsequent outbreaks up through level 5? Does the move from 2 to 3 create another penalty?
+- **Q119** A starting city's station was relocated before panic hit 2. Does the original site regain its station next setup?
+- **Q120** Can the Researcher in Atlanta, on their own turn, give a willing teammate there the Cairo card or a plain Funded Event instead?
+- **Q121** Can the Dispatcher move a willing teammate in one action to an unoccupied, unconnected city if neither city has a station and the Dispatcher has no cards or upgrades?
+- **Q122** The Dispatcher moves another player by Direct Flight between safe cities. If only the passenger has Pilot, who spends what? What if only the Dispatcher has Pilot?
+- **Q123** Can the Dispatcher send a willing teammate to another pawn already in a fallen city without paying two cards? What does it cost and is the teammate lost?
+- **Q124** An Epidemic hits an isolated city in a later game with three matching cubes. The supply is empty and the outbreak cannot affect neighbors. What happens to the city below panic 5, the outbreaks track and the game?
+- **Q125** An Epidemic hits a city with two matching cubes while one remains in supply. With unprotected empty neighbors, when exactly do we lose?
+- **Q126** After drawing a single Epidemic, may I use Remote Treatment before its bottom card is drawn or before Intensify? What about after resolution but before regular infections?
+- **Q127** Experimental Program removes the last cube of a cured disease on another player's turn. Does eradication have to wait for a Treat action?
+- **Q128** An Epidemic's bottom card names the Medic's city for a cured but still circulating disease. What happens to the city, rate and Infection cards?
+- **Q129** An Infection would put a third uncured blue cube in the Medic's city. Is the placement prevented or automatically cleared?
+- **Q130** Can an ordinary player with five matching City cards discover a cure without a station before any mutations?
+- **Q131** After a previous eradication, can matching cubes be seeded again next game? What happens to the cure, disease name and mutations?
+- **Q132** An isolated city's outbreak cannot affect any neighbors. Does a character there with an open scar slot still take a scar if the city stays below level 5?
+- **Q133** Can we spend both upgrades on one unmutated disease eradicated this game, assuming stickers are available? Which levels?
+- **Q134** During an unresolved Infection card I gain Insomniac while holding seven cards and no other modifiers. Can I wait until my turn or play an Event to reduce my hand right now?
+- **Q135** All six stations are out. If we relocate a starting station to build elsewhere, with no rioting or station upgrade, which site gets the free station next game?
+- **Q136** A non-isolated city has three black cubes, the black supply is empty and outbreaks stand at seven. Its black Infection card comes up. Does the city have an eighth outbreak or lose first for lack of a cube, and does its panic rise from 0?
+- **Q137** An Epidemic names a city with three cubes of another color but none matching. Only two matching cubes remain in supply. Can the other cubes make up the difference? Do we Intensify?
+- **Q138** After drawing two Epidemics together, when can we play Remote Treatment to avoid the expected outbreak in the second bottom city? Can we play it between these Epidemics?
+- **Q139** A Cairo outbreak triggers Algiers and Istanbul, both full of black cubes. They are connected to each other. Once Algiers has chained on this card, can the Istanbul chain add another cube to Algiers or cause it to outbreak again?
+- **Q140** With Archive Access and two Insomniac scars, what is my hand limit? If I'm at it when the Researcher gives me a City card in our shared city during their turn, what must I do and when?
+- **Q141** A level 5 city outbreaks while a new character with scar space stands there. Is that character lost, scarred or unaffected?
+- **Q142** How many pawns and Reference cards come in the box, and how do they correspond to the player colors?
+- **Q143** I drew an Epidemic and a City card. The Epidemic outbreak gives me Insomniac with seven cards now in hand. When do I reduce my hand and can I use an Event?
+- **Q144** How many positive mutation stickers of each level are shown on the starting sheet?
+- **Q145** What other upgrade stickers are shown on the initial sheet? Give the counts for character upgrades, Unfunded Events and starting stations.
+- **Q146** How many scar stickers are pictured, and which have multiple copies?
+- **Q147** On the illustrated starting sheet, how many stickers mark each panic level, and how many mark destroyed stations?
+- **Q148** The Dispatcher in a rioting city wants to use his Tokyo card to fly a willing pawn directly from stable Paris to empty, stable Tokyo. Does the Dispatcher's location prevent the move?
+- **Q149** The Dispatcher uses the occupied-city option to send a willing Germophobic teammate holding cards into a station city with a third pawn. The Dispatcher has no scars. Who discards?
+- **Q150** Which fields are printed on a character's Service Record, and does it replace the Game Calendar?
+- **Q151** Can we use both upgrade choices for Unfunded Events? Can one replace a sticker already on a City card, as with a character upgrade, or what cards are eligible?
+- **Q152** The second of two Epidemics drawn together turns up an eradicated disease. What happens to that Infection card during the Epidemic and during regular infections if no Events are played? Does it count toward the rate?
+- **Q153** In the first January game, can the first regular two-card draw include one Epidemic? Could it include two? How could two turn up together later if nothing changes the deck?
+- **Q154** We moved the station piece away from Atlanta to build elsewhere. Can the printed starting station symbol alone support a Shuttle Flight or an ordinary cure in Atlanta later this game?
+- **Q155** Panic reaches level 2 in a city with a temporary station but no starting station mark. What happens to the piece? Do we add a destroyed station sticker?
+- **Q156** The Medic is in Paris when an outbreak in Algiers would send a cured black cube there. Does he stop it, and does he protect neighboring cities too?
+- **Q157** Our Medic has the Intimidated scar and one action left in a rioting city. Can he clear three uncured red cubes there? What if another player cures red while he stays there?
+- **Q158** Red is eradicated. A black outbreak would put a black cube in a red city. Does red's eradication protect that city?
+- **Q159** I have enough cards for Efficient to Sequence during someone else's turn. Do I have to cure immediately, and can the active player make me discard the cards?
+- **Q160** I have Intimidated and Local Connections. What does a remote Treat in a connected rioting city cost from a calm city, and what if only my own city is rioting?
+- **Q161** The Researcher in Atlanta holds a Lima card bearing Experimental Program. Can the Medic there take it and later play its Event, or does sharing it commit the card to use as a City card?
+- **Q162** A player with Demoralized holds seven cards and draws an Epidemic with a City card. Can they play an Event instead of making the scar’s discard? If they discard one and nothing else changes their hand, do they also owe a hand-limit discard?
+- **Q163** After a spill and sorting, what card code should be showing on top of the Legacy Deck before first setup?
+- **Q164** The Researcher, Scientist and Generalist are together. Can the Generalist use her extra action to pass a card from the Researcher’s hand straight to the Scientist?
+- **Q165** Can the Scientist take two different black cards from a willing Researcher in one Share Knowledge action, or take them one at a time on the same turn?
+- **Q166** Does Forecaster let its holder put the two inspected Infection cards back in a different order?
+- **Q167** At rate three, we finished resolving the first regular Infection card. Can I play One Quiet Night now? Which infections would it skip?
+- **Q168** With Pilot, can I fly from calm Manila to calm Chennai by Charter Flight using Manila and keep that card?
+- **Q169** In the printed setup, what comes immediately after the mission briefing, before placing the outbreaks and cure markers and objectives? Do we finish preparing the Player Deck before or after selecting characters?
+- **Q170** My character has two scars and is at the Paris station. Paris has panic 1 and the only other station is in Chennai. Paris outbreaks without a chain or game end. Can the replacement Civilian stay in Paris, and why?
+- **Q171** With the initial January card pool, four Funded Events and only regular two-card draws, at which player counts can a single draw cross two piles and contain two Epidemics? At which card positions?

@@ -1,0 +1,31 @@
+{
+ "requested": {
+  "model": "default inherited",
+  "reasoning_effort": "inherited",
+  "fork_turns": "none"
+ },
+ "reader_instruction_template": "You are an independent rules-summary reader in a blind evaluation.\nRead ONLY these two input files:\nPATH/summary-snapshot.md\nPATH/questions.json\nDo not read any authoritative rulebook, extracted text, answer key, manifest, prior responses, other files, parent history or web links. Do not browse. Use only the supplied summary as evidence, not prior game knowledge. Do not communicate with other readers or use other agents.\nAnswer every question including every requested part. If a requested fact is absent explicitly identify that part as unsupported. Do not guess. For each give id, answer, support (supported, partial or unsupported), evidence (a short quote or section from the summary). Include calculations, explicit examples or table values when requested. Use concise complete answers. Check each answer against every part of the corresponding question before finalizing, including named examples, timing, qualifications and exceptions. Include actual requested details in the answer even if evidence names the section.\nSave valid JSON to PATH/reader-X.json with top-level fields reader, inputs_read and answers (array). Read only those two inputs and write only the assigned output. For a large bank, work in manageable chunks using an in-memory list or append to assigned output, preserving every ID once. Do not evaluate or improve the summary. Return count only.",
+ "readers": [
+  {
+   "role": "reader-a",
+   "task": "blind02a",
+   "actual_model": null,
+   "actual_reasoning_effort": null,
+   "response": {
+    "path": "docs/quality/summary-qa/gloomhaven/2026-12-12-rules-evals-001/iteration-02/reader-a.json",
+    "sha256": "c3a387f6520b0438e27699f3500663177dd073363b312e1553962a8849c86d60"
+   }
+  },
+  {
+   "role": "reader-b",
+   "task": "blind02b",
+   "actual_model": null,
+   "actual_reasoning_effort": null,
+   "response": {
+    "path": "docs/quality/summary-qa/gloomhaven/2026-12-12-rules-evals-001/iteration-02/reader-b.json",
+    "sha256": "86853c650068b52239e71de1f29dc5306129cf2977ade6502c3ce258434be3ca"
+   }
+  }
+ ],
+ "verification": "Fresh no-history tasks with identical reader instructions except path. Tool reported task identities only. Actual model and effort unconfirmed. File restrictions by instruction, no additional filesystem isolation."
+}

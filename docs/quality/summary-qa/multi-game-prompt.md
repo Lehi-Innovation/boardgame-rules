@@ -1,30 +1,36 @@
 # Coordinator prompt for rules summary QA across games
 
-Replace the game list below, then paste the entire text block into a new local Codex chat. The prompt authorizes creating separate game chats and following them through completion. It does not authorize Git commits or pushes.
+Choose a list or an ongoing queue below, then paste the text block into a local Codex chat. The prompt authorizes creating and coordinating game chats through completion. Git commits and pushes require separate instructions.
 
 ```text
-Coordinate the rules-summary QA process below across these games. Create one
-separate local Codex chat per game and work until the selected games reach the
-completion criteria. Do the work, rather than stopping after a plan or dispatch.
+Coordinate the rules-summary QA process in a rolling queue. Create one separate
+local Codex chat per game. Continue until the selected games finish or I stop
+the queue.
 
-GAMES:
-- <game name or collection slug>
-- <game name or collection slug>
+GAMES (choose one)
+- <list of game names or collection slugs>
+- Ongoing until I say stop. Start with docs/quality/top200.yaml in rank order,
+  then other catalog games with usable local sources. Skip previously assigned
+  games unless I ask for a revisit. Record unsuitable sources for later recovery.
 
 SETTINGS:
 - Repository: /home/jonny/projects/boardgame-rules
-- Maximum active game chats: 3; queue additional games.
-- Game-chat model: gpt-6.1-sol, high reasoning effort.
-- Blind reader model: gpt-6-luna, high reasoning effort.
-- Question/source reviewers: gpt-6.1-sol, high reasoning effort.
-- Scope: each game's complete base/core rules. Record excluded optional modes
-  and expansions; do not silently omit difficult core sections.
+- Keep up to three games active. Before each new assignment, count all active
+  games, including those awaiting a retest. If a lower limit takes effect,
+  let games in progress finish and wait until the count falls below the limit.
+  Fill openings individually, checking the count after each dispatch.
+- Use the requested model and effort when specified. Otherwise use consistent
+  inherited defaults. Distinguish requested settings from confirmed runtime data.
+- Cover the complete supplied rules and included variants. Record missing
+  sources and excluded modes or expansions explicitly.
 - Use the Rules Eval discovery loop for every bank. There is no question quota.
 - Do not commit or push unless I separately request it.
 
 LOCAL REFERENCES
 Read these before dispatching, and give their absolute paths to every game chat:
 /home/jonny/projects/boardgame-rules/CLAUDE.md
+/home/jonny/projects/boardgame-rules/docs/rules-evals/README.md
+/home/jonny/projects/boardgame-rules/docs/rules-evals/history.md
 /home/jonny/projects/boardgame-rules/docs/quality/summary-qa/README.md
 
 Use this completed example for artifacts and methodology, not a question quota:
@@ -33,7 +39,7 @@ Use this completed example for artifacts and methodology, not a question quota:
 AUTHORIZATION AND CHAT COORDINATION
 I explicitly authorize you to create the game chats, launch their reader and
 reviewer subagents, and send continuation or corrective messages to the game
-chats created for this batch. Use real separate chats for games, not merely
+chats created for this queue. Use real separate chats for games, not merely
 subagents in this coordinator chat. Readers and reviewers within a game should
 be subagents of its game chat, not additional sidebar chats.
 
@@ -48,12 +54,23 @@ Check for an existing active owner of a requested game; queue that game rather
 than starting a conflicting editor. If a name cannot be resolved uniquely from
 the catalog, ask only for the missing identification while continuing other games.
 
-Create a persistent batch goal and have each game chat create a persistent goal
-for its assigned objective. Do not set an arbitrary token budget. Keep a batch
-manifest under docs/quality/summary-qa/batches/<unique-run-id>/ recording each
-game, chat/host IDs, assigned paths, status, question count, final reader scores,
-source-audit outcome, report path, and any blocking reason. Reuse recorded chats
-when resuming this batch rather than dispatching duplicates.
+Keep a manifest under docs/quality/summary-qa/batches/<unique-run-id>/ with
+assigned paths, start and finish timestamps including offset, method version,
+status, counts, scores, audit, report link and any blocker. Keep private host
+and chat IDs in the local sessions.lock file. Reconcile the live sessions and
+saved assignments before resuming. Reuse active work. Count a game waiting on
+a required retest as active. If a game needs external input, record exactly what
+is missing, leave it incomplete and fill its slot while the queue is open.
+Before each dispatch check whether the user has closed the queue. If the user
+wants current games to finish, record the cutoff time and active games, disable
+new assignments and finish those games including repairs, retests and catalog
+checks. Preserve progress and stop active work only if the user requests that.
+
+Review findings as games finish. Update the workflow when a gap can recur.
+Maintain docs/rules-evals/history.md with dated changes, reasons, affected
+versions and specific recheck instructions. Record each game's method in the run
+list. Keep old results and link a later review separately. Tell active workers
+about relevant changes. Credit the new method only when its evidence exists.
 
 Creation is asynchronous: wait for actual worker progress. Monitor using compact
 wait_threads snapshots with cursors and bounded waits. Inspect a chat in detail
@@ -89,16 +106,16 @@ explicitly in its initial prompt, then include all the following requirements.
    complete rounds add no new cases. Any addition, including a new unresolved
    question, resets the count. Map every core procedural passage. Then have a fresh
    source/coverage reviewer challenge the bank and key, without seeing the summary
-   or reader outputs. If it finds a real gap, add it and repeat the stopping check.
+   or reader outputs. Have it verify the visual inventory and scenario premises
+   in the Rules Eval guide. If it finds a real gap, reopen the stopping check.
    Heat's 47 questions illustrate one game. Choose coverage by rule and interaction.
 
 5. Freeze the complete bank and key. Run two fresh blind reader subagents
-   using gpt-6-luna/high. Use fork_turns="none" and explicitly select the
-   model and reasoning effort.
+   with fork_turns="none" and the same settings.
    Give each only a frozen summary snapshot and question file, using the guide's
    reader prompt. Exclude sources, keys, earlier responses, grades, reviewer
    findings, parent history, browsing and prior game knowledge. Verify actual
-   models from runtime metadata; never silently substitute another model.
+   settings from runtime metadata where available. Disclose unconfirmed values.
 
 6. Compare every requested part of every answer against the fixed source-backed
    key. Record correct, partial and incorrect separately, with per-question
@@ -146,11 +163,12 @@ reset or discard other work. These constraints override generic shared-file
 regeneration steps in the guide. If another process changes an assigned source
 or summary unexpectedly, preserve the evidence and coordinate before overwriting.
 
-Keep shared catalog/audit updates in this coordinator chat. After workers finish,
-record only the completed games' actual independent source verdicts through the
-repository workflow. Stamp only their summaries and handle index/manifest
-regeneration sequentially, preserving unrelated changes. If stamping changes the
-tested summary bytes, send it back for a final test of that exact version.
+Keep shared catalog and audit updates in this coordinator chat. As each worker
+finishes, inspect the evidence, record its actual independent source verdict
+and stamp only that game. If the file changes, have the same game chat arrange
+new readers and a source audit of those exact bytes. Once verified, release the
+slot and launch the next game. Serialize shared index and manifest updates,
+preserving unrelated changes. Run collection checks alongside ongoing work.
 
 Validate each changed summary and its artifacts. Use temporary regenerated files
 or targeted comparisons when the checkout contains unrelated work; do not rewrite
@@ -159,16 +177,14 @@ of hiding it or attributing another game's failure to a completed worker.
 
 COMPLETION AND REPORTING
 A game is complete only when its coverage stopping rule and independent coverage
-review hold, both final Luna readers score N/N on the full unchanged bank, the
+review hold, both final readers score N/N on the full unchanged bank, the
 independent source audit is PASS, and saved evidence verifies the exact canonical
-summary, source/key integrity, reader models, and relevant repository checks.
-Treat a partial or missing result as incomplete. Mark persistent goals complete
-only after inspecting that evidence; use the host's actual blocked-goal rules
-when progress genuinely requires external input rather than inventing a pass.
+summary, source/key integrity, reader provenance and relevant repository checks.
+Treat a partial or missing result as incomplete.
 
 Report a table of game, question count, iterations, both reader scores, source
 audit, status, and links to its chat and final report. Include concrete blockers
-for unfinished games and a batch report with evidence paths. Describe coverage
+for unfinished games and a rolling report with evidence paths. Describe coverage
 as working saturation within each documented source/scope, not a proof of every
 conceivable scenario or an exhaustive model-accuracy claim. Keep working until
 every game is complete or genuinely awaiting identified external input.

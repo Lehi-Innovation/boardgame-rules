@@ -1,0 +1,152 @@
+# Great Western Trail questions
+
+- **Q001** What player counts and minimum age does this rulebook cover? What do we aim to achieve on repeated trips, and what job does each kind of worker do?
+- **Q002** Before shuffling the numbered tiles, how many of each worker, hazard and teepee kind should we have? How do we make the Kansas City supply?
+- **Q003** How do I identify my cards and which cattle make up a player's initial herd, with what counts, colors and breeding values? Do they have VP, and how do we prepare the first hand?
+- **Q004** How many of each market breed go in the stack? What are their colors, breeding values and point values?
+- **Q005** How do we set out the station masters and neutral buildings the first time and in later games?
+- **Q006** Which pile seeds the hazards and teepees, which spaces do they fill, how many placements do we make, and what happens if a hazard section fills during setup?
+- **Q007** Where do the job token and starting workers go? Which backs do we use and how many workers are out at each count?
+- **Q008** Which tiles go in the six foresight spaces at any count and which side is visible?
+- **Q009** Where do the market stack and display go? How many do we show at each count and how are they arranged, including missing colors?
+- **Q010** How do we set up both kinds of objectives, including spare cards?
+- **Q011** Which coins form the bank, who starts with how much money and in what direction do we play? What if the bank runs out?
+- **Q012** How do I prepare my board for the player count, and where do my discs, engine, certificate marker and cattleman go?
+- **Q013** How do we set out private buildings in learning games and in the randomized option? Can I set my own faces or flip one midgame?
+- **Q014** What is the normal sequence of my turn? Do I use locations I pass? How does my very first turn work if another player already occupies my preferred starting tile?
+- **Q015** Can I stay put, stop short, turn back at a fork, end in a gap, share a tile or move through Kansas City? What counts as a step?
+- **Q016** At each player count what is the starting step allowance, and how do the two movement discs change it and reward me?
+- **Q017** Who pays whom and when for green, black or combined hands on the way or at the destination? What are the rates at each count?
+- **Q018** In a four-player game I have $2 and cross a green-hand hazard then a black-hand hazard. What do I pay for each? Can I keep moving if broke, and what if I later receive cash at a stop where I underpaid? Can I underpay other costs too?
+- **Q019** On a neutral or my own building, how do dividers and slashes affect which actions I can perform, in what order and how often? When can I take a substitute action, and what if both circles are open?
+- **Q020** Whose action is printed beside a risk building space, and when can it be combined with other actions? Can a visitor to a rival, hazard or teepee use locals or double an auxiliary?
+- **Q021** How do I read requirement and reward colors, matching cattle and discards? Can I use the same action twice if I have two sets, or decline part of a reward including cash?
+- **Q022** What cards belong to my deck? Which personal piles may I inspect? When do I reshuffle if my last draw empties the stack?
+- **Q023** When and how far must I refill, including after Kansas City or after thinning my deck below the hand limit? Is there a minimum deck size?
+- **Q024** Which auxiliary rows start open? What do the money and card rows do as singles and doubles, and in what order?
+- **Q025** With a single-or-double gear, how many empty circles do I need? May I choose a single, split a double between two rows or pay one cost for double benefit?
+- **Q026** At two temporary certificates with a limit of three, what would a single or double certificate auxiliary require and yield? What if already at the limit?
+- **Q027** How far can I move with a paid forward engine auxiliary as a single or double? Can I stop early and pay less?
+- **Q028** How does the card-removal auxiliary work singly and doubled? May I remove an objective or cards from my discard?
+- **Q029** How do occupied track spaces and turnouts affect a required reverse move? What if I can only go back one of the two required spaces, or am at start? Which way does the engine face?
+- **Q030** At neutral A what discard earns cash, which workers are eligible and how do the two hire symbols affect what I pay?
+- **Q031** How many workers do I start with, where does a hire go, and can I use a newly triggered action to help fund another hire or save it? What if my row is full?
+- **Q032** What do the fourth and sixth slots in the cowboy and craftsman rows offer when filled? How does construction there differ from B?
+- **Q033** At B, which discard could fund construction, where can I build from scratch and how do I check the workers and price?
+- **Q034** Can I replace a one-craftsman building with a four-craftsman one at B? Whose building qualifies, what is required and what happens to the old tile?
+- **Q035** Can I take both a certificate and an objective at C and still use my engineers? How far can I move?
+- **Q036** With the normal objective action what can I take, where does it go, and when is the display refilled? What if the stack or display runs out?
+- **Q037** From track 1 with three engineers and only space 3 blocked ahead, can I reach 5 or the turnout after 4? How does the switch work, what if a turnout is occupied, and where can engines share?
+- **Q038** Can I pass through a turnout to upgrade, or stop, upgrade and continue the same move? What do I pay and place, and how do prior upgrades affect me?
+- **Q039** For deliveries and station upgrades, how do the corner colors restrict my disc choice? What if only dark-corner sources remain?
+- **Q040** If I must supply a delivery or station disc and have none left or cannot afford any, but have discs on stations, what do I use?
+- **Q041** If a station master tile remains when I upgrade, how and when can I claim it, what happens to the worker and can the vacated action trigger again?
+- **Q042** What might the top and bottom of a station master tile provide? When do the effects apply?
+- **Q043** What sequence is required when my engine reaches 39? Can I upgrade twice and use the money for either upgrade?
+- **Q044** What can I combine at D? If I trade there, which teepee can I take, who pays what and what if the trade area is empty?
+- **Q045** What cash action is at E? Which cattle can I buy, where do they go and how may I divide my cowboys or use them to change the market?
+- **Q046** What are all the printed combinations of cowboys, total price and quantity for value-3 cattle, West Highlands and Texas Longhorns?
+- **Q047** At F can I cash in two different breeds of equal value? What exactly pays, and how does hazard removal work there and with a costless icon? What if all three sections are empty?
+- **Q048** Can G let me move the engine twice? Which actions does it give, and how far and at what cost could I move?
+- **Q049** How much does 1a pay and how does 7b set engine range? How do I decide what counts as in the woods, including the building I'm using?
+- **Q050** At 2a on the risk space showing any cattle for a certificate step, which three actions could I use, and could the cash fund purchases right away?
+- **Q051** What discard does 3a pay for, how much, and how far can it move me? On any private building's cattleman move, whose limit applies, do hands still charge, and what happens on arrival, including the timing of my next refill?
+- **Q052** How much is removal at 4a, and how far can I move my cattleman with its other action?
+- **Q053** At 5a can I hire an engineer, then count that new hire for the train action? How does the hiring price change?
+- **Q054** What can I cash in at 6a and which auxiliary use can accompany it?
+- **Q055** At 7a I have three blue and two green teepees and my marker at 2 with a limit of 3. How much can I gain and do I return any tiles?
+- **Q056** What are the options and separate train range on 8a?
+- **Q057** What independent train action does 9a give, and how do I set the city limit for an extraordinary delivery? Do I collect income or show and discard my hand?
+- **Q058** In an extraordinary delivery what changes about repeat cities, disc placement, triggered actions, transport and a turnout upgrade?
+- **Q059** How does 10a affect certificates, and can its cattleman move reach Kansas City this turn?
+- **Q060** What are the two exchanges on 1b, including what becomes of the card?
+- **Q061** Which cattle do I need for both actions at 2b, and what does each buy me?
+- **Q062** Can I use a double auxiliary and then go to another location with 3b? How far?
+- **Q063** At 4b how many cards may I draw and must I discard, and how far may I move my cattleman?
+- **Q064** At 5b what determines my certificate gain and my income?
+- **Q065** With cards still in the stack, what do I spend and receive at 6b if I choose a displayed objective, how do I handle both the card and the display and when could I play it?
+- **Q066** Which buildings can 8b copy, how many at once and what if a vacant space or another location intervenes? Does it copy an attached risk action?
+- **Q067** With 9b must my engine be on a turnout, and which stations may I upgrade? Which normal costs and restrictions still apply?
+- **Q068** What are the distinct actions at 10b and the limits on each move?
+- **Q069** Could I use an auxiliary instead of Kansas City? What must I do there, in what order, and how many foresight tiles do I use?
+- **Q070** Where do foresight teepees and hazards go when earlier spaces are vacant? What if their sections are full?
+- **Q071** Can a foresight worker fill an old gap left by a hire? Which columns are used for each player count and when does the job token move?
+- **Q072** When a yellow arrow is crossed what do I do, including at or above the target or if the market stack runs out?
+- **Q073** With a five-card limit and a hand of two Dutch Belts, Brown Swiss, Holstein and an objective, three temporary and one permanent certificate, I spend two temporary. Could I save some or all certificates instead? What do I reveal, collect and discard? What counts for delivery and what remains for later trips?
+- **Q074** Which cities can I choose on a normal delivery? Can I pick a lower value, a city an opponent used or a repeat of my own, and how do discs stack?
+- **Q075** What does each delivery to Kansas City itself gain or cost now and at scoring? Can I deliver there at zero?
+- **Q076** What does clearing each hand-limit disc cost, what if I can't pay and how does this affect the very next refill after income?
+- **Q077** What's my initial temporary certificate limit, and how does clearing the 4 and 6 spaces in either order change it?
+- **Q078** When do green city arrows give points or actions? If I complete two objective arrows together, how do I carry out the printed delivery instructions with cards available?
+- **Q079** When and how is normal transport calculated? Does engine position prevent delivery? What if the nose is level with or past the crest?
+- **Q080** After a normal delivery, where does my cattleman go, what do I do with foresight and when do I refill my hand and move again?
+- **Q081** When, and on whose turn, may I play one or more objectives? Can I interrupt an action or play one drawn in C? Where do played cards go, and can I save the effect or leave cards unplayed?
+- **Q082** If I use a movement objective before A or after using a location in B, how far can I go, what fees do I pay, can I use the new location or enter Kansas City and what happens next?
+- **Q083** Apart from moving my cattleman, which immediate actions can objectives show and what are the limits?
+- **Q084** What triggers the end? Who gets the token and how much is it worth? How many Kansas City visits are typical and is that number binding?
+- **Q085** I fill the last job space in foresight 2. What if 3 shows a worker and a teepee, or two workers? How do I finish?
+- **Q086** Who still has a turn after the trigger, and how do players resolve Kansas City on those turns?
+- **Q087** On a remaining final turn may I hire in the bottom job row at A?
+- **Q088** How do I score $14 and my private buildings? Do unbuilt and replaced tiles count?
+- **Q089** I have discs on San Diego and Sacramento but none on El Paso or San Francisco. Which points do these two unlock? Could penalties make my overall city score negative?
+- **Q090** How much do I score for a station whose master someone else took? What if I moved my disc away? How do collected hazards score on their own?
+- **Q091** How do I score cattle, including duplicates in different parts of my deck and cards removed earlier?
+- **Q092** What happens to each unplayed objective still in my deck at scoring? Can I drop one already played, take a final immediate action or get partial credit? How does my starting objective differ?
+- **Q093** What exactly can the different objective task symbols require, and where must the things be at scoring?
+- **Q094** I have two committed San Francisco objectives each showing only that city and worth +5 or −3, and only one disc there. What do they score together? Can other matching tasks be shared, including with station masters or normal points?
+- **Q095** How do the worker station master and the separate worker-row category each score printed, hired and appointed workers?
+- **Q096** My objective area has five cards after final choices, including my starter, failures and newly added cards. What is the objective station master worth?
+- **Q097** How do the hazard, teepee and certificate station master bonuses work? Do leftovers, mixed types, spent certificates or the tile’s own certificate count?
+- **Q098** When do we total the scores, how many categories are there, and how do we determine the winner and resolve ties?
+- **Q099** Which printed city values and corner colors run from Kansas City through San Francisco? How much is each San Francisco disc worth?
+- **Q100** Which neighboring city pairs show objectives or positive or negative arrow points, and which points belong to a city alone?
+- **Q101** For private buildings 1 through 10 what craftsman counts and VP are printed on each face? Which show tolls?
+- **Q102** Can I put 10a straight on an empty space if I have plenty of money? What could let me build it instead?
+- **Q103** Counting the printed engineer as slot 1, which actions appear in slots 2 through 6 and when do they fire?
+- **Q104** How are the station masters' top effects paired with scoring conditions? Which ones give permanent certificates?
+- **Q105** How does the example discard of any one cattle for a certificate step differ from the gray 1 discard with a step and a coin? At my certificate cap can I still take the coin?
+- **Q106** If my Santa Fe delivery completes two objective arrows with a single card left in the display and an empty stack, do I skip the first, invent another or still take one?
+- **Q107** In what order do the money spaces for teepees fill? Is taking a teepee priced by its color, its hand or its space?
+- **Q108** Can I use the $3 movement-disc reward to afford the upgrade I'm making at a station? If I take a hand disc instead, which charges apply?
+- **Q109** After all objective cards have gone, can I still use 6b for money? What must I spend and what can I take?
+- **Q110** Can I trade for a teepee or remove a hazard under another player's cattleman? Does the vacated space still cost a step to cross?
+- **Q111** At 5a my engineer row is full. With funds and an available station master in reach, can I advance first, give up the last engineer for a station master, then use the discounted hire on that row? Does its immediate action fire again?
+- **Q112** At 5a if a newly hired engineer counts for my advance, can I then appoint that very engineer on upgrading at the stop with an available master? Must I shorten the move?
+- **Q113** After using my last cards I enter Kansas City via 10b with no certificates. What income and delivery do I get, and when do I draw? Could certificates help with a hand of only objectives?
+- **Q114** I have $4 after income and only dark-corner spaces left, including a free one. Can the $6 Kansas City payment fund clearing a $5 hand disc on that delivery?
+- **Q115** If the station-disc fallback is needed, can I take my city disc instead or use a station disc under another player's? What happens to station points, my appointed worker, master tile and permanent certificate when my disc leaves?
+- **Q116** If an opponent later stacks on top of my Wichita disc, do I still have the Topeka–Wichita link with my own Topeka disc? What does it score and does their placement give me another action?
+- **Q117** If I decline to upgrade when I stop, can I pay next turn just by staying there, or try again if I return? Can I upgrade with only printed workers and take the master later?
+- **Q118** At G I use the engine action first and clear the last disc of an auxiliary row by upgrading at a station. Can G's remaining action use that double immediately?
+- **Q119** With only an objective left in hand and a fully unlocked removal row, can I use a double gear to back two and box just that objective?
+- **Q120** My marker is capped at 3. Can I use the single certificate auxiliary to back onto a turnout and clear the 4 disc by upgrading? Can the certificate gain then use that space?
+- **Q121** At 9a I reverse from 5 just onto the free turnout between 4 and 5. Can I deliver to Kansas City, add certificates to reach Topeka instead, or use delivery cash for the station?
+- **Q122** In B I draw a gear objective during my double cycle. Can I play it before discarding, or immediately afterward if kept? Does its auxiliary replace other local actions I still have?
+- **Q123** I have $5 after earning income of $5, no white discs left, a free dark source available and my engine at the start. Can I spend all $5 on a hand-space disc for my first Wichita delivery?
+- **Q124** Can foresight 2 have a nonworker choice in another player's remaining final Kansas City visit? How does that affect 2 and 3?
+- **Q125** Counting from the top including setup, which completed job rows have special arrows and what do they do?
+- **Q126** My engine is on the turnout between 4 and 5. What does normal transport cost to Albuquerque, Santa Fe or Wichita, and does the cross behind the nose count?
+- **Q127** How many stations are there and which start with a master? Can I score for the station at 39 without getting a master there?
+- **Q128** In the a-side setup I open on B with a Dutch Belt. Can I build 3a on an empty risk site with my starting workforce, and do I get its movement or risk action now?
+- **Q129** What are the base hire costs in the top five job rows and the bottom two, in order? Which rows are available to hire from immediately at setup?
+- **Q130** What corner color, upgrade payment and endgame value apply at the first station between track 4 and 5?
+- **Q131** I drew an objective during a double card exchange. Can I discard that very card as part of the exchange? If I keep it, could it pay for a later discard showing any cattle?
+- **Q132** Which of my fourteen starting disc spaces have white corners and which have dark ones? If I still have white sources, can I clear a hand disc for an eligible Santa Fe or Albuquerque delivery?
+- **Q133** After paying transport on an ordinary delivery to a city ahead, where does my engine finish? Does it travel with the cattle?
+- **Q134** What does the illustrated starting objective with the multicolored 3, brown 4 and building require? What is its own score for completing it or falling short?
+- **Q135** My only remaining disc on my board is a hand-limit disc and I have enough money for both it and transport. May I move a station disc to my delivery city to save $5?
+- **Q136** I used my only cowboy to buy the last face-up market card. The market stack still has cards. Is there an immediate automatic refill? When can more cattle appear?
+- **Q137** I have a full hand of four and three cowboys. With plenty of cards in my stack, can I use 4b to draw two cards now? How do I handle the hand limit during that action?
+- **Q138** In what order do we draw our opening hands, deal starting objectives, determine who goes first and distribute starting money?
+- **Q139** Both certificate spaces are clear and my marker is at 4. I use the one-step action at C in full. Where does it land and how many temporary certificates do I now have?
+- **Q140** With discs still on white-corner spaces of my board, at which of the five master stations could I clear a hand-limit disc and take the master in one upgrade? Assume a legal stop, funds, an available tile, an eligible worker and no prior upgrade. What would I pay, how do I claim the tile and what is the station worth? How do its cost and points compare to the preceding station?
+- **Q141** We know I previously upgraded a station but later had to move its disc to a city. If I stop there again, can I upgrade the station a second time?
+- **Q142** Only the three negative trade spaces have teepees. Which can I stop on or pay hand fees for, how many steps do they cost along that route, and can I trade for them? Which spaces do affect movement when filled?
+- **Q143** If I have discs on both white-corner and dark-corner spaces, which stations beyond the five with station masters, including 39, can take a disc from a dark-corner space?
+- **Q144** Where are the freight crosses along the track up to San Francisco? If my engine is still at start, what does transport cost to each city on a normal delivery?
+- **Q145** Which hands appear on the illustrated blue and green teepees? In a three-player game with enough cash, what do I pay on passing each on the trail? Does every flood necessarily have the same hand?
+- **Q146** In a mixed layout my 8b copies a directly adjacent opponent's 7a. Whose teepee pairs count, and who receives what?
+- **Q147** Without relevant objectives or station masters what are my collected teepees themselves worth at scoring?
+- **Q148** At a hazard with both money circles open, can I play a gear objective before my location action and then use the money row again at the hazard? How much may I collect from each?
+- **Q149** On my first delivery may I clear the right disc before the left on a fully covered auxiliary row? Does this trigger the action then and waive its cost?
+- **Q150** I used my 9a to make an extraordinary delivery to Kansas City itself. Do I reset my cattleman and refill foresight? Where does my next ordinary move start if nothing else moves me?

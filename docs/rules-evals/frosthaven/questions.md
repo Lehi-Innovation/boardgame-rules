@@ -1,0 +1,297 @@
+# Frosthaven
+
+- **Q001** What is the campaign goal, and how does play alternate? How many people and characters can our normal group use, and what are the class restrictions?
+- **Q002** Which six classes can we choose by complexity, and what can represent our characters and their summons?
+- **Q003** What goes on my first sheet, including money and level? How do I prepare my ability pool, choose my first hand and handle the class modifiers?
+- **Q004** Which standard modifier decks go to whom, and what is the mix in a fresh one?
+- **Q005** How do we draw, dispose of and discuss personal quests, and what do they lead to?
+- **Q006** Which items can I buy at the start, including with Gloomhaven, are the suggested combinations binding, and can I save gold?
+- **Q007** Who settles genuine ambiguities, and when should we fill blank spaces in the rules?
+- **Q008** How do we prepare a campaign scenario in order, including eligibility and materials, from choosing through applying effects? Include decks, hand and dials but skip any blank sticker slots.
+- **Q009** What do FR, travel symbols, complexity and a link like 5.3 mean? When can we look ahead at rooms, interrupt an ability or read a victory section?
+- **Q010** How do we place characters and interpret bars, base colors, standee numbers and green or gray labels in a room?
+- **Q011** When is a road event skipped, and which deck and card do we use otherwise?
+- **Q012** How do we choose and read a road event, test traits and collective requirements, deal with a failed check, apply the result and manage cards and deck changes?
+- **Q013** How do we identify an overlay, trace walls around a border overlay and decide adjacency, passage and room boundaries?
+- **Q014** What counts as featureless, unoccupied and empty with loot, corridors or pressure plates? How do the latter two work for connections, placement and activation including jumps and flight?
+- **Q015** What can enter a closed door, what happens on entry and which room contains an open door?
+- **Q016** How do traps and hazardous terrain differ on entry, starting or leaving, including a jump or flight? How are effects determined and marked?
+- **Q017** How do difficult terrain and ice change movement, including chained slides, blockers, forced entry, jump landings, flight and teleport?
+- **Q018** Can obstacles block sight or be crossed or landed on? How do objectives differ for occupancy, targeting, conditions, movement, initiative and destruction?
+- **Q019** How do goal and numbered treasures resolve, including marking replays, ordinary item vs blueprint and exceeding equipment limits?
+- **Q020** How do random blueprint and random scenario treasure draws work, including empty decks?
+- **Q021** How do we assemble the loot deck, what are the types, stock and yields, how do + stickers work and when do rewards arrive?
+- **Q022** How do we choose scenario level including early play, and what are the monster, coin, trap, hazard and completion XP values across levels 0–7?
+- **Q023** How are battle goals selected and kept private, when do they pay, and how do checkmarks translate into perks and cap out?
+- **Q024** What are the steps of a round and how do we get from the start effects through arranging initiative, including simultaneous spawns, long rests and shared monster sets?
+- **Q025** During selection may I show my hand, say “first quarter”, give damage numbers, name a card or suggest healing early? When can we discuss the cards openly?
+- **Q026** How do character and monster initiative ties, same-set types, named monsters, ranks and numbered allies order their turns?
+- **Q027** What distinguishes an action from its abilities and an attack from an attack ability or action? How do we recognize, describe, order and interrupt abilities within an action?
+- **Q028** Which abilities are on the targeting checklist, how does Recover describe itself, and when is sight required or a lack of targets fatal?
+- **Q029** How do we trace sight from ordinary or substituted positions, count range near walls and through blockers, recognize a ranged ability, and handle our own hex and omitted or added range?
+- **Q030** Who can a positive or negative ability affect, including “all”, “all figures”, “self” and “ally”? How do default and multiple targets work?
+- **Q031** How can we orient an area, read gray, blue, red and blank spaces, use an empty or walled anchor, and add a target outside it?
+- **Q032** Which added or conditional effects may I skip or pay for without using, when do I decide for multiple attacks, and can I ignore targeting text or a failed prerequisite?
+- **Q033** Which elements are there, when and how do I infuse, consume and wane them, and can I use a new infusion immediately or consume twice?
+- **Q034** How do mixed and wild symbols differ from separate or combined consumption costs and costs at the action’s upper left?
+- **Q035** What counts as performing Move, what may we pass and where may we stop, how do costs, unused points, entry effects and jumps work?
+- **Q036** What does flight ignore, where can a flyer stop, how does a flyer over a stun or immobilize trap affect others and what happens when flight ends?
+- **Q037** Is teleport movement for immobilize, what limits path and destination and can I open doors or enter unseen rooms with it?
+- **Q038** How do we resolve damage per attack target including ordering bonuses, modifiers, shield, Pierce, ward or brittle and prevention? Who benefits from Shield, does it stack and does it help against direct damage?
+- **Q039** For a normal draw what do rolling, null, double and shuffle mean? How do discards, empty decks and sorting icons work?
+- **Q040** How do monsters and characters choose with advantage and disadvantage, including rolling chains in either draw and ambiguous nonnumeric comparisons?
+- **Q041** What if a strengthened ranged attacker with several sources of advantage attacks an adjacent enemy or is muddled? How long do these conditions last?
+- **Q042** When do attack bonuses, Pierce, conditions, forced movement, other additions, extra targets, attached abilities and infusions resolve? What survives a null, immunity or lethal hit?
+- **Q043** Can I decline a modifier’s added effect after drawing? If another figure draws from my deck, who decides, applies and receives class effects?
+- **Q044** Who gains Retaliate, when is range (including default) checked after forced movement, and how do stacked values, shields and a lethal or zero-damage attack affect it?
+- **Q045** How do we mark, repeat, voluntarily remove and time conditions gained during our own turn, including end-of-turn removal?
+- **Q046** Does Suffer Damage target or use a modifier? What can change it, including Ward and Brittle separately or together on odd damage? Can a character still negate it?
+- **Q047** How do regeneration, wound, poison and bane time their effects, even while stunned? What ends regeneration?
+- **Q048** Can a full-health figure be healed? How do multiple modifier heals interact with poison, bane, brittle and wound, and how is HP recorded?
+- **Q049** What can enemies and allies do to an invisible figure, including movement, and when does it end?
+- **Q050** How do Bless and Curse work across opposing monster sides, including stocks, deckless figures, immunity, shortages and drawn cards?
+- **Q051** What do immobilize, disarm, impair and stun prohibit and for how long? What happens to existing bonuses, card selection, lost actions and long rest under stun?
+- **Q052** When do round and persistent bonuses start and expire (including counted durations), can I dismiss one, does the card count as in hand, and what happens to the whole card and its other abilities?
+- **Q053** When do I move a use token, gain slot XP and stop a limited bonus, even if I get no benefit?
+- **Q054** Where and how do I place and represent character summons and their cards, track multiple copies, dismiss them or clean up on death or exhaustion?
+- **Q055** When and how do my summons act, including turn order, AI, their first round, no focus, missing stats or range and modifier deck?
+- **Q056** How do push and pull stack and constrain each step? Who chooses direction and distance, and do difficult terrain, flight, doors, stun or immobilize matter?
+- **Q057** How does Loot X differ from end-of-turn looting? Include eligibility through blockers, empty searches, empty decks and what rewards characters receive and what monsters can remove or drop later.
+- **Q058** What do we mark and gain from a random item loot card, including an empty item deck? Who keeps numbered rewards and what are the printed general cannot-gain and specific duplicate instructions?
+- **Q059** Who chooses cards for Recover, what returns where and how are spent, lost or barred cards and items handled and marked?
+- **Q060** How do grant and control differ in eligibility, decisions, allegiance and forced movement? Can I command an objective?
+- **Q061** When commanded, which deck and bonuses apply, is it another turn and what if stats or targets are missing or a condition prevents attacking?
+- **Q062** What do all six tile manipulation instructions do, including who takes a sprung trap and the route a moving tile can follow?
+- **Q063** What limits overlay stacking, border changes, traps or obstacles entering occupied spaces, placing hazards under figures and sealing paths?
+- **Q064** Which halves may I play in which order after leading with one card? What happens with skipped or basic actions, printed icons and card destinations? What level is X?
+- **Q065** When does doing only part of an action force triggers? What must I do with “!”, XP and loss symbols, conditional XP and kills?
+- **Q066** What equipment can I bring and own, can we share copies or trade, how do I locate items, read copy counts, store items and account for their penalties?
+- **Q067** What do spent, lost, flip, passive and multi-use items do, including initial face, recovery before fully spent and between scenarios?
+- **Q068** Which item triggers can I decline, can an attack item wait for the modifier, and can I interrupt another ability with an item ability?
+- **Q069** When can I short rest, what happens to all my discards and how does the redraw work and can a just-expired round bonus supply the second discard?
+- **Q070** When and how do I take a long rest, which steps are optional and can a recovered item be used that turn?
+- **Q071** How can I handle one damage source before my turn, including selected cards, active cards, discard options and other effects from that source?
+- **Q072** When exactly do cards or HP cause exhaustion, even mid-ability? What happens to the character, HP, cards, summons, participation and character count?
+- **Q073** Which sleeve face and stat blocks should we use? How large is a set deck and how do the stats, immunities, attack effects and the drawn card govern play?
+- **Q074** How is primary focus chosen for melee and ranged attacks when terrain, traps, range ties, sight and insufficient movement compete?
+- **Q075** How do no attack, disarm, stun, immobilize or no possible attack position affect focus, movement and other abilities?
+- **Q076** If this turn cannot reach an attack hex, must a monster advance, spring a trap for progress or detour for healing? Who resolves final movement ties?
+- **Q077** How do multiple targets change monster movement, including traps, adjacency, disadvantaged shots and an already muddled archer?
+- **Q078** How do printed monster targets, repeated attacks and loss of focus by killing or exhausting interact? How are negative nonattack targets chosen?
+- **Q079** When are a monster's two sources of active bonuses live and do they stack or survive stun?
+- **Q080** Which targets do monsters prefer for healing and for positive conditions, and how do they break condition ties?
+- **Q081** Where do monster summons go, what if unavailable, when do they receive a card or act, and do they stay after the summoner dies?
+- **Q082** How does a monster set consume and infuse, including a set doing nothing, wild or mixed choice, and later arrivals?
+- **Q083** When and where do revealed and spawned monsters enter, even at blocked spawn points, and when do we draw cards for them? If my Move 4 at initiative 67 opens a door after two steps and reveals new members of sets scheduled at 44, 24 and 80, what happens to my remaining move and when do the new monsters act?
+- **Q084** What if there are too few standees of a type, or only the correct bases run out?
+- **Q085** How do named monsters and bosses differ from normals and elites for identification, targeting and actions? What do C, H and L in equations mean?
+- **Q086** When exactly does a monster die, what must stop, and how do we handle damage markers, standees and loot including spawns, summons and allies?
+- **Q087** Who gets kill credit for attacks, retaliation, direct damage, summons, forced or voluntary entry into negative hexes, wound, bane and monster kills?
+- **Q088** How are scenario allies represented, numbered, ordered and played (including deck), how do aid tokens affect empty spaces and how do linked hexes and locked doors work?
+- **Q089** When can a character escape, is it forced, and what leaves or may still participate?
+- **Q090** What happens in order once all eligible turns are over, including decks, active round cards, rest, elements and tracking timed effects?
+- **Q091** What triggers completion and loss, how long do we keep playing, can we collect leftovers and who wins a same-round conflict?
+- **Q092** What resets on either result, which modifier extras come out and how do we record XP and gold?
+- **Q093** How does going back after defeat differ from immediate replay for rewards, next scenario, travel and time?
+- **Q094** In what order do we resolve a win after common cleanup, and what can an exhausted character still earn, including perk reward, number and limits of masteries?
+- **Q095** How do rewards handle a required loss, new equipment and blueprints (counts, source and destination), scenario unlocks and circled story numbers?
+- **Q096** What happens to rewards, inspiration, treasure, travel, Outpost visits and optional or forced links on a first win versus a completed scenario replay in campaign?
+- **Q097** Where do we find box organization, which sealed materials wait, and how do we open the campaign and choose between the first two scenarios?
+- **Q098** How does the party persist as characters change, and can we run two campaigns? How many scenarios are there, must we play them in order and must we stop at the narrative ending?
+- **Q099** How do we use flowchart windows, bars, arrows, FR positions, completion boxes and red lockouts, and where do campaign stickers go when one replaces another?
+- **Q100** Which buildings and effects start in play and how are the deck, status, and unused cards managed?
+- **Q101** Name each material and herb. Who can transfer gold and resources or use each supply for crafting, brewing, buildings and collective gains or losses?
+- **Q102** How do we adjust inspiration and prosperity, what can they buy or limit and can we lose a prosperity level?
+- **Q103** When is morale set, how do all morale bands affect total defense, what happens at each extreme, how can morale be spent and how do we track and limit soldiers?
+- **Q104** How do we assemble and identify cards to change in the town guard deck, and when is its perk section relevant?
+- **Q105** What do we open, inspect, place and distribute when a building or new class unlocks, how many classes can unlock, and when can we use them?
+- **Q106** How are unowned items divided and moved by upgrades, blueprints, brewing, costs, sales and retirement? When do items return to unavailable stock?
+- **Q107** What further eligibility applies to Gloomhaven imports, future unlocks and solo items, and are item summons mine for abilities, turn order and attacks?
+- **Q108** What is the five-step Outpost order, how do we advance a week, change seasons, select or skip an event and continue after year four?
+- **Q109** How do we schedule future sections and handle several falling due, including time passing outside Outpost?
+- **Q110** How do we use attack event choices, attack and target numbers and priority, including no priority or too few eligible buildings?
+- **Q111** How do defense checks work including soldier timing, wrecked Barracks, ties, automatic cards, consequences and reshuffling?
+- **Q112** At defense 35 versus attack 50, with a level 1 Barracks and one soldier spent, how do −10 and +10 draws resolve, and does that cover four targets?
+- **Q113** How do we handle damage versus wrecking, including resource sources, refusing repair and availability before rebuilding?
+- **Q114** How do we resolve building operations and their gold/resource effects, shortfalls and optional payments, then order downtime activities?
+- **Q115** What XP totals are shown for levels 1–9 and when is leveling required or optional, including links, prosperity catch-up, XP after leveling and construction?
+- **Q116** What do I gain each level, can I choose a skipped lower-level card and does my hand size grow? Include health and perks.
+- **Q117** What are the four ways to earn perk marks, how do linked and separate boxes resolve, when does a perk apply to my deck and what if I lose checks?
+- **Q118** How broadly do ignore-item and ignore-scenario perks apply, and where may I keep reminders?
+- **Q119** When must I retire, including on links or after doing other activities? What prosperity and unlocks do we gain, and what if one or both reward envelopes are unlocked or fallback decks empty?
+- **Q120** How do I buy an additional quest completion on retirement, how often and how do its effects interact with the original?
+- **Q121** What do we read and record after retiring, what happens to the character, quest, class materials, equipment, personal resources and money, and how are later starting perks counted including solo?
+- **Q122** Can I start over before retirement? How do setting aside and abandonment differ for class reuse and possessions?
+- **Q123** When the quest deck is depleted, how does a new character start for level, XP, perks, money and quest, and can that character retire or leave?
+- **Q124** Where and how can I craft non-potions, what starts available and how can I substitute for a required item owned by teammates?
+- **Q125** How do I brew and distribute a potion, reveal a recipe and handle second thoughts and spare copies?
+- **Q126** What do Alchemist levels 2 and 3 add? How do multiple recipes, unrevealed potions and duplicate herbs affect distillation?
+- **Q127** When may I buy or sell including duplicates and building 37, how much gold do I get when selling and where does the card go?
+- **Q128** In construction how many builds, upgrades and rebuilds can we do, in what order, and which requirements, costs and supply apply?
+- **Q129** Which stickers and cards change on build, upgrade or rebuild, when do one-time effects and interactions happen and does a rebuild repeat bonuses?
+- **Q130** How does casual play differ from campaign replay for eligibility, events, time and lasting gains?
+- **Q131** Can we use crossover classes in either direction, keep enhancements or get updated character sheets?
+- **Q132** With temporary enhancements how can we make stickers removable and when are they removed? What is the ordered cost adjustment including prior enhancements?
+- **Q133** What does reduced randomness change on modifiers, shuffling and references to original icons?
+- **Q134** How many characters does solo require, what changes under open information, and how is difficulty calculated for both, for example three level 4 characters?
+- **Q135** Under permanent death, how do zero HP and card exhaustion differ during play, after defeat and for targeting?
+- **Q136** In permanent death when does a dead character leave, where do the quest, class materials, items, resources and gold go and when is replacement compulsory including a force-link?
+- **Q137** When and how can I respec, what does it cost and what gets reselected?
+- **Q138** How do random dungeons work for campaign and casual play, travel, victory, room reveals and loot mix?
+- **Q139** How do random room entrances, exits, initial spaces and card backs work, and how are the two cards combined for the name, features, count-dependent placement and shortages?
+- **Q140** What reveal penalties, infusions, trap rules and treasure information apply in a random dungeon?
+- **Q141** How many map and overlay tiles, standees for monsters, sealed envelopes, flowcharts and random room and setup cards are listed? Does this include envelope contents?
+- **Q142** When may we consult the enhancement chart and what base gold costs does it give for all numeric upgrades including summons, traps and moving objects?
+- **Q143** What are the printed enhancement base costs for conditions, elements, jump and an area hex?
+- **Q144** In what order do multi-target, lost, persistent, level and previous enhancements change cost? Which upgrades are exceptions?
+- **Q145** After looting the relevant numbered chests, what are the effects of 02, 24, 27 and 66 in order within each chest?
+- **Q146** Which campaign instructions do numbered chests 12, 51, 54, 57, 62 and 69 give once looted?
+- **Q147** For looted chests 01, 03, 04, 09, 19, 21, 34, 47 and 65, what exact rewards does the index specify?
+- **Q148** When are favors available, how are points paid, what is the cap and can we repeat or carry effects over?
+- **Q149** What do Knowledge, Wealth and Strategy cost and do, including any limit by deck?
+- **Q150** How much do Capacity, Discovery and Potential cost and what restrictions come with each benefit?
+- **Q151** What items (names and numbers) does the opening shopping table suggest for each starter?
+- **Q152** What counts toward The Study of Plants in the example, and which envelopes does it point to?
+- **Q153** In the illustrated A Town in Flames entry, how do City Guards work, and when do we read which sections for door 1 and victory?
+- **Q154** Using only the illustrated Ormi outcome, how does accepting change the next scenario, Ormi’s token (including a shortage), setup and actions, and who can negate a hit on him?
+- **Q155** What changes at scenario levels within the chart if we succeed and Ormi survives, fail either condition, or instead resolve option B on that illustrated back?
+- **Q156** How can we tell obstacles, objectives, walls, traps, hazards, difficult ground, ice and doors apart by their border colors in the layout?
+- **Q157** Which cards and counts go into the sample loot table, and how much metal does the pictured card 1409 yield at each character count before stickers?
+- **Q158** What qualifies for the illustrated Executioner goal and how many checks is it worth on success?
+- **Q159** On the pictured Wrath of the Turned Earth bonus, how many damage sources are negated for whom, when is XP earned, and where does the card end up?
+- **Q160** How does the sample Crude Hide Armor work, including number, cost, copy count, slot, penalty, triggers and final card state?
+- **Q161** What operation, downtime interaction, one-time effects, upgrade, repair and wrecked-side costs and effects does the illustrated level 1 Hunting Lodge show?
+- **Q162** What do the two illustrated Banner Spear masteries require, and what do the pictured door, long-rest and linked shield perks do?
+- **Q163** On the illustrated campaign records, what soldier capacity is shown as the Barracks improves, and which sections and weeks already have scheduled readings?
+- **Q164** On the pictured well vote outcomes, where do the stickers go, how does morale change, and which events are added for each result and how do those decks change?
+- **Q165** How do I craft the pictured Reinforced Shield from a Crude Shield, and what changes when I equip and use the new shield? Include the ingredients, numbers, slot, penalty and use state.
+- **Q166** In the illustrated Swift Mausoleum revealed by opening a door, what tile and entrances/exits are pictured, what does the setup card infuse and when, what do traps 10/11 and treasure 12 do, and what changes between minor and major penalties and how does a blocked spawn work?
+- **Q167** What general role does the rulebook describe for each starting class?
+- **Q168** What comes from the small and large starting boxes and the insert? Where do I check traits, hand size and health?
+- **Q169** Which sources of damage use attack modifiers, and can a multi-target attack use one draw for all targets?
+- **Q170** Our intact Barracks is targeted and we apply Wreck on the first check. Can soldiers still help other checks in that attack? What changes next attack if still wrecked?
+- **Q171** What are the six printed Downtime activities and which require intact buildings?
+- **Q172** When may we read Appendix E and which entries should we inspect and mark?
+- **Q173** What scenario effect, special rules and goal does the Deadly Pastimes excerpt show? What does ignore scenario effects skip?
+- **Q174** Is there a gap between figures' turns, and how should played cards, items and hand be arranged?
+- **Q175** When do attached conditions or push/pull resolve on a nonattack ability and which targets receive them?
+- **Q176** What is Rallying Cry’s initiative and how do its top and bottom work on separate plays, including XP, position, duration and summon stats?
+- **Q177** In which season are attacks more common, and what values, priority and gain does the printed attack example show?
+- **Q178** Which item numbers do looted treasures 05, 06, 07, 13, 16, 26, 35, 36, 41, 42, 50, 52, 53, 55, 78, 81, 83, 84 give respectively?
+- **Q179** Which blueprints arise from looted treasures 22, 31, 40, 49, 59, 70, 72, 82 and which entries give a random blueprint or side scenario?
+- **Q180** Which numbered chests award only loot draws, resources, checks, gold or XP, and how much?
+- **Q181** With an intact Barracks and three soldiers available can we commit two to one defense check, when and for what effects?
+- **Q182** We draw Wreck and an ordinary modifier with advantage and apply the ordinary card. Is the building automatically wrecked? What triggers either special card?
+- **Q183** A building is damaged. Repair costs two materials and we have one, no inspiration, several herbs and sufficient morale. Do we pay part, substitute herbs or defer repair?
+- **Q184** With no materials, can inspiration cover a building repair as well as rebuilding or upgrading? Can it replace the lumber in my own crafting recipe?
+- **Q185** At the normal level 1 Hunting Lodge, may two characters with one gold each jointly buy hide despite the transfer rule? Who gets it, and what if only one gold is available in total?
+- **Q186** What does the pictured Crude Shield cost, how many copies exist, and how do its slot, penalty, effect and use compare with the Reinforced Shield?
+- **Q187** I lack the item needed in my recipe. One copy remains available while others belong to teammates. May I pay its listed cost in place of spending it?
+- **Q188** Copies of a known potion are in the available craftable supply. Can the Craftsman make it while the Alchemist is wrecked?
+- **Q189** Our next prosperity mark would reach the required level for an upgrade. May its own bonus qualify it? With enough morale and costs can we first build something eligible that fills that box and then upgrade?
+- **Q190** What number, prosperity requirement and costs are shown on the illustrated level 0 Hunting Lodge plot? Which parts could inspiration replace?
+- **Q191** On the illustrated prosperity track, how many new marks does it take to reach each level from 2 through 9, counting each numbered destination box from the previous milestone or the start?
+- **Q192** Once Town Guard perks are relevant, which deck replacements are printed in the first five fully visible Town Guard perk rows on the campaign sheet, in order?
+- **Q193** What deck changes do the seven Banner Spear modifier perks on the illustrated sheet offer, and how often can each be taken?
+- **Q194** With the respec variant I reach Downtime at level 2 with 95 XP and 20 gold. May I respec before leveling, how do the prices compare and can I remain level 2?
+- **Q195** What are the extra group symbols printed on some events for, as distinct from a reference number or return symbol?
+- **Q196** What does the pictured Algox Archer Power Shot do with an adjacent enemy and an earlier-acting enemy three clear hexes away, including initiative and shuffle?
+- **Q197** What is the illustrated Guard Psych Up initiative, ability sequence, strengthen timing and shuffle effect?
+- **Q198** What stats and Nothing Special action are pictured for the level 1 Algox Archers, and what happens if the elite is immobilized beside its only enemy?
+- **Q199** A walking ranged monster with Move can shoot its sole adjacent enemy now or step into damaging terrain to avoid disadvantage. No safe retreat exists. Which does it do?
+- **Q200** A walking monster's only melee path crosses an immobilize trap before the attack hex. Can it focus, and what happens on entering with points left?
+- **Q201** What level 1 normal and elite stats and special icons are shown for the Ruined Machine and Lurker Soldier?
+- **Q202** What do the pictured Hasty Assault and Restore Essence cards give their respective sets, including initiative, printed order and elements?
+- **Q203** For the pictured level 1 Frozen Fist, what are the stats, immunities and two specials, including element timing?
+- **Q204** How are Bone Dagger’s attack, added effects and infusion pictured? Which terms of Call of Doom are binding and what can I skip?
+- **Q205** Compare the summon stats and mandatory triggers on Life in Death and Angry Spirits, and the triggers, XP and final piles of their lower actions.
+- **Q206** What slot, cost, timing, effect and use state does the pictured Soothing Scepter show?
+- **Q207** May I point to my intended destination, identify the enemy I will attack, and ask for earth before my turn during normal selection?
+- **Q208** Where are character and monster initiatives printed, what should be visible when we reveal, and in what order do the illustrated four tokens go?
+- **Q209** At 1 HP with wound, a spare hand card and two discards I start a long-rest turn. Can Heal 2 save me before wound? What if I lose the hand card?
+- **Q210** Everyone long rests and there are monsters on the map. Does the monster step still happen, and how are the resting characters ordered?
+- **Q211** What do the Deathwalker rest perks offer, including cost, range and reminder name if shown?
+- **Q212** My illustrated Crude Hide Armor has protected against one of its two attacks. Does a long rest reset it? What if a suitable effect specifically recovers it before it is spent?
+- **Q213** I start my turn with no hand and one discard. My first action is a basic Attack 2, then during my second action I enter a damaging trap. Can I use the first played card and my existing discard to negate this damage? Can the current move card count yet?
+- **Q214** Which marks beside abilities signal later enhancement options?
+- **Q215** How do the pictured At All Costs halves work on separate plays, including initiative, XP, self damage for poisoned allies and who moves the summon?
+- **Q216** What triggers the pictured Set for the Charge top and how often, including teleport and a step between adjacent hexes? What are the initiative and bottom action?
+- **Q217** Who must stand where in the Resolved Courage example, which occupants are in its attack area, and is the ally a target?
+- **Q218** What can Strength of the Abyss do on each Move or multi-target attack ability, for how long, and where does it go afterward?
+- **Q219** What does the top of Wrath of the Turned Earth grant, and when does it give XP?
+- **Q220** In the initiative diagram, what leads for each character and how do their bottom actions work if selected? Include their order around the Guard.
+- **Q221** What are the Banner Spear and Deathwalker hand sizes, traits and maximum HP progressions from their mats?
+- **Q222** How are Deathwalker Shadows classified, placed and moved, including occupancy, walls, empty hexes, negative hexes and a sixth token?
+- **Q223** From where is sight checked for a Shadow-based as-if attack, does its own hex count as adjacent for targeting and can a later attack still use a removed Shadow?
+- **Q224** How do the two halves of Sunless Apparition work on separate plays, including initiative, requirements, stats, XP and ability order?
+- **Q225** What are the two Deathwalker masteries, and how do the non-rest perks outside the modifier deck affect scenario effects and attacks?
+- **Q226** Which modifier changes and repeat counts does the Deathwalker sheet offer?
+- **Q227** For the pictured Craftsman what are its number, level, operation, interaction, one-time effect, upgrade requirements and repair cost?
+- **Q228** What HP, Move and Attack do the printed Algox Guard normal and elite rows at levels 0–3 and Frozen Fist at levels 2–3 show?
+- **Q229** What does the visible guide excerpt place under the guide, how does its sticker count compare with inventory and what do we unpack or set aside next?
+- **Q230** Can a banner with no Move value still move, and what happens to Reinforcement when it dies or is voluntarily removed?
+- **Q231** A character draws a standard null on an advantaged attack and chooses the other modifier. Does that deck shuffle at round end even though null was unused?
+- **Q232** Where is the round track for timed effects, which round numbers are printed there and how far does the marker advance?
+- **Q233** I satisfy a new mastery, but we lose and return to town. Do I mark it and take a perk mark now?
+- **Q234** On the sample flowchart which scenario carries the plain chain, what choice does it allow on first completion, and how would the added red exclamation change that choice?
+- **Q235** On a campaign replay win do we reread the conclusion, and does a required loss printed in the Scenario Rewards step apply again?
+- **Q236** What do the rules expressly waive in casual mode for an unlocked scenario? Is there any express exception to the red lockout?
+- **Q237** Compare two immediate retries after losses. In one I looted treasure 17. In the other treasure 01 gave me a material loot card among its four draws. Which resources can I keep?
+- **Q238** How does Decaying Will work on separate plays, including initiative, summon interactions and earth timing? How can Malicious Conversion then use that earth?
+- **Q239** How do the destination requirements on Forceful Spirits and Sunless Apparition compare?
+- **Q240** On Pincer Movement which ability goes first on the bottom, and how do the two illustrated adjacent rewards resolve if the chest is unlooted and at least five loot cards remain?
+- **Q241** What map tiles, monster types and overlay quantities does A Town in Flames require, and how do its first room figures scale with character count?
+- **Q242** Which sections are triggered by opening doors 1–4 in the Deadly Pastimes excerpt?
+- **Q243** If a lost action has a persistent icon for one ability but another ability resolves just once, which loss and duration adjustments apply to an otherwise permitted enhancement of that one-time ability?
+- **Q244** Where are the two enhancement marks called out on the illustrated Rallying Cry card and which shape is each?
+- **Q245** I loot treasure 65 and a money card in a campaign scenario. Which amount is multiplied at settlement, and is a fixed gold reward from the conclusion converted too?
+- **Q246** In Open Information may I reveal my chosen battle goal to coordinate during card selection or once initiatives are revealed?
+- **Q247** Where is the printed level on an ability card, and which of At All Costs and Resolved Courage belongs in the recommended novice Banner Spear hand before any swaps?
+- **Q248** What may learners defer for the opening scenarios, how far does the Gloomhaven veteran reading shortcut apply, and what reading is recommended to Jaws-only and entirely new players?
+- **Q249** What is scenario 0 intended to teach and how much does the rulebook say about its rewards?
+- **Q250** After completing tutorial 0 and proceeding to 1, do we run an Outpost Phase, and when does the introductory sequence suggest learning it?
+- **Q251** Which starter class uses each of the six pictured emblems on class materials, in order of spear with pennant, club, cracked skull, two-eyed flame, broken blade and divided swirling oval?
+- **Q252** Suppose a monster has two single-target melee attacks. The first pushes its focus out of reach alive. With no intervening movement or special instructions can it switch to another adjacent enemy for the second?
+- **Q253** Can an otherwise valid Recover lost ability card effect return my still-active Wrath of the Turned Earth bottom? May I end the bonus before or during that Recover ability to make it eligible?
+- **Q254** We have no materials or inspiration when a building is damaged. The pictured attack then awards three collective hide, enough to repair it. Must we lose morale before collecting the hide?
+- **Q255** Two nulls both show M. Which visual feature distinguishes the monster curse from the standard null, and how do we distinguish a bless from the standard double?
+- **Q256** What are Deflecting Maneuver’s printed top attack, air option, XP and incoming-attack effect with waning air at turn start?
+- **Q257** Without a valid attack target can I use Deflecting Maneuver’s printed top for protection and consume air for the XP?
+- **Q258** On separate plays of At All Costs’ bottom, can the newly placed Reinforcement immediately fill the blue hex for Resolved Courage or Rallying Cry without more movement?
+- **Q259** I place Banner of Strength with Rallying Cry’s bottom then use Resolved Courage’s top in a legal formation. Can this banner both fill blue and boost my attack before its first turn?
+- **Q260** With Blinkblade southeast of Banner Spear, Guard west and an enemy objective northeast in the Resolved Courage example, where is the third red hex? Which figures are targeted, what is the attack value, and how do modifier draws, condition and XP work if both targets survive?
+- **Q261** What does the illustrated Draining Arrows top let me attack, and can I decide its condition separately for each target?
+- **Q262** What summon, stats, XP and duration are visible on Returned Servant’s top in the initiative illustration?
+- **Q263** Which ingredient numbers and material are printed on the pictured Volatile Boots, how often and during what ability can the displayed side be used, and when is it flipped?
+- **Q264** I looted a new random item beyond my normal equipment limit and we lost. If we retry immediately, do I keep it and may I again use it over the limit?
+- **Q265** When building a loot deck, which card piles do the three arrowheads on curling stems, split acorn, mushroom, flame-shaped fruit and open chest with keyhole indicate, respectively?
+- **Q266** My Shambling Skeleton gains Curse, then dies before anyone draws from my deck. Where did the Curse go, and can my next attack still draw it?
+- **Q267** I gain Bless mid-round, with some modifier cards discarded. What gets shuffled in, and what if my draw pile was empty but I gain Bless before my next ordinary attack that same round?
+- **Q268** Where do I look to sort a loose monster ability card into the right set deck, and which deck gets the illustrated Psych Up?
+- **Q269** A half has Move then Loot separated by a line. Both are optional and legal, with loot in reach before and after moving. Can I reverse them or choose either one alone?
+- **Q270** Can a Banner Spear select two copies of Rallying Cry to perform both its printed actions in one ordinary turn?
+- **Q271** Assuming both enhancements are permitted in either order, would Attack +1 then Target +1 on the same single-target attack cost as much as the reverse? Start with an unenhanced level 1 action without loss, persistence or discounts.
+- **Q272** How do we represent an ally summoned by a Gloomhaven item compared with a class ability summon?
+- **Q273** With disadvantage I draw +1 Disarm then plain +1. The target can be disarmed and will survive. Is this ambiguous and which modifier applies?
+- **Q274** Which of the Banner Spear kit’s blue banner standee, round class tokens and long name token do I put on the map, on a limited-use ability and in the turn order?
+- **Q275** Is Tireless Leadership from the initial Banner Spear box a starting card I can use? What do I do with it when its perk is earned?
+- **Q276** In the A Town in Flames layout, how do we orient and join the three tiles as printed, and where are the marked starting spaces?
+- **Q277** Which overlays actually start on the A Town in Flames map, where, and how can a walker cross the log and debris?
+- **Q278** At each character count in A Town in Flames, which left-wing Archer hexes are filled relative to the starting loot token?
+- **Q279** On replaying A Town in Flames the injured City Guard gains Regenerate from a Soothing Scepter. At long rest end a Banner Spear with Tireless Leadership has the Guard in sight within range 3. Can it move, who decides, and does it heal on initiative 50 or from that move?
+- **Q280** Can I put a trap on an unoccupied pressure plate while leaving the plate in place, with no scenario override?
+- **Q281** Using Tip of the Spear’s printed top with an ally behind me, the nearer red space empty and a visible enemy on the far red, may I hit it? Give the formation, attack, XP and whether a survivor with ordinary Retaliate hits back without displacement.
+- **Q282** In the illustrated room reveal the Banner Spear completes the shown Move 4 and does nothing else. With only the pictured figures in range, no immunities and no prior conditions, how do Tip the Scales and Calculated Strike play out for the newly revealed monsters? Include initiatives, who gets each condition, the printed Archer action and whether the old Archer acts again.
+- **Q283** What must I spend to craft the pictured Crude Helmet once available, and what does its empty usage box mean on two qualifying attacks in one round?
+- **Q284** The Banner Spear and I long rest, Banner Spear first. Tireless Leadership legally grants me Move 2. If I use the cost side of Volatile Boots during that move, do I flip them at the end of the Banner Spear’s turn or mine?
+- **Q285** Which copy of Soothing Scepter is pictured, and could three different characters each own one at the same time?
+- **Q286** In the starter setup illustration what are the number, price, slot and use state of Winged Shoes, and which movement abilities receive what benefit?
+- **Q287** Which Heater Shield is shown in the setup example? What is its cost, slot, use state and scope of protection?
+- **Q288** What attacks count toward the +2 clause of the partially hidden Crushing Weight, and what separate token adjustment is described?
+- **Q289** When the attack on Malicious Conversion kills its target, what immediate play does the printed fragment describe? Which pile and type of action are involved?
+- **Q290** What deck additions do the last four Town Guard perk rows show in order, including each card count, value, rolling icon and resource effect?
+- **Q291** Without an item perk, how many −1 cards must I put into my modifier deck for the Banner Spear’s two illustrated starting items?
+- **Q292** If I spend Winged Shoes before my basic bottom Move 2, can I also perform my other card’s top action that turn?
+- **Q293** After I activate Winged Shoes I land on an Impair trap. Can I still Jump on another Move that turn, and can I trigger my ready Heater Shield while impaired?
+- **Q294** During my turn I open a door with two movement points left and see a trap followed by a clear hex. Can I spend ready Winged Shoes now to cross the trap in that same Move?
+- **Q295** Two gray-bordered overlays have different badges. What do a hollow hexagon and a ring with four short spokes mean? Which joins rooms and is ignored for placement, and which sends us to the scenario for trigger rules?
